@@ -6,8 +6,8 @@ files = sorted(glob.glob('*.html'))
 doctor_map = {
     'manaswi': ('Dr. Manaswi Gupta', 'assets/images/doctors/latest/dr-manaswi-gupta.webp'),
     'sumit': ('Dr. Sumit Grover', 'assets/images/doctors/latest/dr-sumit-grover.webp'),
-    'nikita': ('Dr. Nitika Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
-    'nitika': ('Dr. Nitika Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
+    'nikita': ('Dr. Nikita Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
+    'nikita': ('Dr. Nikita Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
     'ankit': ('Dr. Ankit Gawri', 'assets/images/doctors/latest/dr-ankit-gawri.webp'),
     'priyanka': ('Dr. Priyanka Chhabra', 'assets/images/doctors/latest/dr-priyanka-chabra.webp'),
     'mohan lal': ('Dr. Mohan Lal', 'assets/images/doctors/latest/dr-mohanlal.webp'),

@@ -13,7 +13,7 @@
     var MULTI = 'multispeciality', MEDPARK = 'medpark', BOTH = 'both';
     var HOSPITAL_LABEL = {};
     HOSPITAL_LABEL[MULTI] = 'Sukhda Multispeciality Hospital';
-    HOSPITAL_LABEL[MEDPARK] = 'Sukhda MedPark (Cancer & Super-Speciality)';
+    HOSPITAL_LABEL[MEDPARK] = 'Sukhda MedPark (Cancer & Super-Speciality) Hospital';
     HOSPITAL_LABEL[BOTH] = 'Both Hospitals';
 
     // ---------- DATA ----------
@@ -62,13 +62,13 @@
         { n: 'Dr. Sanjeet Sahu', s: 'Consultant Neuro-Physiotherapist', u: 'dr-sanjeet-sahu.html', h: MULTI },
         { n: 'Dr. Megha Gupta', s: 'Consultant Dermatologist & Cosmetologist', u: 'dr-megha-gupta.html', h: MULTI },
         { n: 'Dr. Shubham Mehta', s: 'Consultant Psychiatrist & De-addiction Specialist', u: 'dr-shubham-mehta.html', h: MULTI },
-        { n: 'Dr. Nitika Grover', s: 'Consultant - Pathology', u: 'pathology.html', h: MULTI },
-        { n: 'Dr. Navtej', s: 'Consultant - Pathology', u: 'pathology.html', h: MULTI },
+        { n: 'Dr. Nikita Grover', s: 'Consultant - Pathology', u: 'pathology.html', h: MULTI },
+        { n: 'Dr. Navtej Nalwa', s: 'Consultant - Pathology', u: 'pathology.html', h: MULTI },
     ];
 
     var PAGES = [
         { n: 'Sukhda Multispeciality Hospital', s: 'Opposite Green Belt, Delhi Road, Hisar', u: 'sukhda-multispecialty-hospital.html', h: MULTI, k: 'hospital nabh delhi road' },
-        { n: 'Sukhda MedPark (Cancer & Super-Speciality)', s: 'NH 1P-4P, Sector-5, Hisar', u: 'sukhda-medpark-hospital.html', h: MEDPARK, k: 'hospital cancer sector 5 tumour board' },
+        { n: 'Sukhda MedPark (Cancer & Super-Speciality) Hospital', s: 'NH 1P-4P, Sector-5, Hisar', u: 'sukhda-medpark-hospital.html', h: MEDPARK, k: 'hospital cancer sector 5 tumour board' },
         { n: 'Find a Doctor', s: 'All consultants & specialists', u: 'doctor.html', h: BOTH, k: 'doctors consultant specialist' },
         { n: 'OPD Schedule', s: 'Doctor timings & availability', u: 'opd-schedule.html', h: BOTH, k: 'opd timing timings schedule' },
         { n: 'Book Appointment / Contact', s: 'Call, WhatsApp or visit us', u: 'contact.html', h: BOTH, k: 'appointment contact phone address directions' },

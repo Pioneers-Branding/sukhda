@@ -12,8 +12,8 @@ doctor_updates = [
         'img': 'assets/images/doctors/latest/dr-sumit-grover.webp'
     },
     {
-        'name': 'Dr. Nitika Grover',
-        'key': 'nitika',
+        'name': 'Dr. Nikita Grover',
+        'key': 'nikita',
         'img': 'assets/images/doctors/latest/dr-nikita-grover.webp'
     },
     {

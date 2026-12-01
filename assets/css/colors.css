@@ -277,3 +277,16 @@ details.faq-item > .faq-content {
 .award-card p {
     color: #5b6b7f !important;
 }
+
+/* Breadcrumbs (Home › Section › Page) — 17px on every page */
+.crumb,
+.crumb a,
+.crumb span,
+.breadcrumbs,
+.breadcrumbs a,
+.breadcrumbs span,
+.hero-breadcrumb,
+.hero-breadcrumb a,
+.hero-breadcrumb span {
+    font-size: 17px !important;
+}

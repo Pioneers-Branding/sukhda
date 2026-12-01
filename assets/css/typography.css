@@ -36,6 +36,19 @@ section > .wrap > h2 {
 
 /* Small label above section headings */
 section .kicker,
-section .eyebrow {
-    font-size: 15px !important;
+section .eyebrow,
+section .sec-kicker,
+section .hero-kicker {
+    font-size: 20px !important;
+    letter-spacing: 1px !important;
+}
+
+@media (max-width: 768px) {
+    section .kicker,
+    section .eyebrow,
+    section .sec-kicker,
+    section .hero-kicker {
+        font-size: 16.5px !important;
+        letter-spacing: 0.8px !important;
+    }
 }

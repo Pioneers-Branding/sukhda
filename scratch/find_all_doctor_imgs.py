@@ -7,7 +7,7 @@ doctor_keys = [
     'manaswi',
     'sumit',
     'nikita',
-    'nitika',
+    'nikita',
     'ankit',
     'priyanka',
     'mohan lal',

@@ -17,7 +17,7 @@ files = [
 docs = [
     ('dr-manaswi-gupta', 'Manaswi Gupta', 'assets/images/doctors/latest/dr-manaswi-gupta.webp'),
     ('dr-sumit-grover', 'Sumit Grover', 'assets/images/doctors/latest/dr-sumit-grover.webp'),
-    ('dr-nikita-grover', 'Nitika Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
+    ('dr-nikita-grover', 'Nikita Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
     ('dr-ankit-gawri', 'Ankit Gawri', 'assets/images/doctors/latest/dr-ankit-gawri.webp'),
     ('dr-priyanka-chhabra', 'Priyanka Chhabra', 'assets/images/doctors/latest/dr-priyanka-chabra.webp'),
     ('dr-mohanlal', 'Mohan Lal', 'assets/images/doctors/latest/dr-mohanlal.webp')

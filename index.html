@@ -2943,6 +2943,17 @@
             color: #22354d;
         }
 
+        /* Desktop: slide heading on a single line; card grows to fit it */
+        @media (min-width: 1100px) {
+            .sk-slide-card {
+                max-width: min(880px, 80vw);
+            }
+
+            .sk-slide-card h2 {
+                white-space: nowrap;
+            }
+        }
+
         .sk-dots {
             position: absolute;
             z-index: 3;
@@ -3928,9 +3939,9 @@
     </style>
     <link rel="stylesheet" href="assets/css/translate.css">
     <link rel="stylesheet" href="include/header-footer.css?v=20261125">
-    <link rel="stylesheet" href="assets/css/typography.css?v=20261123c">
+    <link rel="stylesheet" href="assets/css/typography.css?v=20261201b">
     <link rel="stylesheet" href="assets/css/responsive.css?v=20261123j">
-    <link rel="stylesheet" href="assets/css/colors.css?v=20261124b">
+    <link rel="stylesheet" href="assets/css/colors.css?v=20261201c">
 </head>
 
 <body>
@@ -4146,7 +4157,8 @@
                                 class="nav-chevron"></i></a>
                         <span class="nav-drop">
                             <a href="sukhda-multispecialty-hospital.html">Sukhda Multispeciality Hospital</a>
-                            <a href="sukhda-medpark-hospital.html">Sukhda MedPark (Cancer &amp; Super-Speciality)</a>
+                            <a href="sukhda-medpark-hospital.html">Sukhda MedPark (Cancer &amp; Super-Speciality)
+                                Hospital</a>
                         </span>
                     </span>
                     <a href="health-packages.html">Health Packages</a>
@@ -4442,7 +4454,7 @@
     <!-- 4. BRANCHES (OUR HOSPITALS) -->
     <section class="section" id="hospitals">
         <div class="wrap">
-            <div class="kicker">OUR HOSPITALS</div>
+            <!-- <div class="kicker">OUR HOSPITALS</div> -->
             <h2 class="title">Our Hospital Network</h2>
             <p class="sub">Two specialised hospitals in Hisar working together as one connected healthcare ecosystem.
             </p>
@@ -4481,7 +4493,7 @@
                     </div>
                     <div class="h-info">
                         <img class="h-logo" src="assets/images/sukhda-medpark-logo.png" alt="Sukhda MedPark">
-                        <h3>Sukhda MedPark (Cancer &amp; Super-Speciality)</h3>
+                        <h3>Sukhda MedPark (Cancer &amp; Super-Speciality) Hospital</h3>
                         <p>A 49-bed dedicated oncology centre and super-speciality hospital featuring medical &amp;
                             surgical oncology, chemotherapy with a Thermo Scientific™ Class II Type A2 Biosafety
                             Cabinet,
@@ -4859,21 +4871,21 @@
                     </a>
                     <a href="doctor.html" class="doctor-card">
                         <div class="doctor-photo">
-                            <img src="assets/images/doctors/latest/dr-nikita-grover.webp" alt="Dr. Nitika Grover"
+                            <img src="assets/images/doctors/latest/dr-nikita-grover.webp" alt="Dr. Nikita Grover"
                                 loading="lazy">
                         </div>
                         <div class="doctor-body">
-                            <h3>Dr. Nitika Grover</h3>
+                            <h3>Dr. Nikita Grover</h3>
                             <div class="doc-spec">Consultant – Pathology</div>
                             <div class="doc-hosp">Sukhda Multispeciality Hospital</div>
                         </div>
                     </a>
                     <a href="doctor.html" class="doctor-card">
                         <div class="doctor-photo">
-                            <img src="assets/images/unknown-doctor.webp" alt="Dr. Navtej" loading="lazy">
+                            <img src="assets/images/unknown-doctor.webp" alt="Dr. Navtej Nalwa" loading="lazy">
                         </div>
                         <div class="doctor-body">
-                            <h3>Dr. Navtej</h3>
+                            <h3>Dr. Navtej Nalwa</h3>
                             <div class="doc-spec">Consultant – Pathology</div>
                             <div class="doc-hosp">Sukhda Multispeciality Hospital</div>
                         </div>
@@ -5524,8 +5536,8 @@
                 { name: 'Dr. Ankit Gawri', sub: 'MS (Orthopaedics), FNB (Arthroplasty) • Robotic Joint Replacement', cat: 'Doctor', badge: 'doc', url: 'dr-ankit-gawri.html' },
                 { name: 'Dr. Priyanka Chhabra', sub: 'MBBS, DMRD, EDiR, DICRI • Senior Consultant Radiologist & Director', cat: 'Doctor', badge: 'doc', url: 'dr-priyanka-chhabra.html' },
                 { name: 'Dr. Sumit Grover', sub: 'MBBS, D.A. (Anaesthesiology) • Consultant — Anaesthesia & Pain Management', cat: 'Doctor', badge: 'doc', url: 'dr-sumit-grover.html' },
-                { name: 'Dr. Nitika Grover', sub: 'MD, DNB (Pathology) • Consultant — Pathology & Laboratory Medicine', cat: 'Doctor', badge: 'doc', url: 'opd-schedule.html' },
-                { name: 'Dr. Navtej', sub: 'MD (Pathology) • Consultant — Pathology & Laboratory Medicine', cat: 'Doctor', badge: 'doc', url: 'opd-schedule.html' },
+                { name: 'Dr. Nikita Grover', sub: 'MD, DNB (Pathology) • Consultant — Pathology & Laboratory Medicine', cat: 'Doctor', badge: 'doc', url: 'opd-schedule.html' },
+                { name: 'Dr. Navtej Nalwa', sub: 'MD (Pathology) • Consultant — Pathology & Laboratory Medicine', cat: 'Doctor', badge: 'doc', url: 'opd-schedule.html' },
 
                 // Specialities
                 { name: 'Medicine & Critical care', sub: 'Internal Medicine, 24/7 ICU, Infectious Diseases, Diabetes', cat: 'Speciality', badge: 'spec', url: 'medicine-and-critical-care.html' },

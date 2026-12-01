@@ -4,7 +4,7 @@ keywords = {
     'manaswi': ('Manaswi Gupta', 'assets/images/doctors/latest/dr-manaswi-gupta.webp'),
     'sumit': ('Sumit Grover', 'assets/images/doctors/latest/dr-sumit-grover.webp'),
     'nikita': ('Nikita Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
-    'nitika': ('Nitika Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
+    'nikita': ('Nikita Grover', 'assets/images/doctors/latest/dr-nikita-grover.webp'),
     'ankit': ('Ankit Gawri', 'assets/images/doctors/latest/dr-ankit-gawri.webp'),
     'priyanka': ('Priyanka Chhabra', 'assets/images/doctors/latest/dr-priyanka-chabra.webp'),
     'mohan': ('Mohan Lal', 'assets/images/doctors/latest/dr-mohanlal.webp'),
