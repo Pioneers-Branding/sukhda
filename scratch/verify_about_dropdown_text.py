@@ -4,7 +4,7 @@ import re
 files = glob.glob('*.html') + glob.glob('include/*.html')
 
 target_old = '<a href="about.html">About Sukhda</a>'
-target_new = '<a href="about.html">About Sukhda Healthcare</a>'
+target_new = '<a href="about.html">About Sukhda Hospitals</a>'
 
 count_old = 0
 count_new = 0

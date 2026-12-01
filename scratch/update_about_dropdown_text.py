@@ -5,7 +5,7 @@ files = glob.glob('*.html') + glob.glob('include/*.html')
 print(f"Checking {len(files)} files...")
 
 target = '<a href="about.html">About Sukhda</a>'
-replacement = '<a href="about.html">About Sukhda Healthcare</a>'
+replacement = '<a href="about.html">About Sukhda Hospitals</a>'
 
 updated_files = []
 
