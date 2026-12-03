@@ -31,7 +31,7 @@
         { n: 'Orthopaedic & Robotic Joint Replacement', u: 'orthopaedic-and-robotic-joint-replacement.html', h: MULTI, k: 'bone knee hip joint fracture ortho arthroscopy' },
         { n: 'Laparoscopic & General Surgery', u: 'laparoscopic-and-general-surgery.html', h: MULTI, k: 'surgery hernia gallbladder appendix laparoscopy' },
         { n: 'ENT', u: 'ent.html', h: MULTI, k: 'ear nose throat sinus hearing tonsil' },
-        { n: 'Radiodiagnosis & Imaging', u: 'radiodiagnosis-and-imaging.html', h: MULTI, k: 'ct scan mri x-ray xray ultrasound mammography imaging diagnostics 1.5t mri' },
+        { n: 'Radiodiagnosis & Imaging', u: 'radiodiagnosis-and-imaging.html', h: BOTH, k: 'ct scan mri x-ray xray ultrasound mammography imaging diagnostics 1.5t mri' },
         { n: 'Anaesthesia & Pain Management', u: 'anaesthesia-and-pain-management.html', h: BOTH, k: 'anaesthesia anesthesia pain palliative intensive' },
         { n: 'Pathology & Laboratory Medicine', u: 'pathology.html', h: BOTH, k: 'pathology lab blood test biopsy histopathology diagnostics cbc lft kft biochemistry' },
         { n: 'Physiotherapy', u: 'physiotherapy.html', h: MULTI, k: 'physio rehab neuro physiotherapy physical therapy' },
