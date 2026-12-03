@@ -961,7 +961,7 @@
 
         .hospital {
             display: grid;
-            grid-template-columns: 440px 1fr;
+            grid-template-columns: clamp(380px, 40%, 500px) 1fr;
             background: #fff;
             border-radius: 16px;
             overflow: hidden;
@@ -983,7 +983,8 @@
         .photo img {
             height: 100%;
             width: 100%;
-            object-fit: cover
+            object-fit: cover;
+            object-position: 68% 15%;
         }
 
         /* .photo img.photo-logo {
