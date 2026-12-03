@@ -1781,6 +1781,90 @@
             border: 1px solid var(--line)
         }
 
+        /* ACADEMICS ADDITIONAL STYLES */
+        .acad-jump-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px;
+        }
+
+        .acad-jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 15px;
+            border-radius: 999px;
+            font-size: 13.5px;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.12);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.24);
+            transition: all 0.2s ease;
+        }
+
+        .acad-jump-pill:hover {
+            background: #278132;
+            border-color: #278132;
+        }
+
+        .acad-jump-pill svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        .sec-acad-white {
+            padding: 72px 0;
+            background: #ffffff;
+        }
+
+        .sec-acad-soft {
+            padding: 72px 0;
+            background: #fafcff;
+            border-top: 1px solid #eef3f8;
+            border-bottom: 1px solid #eef3f8;
+        }
+
+        .acad-two-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            margin-top: 36px;
+        }
+
+        .acad-highlight-box {
+            background: linear-gradient(135deg, #f2f7fb 0%, #eaf5ec 100%);
+            border: 1px solid #cfe3d8;
+            border-radius: 16px;
+            padding: 26px 30px;
+            margin-top: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .acad-highlight-box h4 {
+            margin: 0 0 6px;
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--blue);
+        }
+
+        .acad-highlight-box p {
+            margin: 0;
+            color: #355070;
+            font-size: 15px;
+            max-width: 780px;
+        }
+
+        @media (max-width: 900px) {
+            .acad-two-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
         @media (max-width: 1080px) {
             .csr-pillars-grid {
                 grid-template-columns: repeat(2, 1fr)
@@ -2064,127 +2148,252 @@
         <div class="nav-overlay"></div>
     </header>
 
-    <!-- ACADEMICS & DNB SPOTLIGHT -->
-    <section class="sec-usaid-spotlight">
+    <!-- ACADEMICS & NBE SPOTLIGHT -->
+    <section class="sec-usaid-spotlight" id="nbe-dnb">
         <div class="wrap usaid-grid">
             <div>
-                <div class="usaid-badge"><i data-lucide="graduation-cap"></i> NBEMS Accredited DNB Teaching Centre</div>
-                <h1>Medical Academics &amp; Postgraduate Training</h1>
-                <p>Accredited by the <b>National Board of Examinations in Medical Sciences (NBEMS), New Delhi</b> for
-                    postgraduate <b>DNB – General Medicine</b> since 2022. Sukhda Multispeciality Hospital combines
-                    high-volume multi-speciality clinical care with structured academic mentorship led by
-                    AIIMS-trained faculty.</p>
-                <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
-                    <a href="medicine-and-critical-care.html" class="btn primary"><i data-lucide="stethoscope"></i> Medicine &amp; Critical Care</a>
-                    <a href="contact.html" class="btn white"><i data-lucide="mail"></i> Academic Enquiry</a>
+                <div class="usaid-badge"><i data-lucide="graduation-cap"></i> Recognized by NBE for DNB Programs</div>
+                <h1>Medical Academics, Residency &amp; Clinical Training</h1>
+                <p>Sukhda Multispeciality Hospital is recognized by the <b>National Board of Examinations in Medical
+                        Sciences (NBEMS / NBE), New Delhi</b> for postgraduate training in <b>DNB: General Medicine</b>
+                    since 2022. Alongside postgraduate medical residency, we conduct structured clinical trainings and
+                    internships for nursing students and regular Continuing Medical Education (CME) programmes.</p>
+                <div class="acad-jump-links">
+                    <a href="#dnb-programs" class="acad-jump-pill"><i data-lucide="award"></i> DNB: General Medicine</a>
+                    <a href="#nursing-training" class="acad-jump-pill"><i data-lucide="heart-handshake"></i> Nursing
+                        Trainings &amp; Internships</a>
+                    <a href="#dnb-achievements" class="acad-jump-pill"><i data-lucide="trophy"></i> DNB Candidate
+                        Achievements</a>
+                    <a href="#cme" class="acad-jump-pill"><i data-lucide="presentation"></i> CME Programmes</a>
                 </div>
             </div>
             <div>
                 <div class="usaid-stats-box">
                     <div>
-                        <div class="usaid-stat-num">NBEMS</div>
-                        <div class="usaid-stat-label">Accredited DNB – General Medicine Centre (Since 2022)</div>
+                        <div class="usaid-stat-num">NBE / NBEMS</div>
+                        <div class="usaid-stat-label">Recognized DNB: General Medicine Centre (Since 2022)</div>
                     </div>
                     <div>
                         <div class="usaid-stat-num">2 Seats</div>
-                        <div class="usaid-stat-label">Annual Postgraduate DNB Intake</div>
+                        <div class="usaid-stat-label">Annual DNB Postgraduate Intake</div>
                     </div>
                     <div>
-                        <div class="usaid-stat-num">125 Beds</div>
-                        <div class="usaid-stat-label">NABH-Accredited Teaching Hospital Ecosystem</div>
+                        <div class="usaid-stat-num">B.Sc. / GNM</div>
+                        <div class="usaid-stat-label">Nursing Student Clinical Trainings &amp; Internships</div>
                     </div>
                     <div>
-                        <div class="usaid-stat-num">AIIMS</div>
-                        <div class="usaid-stat-label">Programme Leadership &amp; Senior Clinical Mentorship</div>
+                        <div class="usaid-stat-num">Regular CME</div>
+                        <div class="usaid-stat-label">Academic Symposia, Audits &amp; Skill Workshops</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ACADEMIC PILLARS -->
-    <section class="sec-csr-pillars" id="programmes">
+    <!-- SECTION 1: RECOGNIZED BY NBE FOR DNB PROGRAMS -->
+    <section class="sec-csr-pillars" id="dnb-programs">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Academic Framework</span>
-                <h2 class="sec-title">Clinical Training &amp; Academic Pillars</h2>
-                <p class="sec-desc">A structured postgraduate learning environment built around bedside clinical acumen,
-                    critical care competence, ethical practice, and continuous academic evaluation.</p>
+                <span class="kicker">Postgraduate Medical Education</span>
+                <h2 class="sec-title">Recognized by NBE for DNB Programs</h2>
+                <p class="sec-desc">Dedicated postgraduate medical education at our 125-bedded NABH-accredited hospital
+                    under experienced, AIIMS- and PGIMER-trained clinical leadership.</p>
             </div>
 
-            <div class="csr-pillars-grid">
-                <div class="csr-card">
-                    <div class="csr-icon-wrap blue"><i data-lucide="graduation-cap"></i></div>
-                    <h3 class="csr-card-title">DNB – General Medicine Programme</h3>
-                    <p>Accredited by NBEMS New Delhi with two postgraduate seats, offering comprehensive training in
-                        acute and chronic adult medicine, inpatient wards, and outpatient clinics.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> NBEMS New Delhi Accredited (2022)</div>
+            <div class="acad-highlight-box" style="margin-top:0;margin-bottom:32px;">
+                <div>
+                    <h4><i data-lucide="stethoscope"
+                            style="width:18px;height:18px;vertical-align:middle;color:var(--green);margin-right:6px"></i>
+                        DNB: General Medicine (Accredited by NBEMS, New Delhi)</h4>
+                    <p>Accredited since <b>2022</b> with <b>two postgraduate seats</b> under the programme leadership of
+                        <b>Dr. Amit Mehta</b> (MD Medicine, AIIMS New Delhi; Ex-PGIMER Chandigarh). Residents gain deep
+                        exposure to acute and chronic adult medicine, medical ICUs, and multi-speciality diagnostics.</p>
                 </div>
+                <a href="medicine-and-critical-care.html" class="btn primary small">Explore Department &rarr;</a>
+            </div>
 
+            <div class="csr-pillars-grid" style="margin-top:0;">
                 <div class="csr-card">
-                    <div class="csr-icon-wrap"><i data-lucide="stethoscope"></i></div>
-                    <h3 class="csr-card-title">Daily Bedside Rounds &amp; ICU Exposure</h3>
-                    <p>Hands-on clinical exposure under senior consultants across Internal Medicine wards and intensive
-                        care units (ICUs), managing complex multi-system and emergency cases.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Intensive Care &amp; Emergency Training</div>
-                </div>
-
-                <div class="csr-card">
-                    <div class="csr-icon-wrap purple"><i data-lucide="book-open"></i></div>
-                    <h3 class="csr-card-title">Journal Clubs &amp; Clinical Audits</h3>
-                    <p>Regular academic schedules including journal clubs, case presentations, clinical audits, and
-                        mortality rounds designed to build evidence-based clinical judgement.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Structured Academic Calendar</div>
+                    <div class="csr-icon-wrap blue"><i data-lucide="stethoscope"></i></div>
+                    <h3 class="csr-card-title">Daily Bedside &amp; ICU Rounds</h3>
+                    <p>Structured inpatient ward rounds and intensive care unit postings covering multi-system adult
+                        illnesses, emergency stabilisation, and critical care decision-making.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Direct Consultant Supervision</div>
                 </div>
 
                 <div class="csr-card">
                     <div class="csr-icon-wrap teal"><i data-lucide="layers"></i></div>
                     <h3 class="csr-card-title">Multi-Speciality Rotations</h3>
-                    <p>Cross-departmental exposure across Cardiology (Cath Lab), Gastroenterology (Endoscopy &amp; ERCP),
-                        Nephrology &amp; Dialysis, Neurology, Oncology, and Radiodiagnosis.</p>
+                    <p>Integrated clinical postings across Interventional Cardiology (Cath Lab), Gastroenterology
+                        (Endoscopy &amp; ERCP), Nephrology &amp; Dialysis, Neurology, Oncology, and Radiodiagnosis.</p>
                     <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 17 Clinical Specialities</div>
                 </div>
 
                 <div class="csr-card">
-                    <div class="csr-icon-wrap red"><i data-lucide="users"></i></div>
-                    <h3 class="csr-card-title">Multidisciplinary &amp; Tumour Boards</h3>
-                    <p>Collaborative case discussions bringing together physicians, surgeons, medical &amp; radiation
-                        oncologists, pathologists, and radiologists for holistic patient planning.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Multidisciplinary Case Reviews</div>
-                </div>
-
-                <div class="csr-card">
-                    <div class="csr-icon-wrap"><i data-lucide="shield-check"></i></div>
-                    <h3 class="csr-card-title">NABH Quality &amp; Safety Standards</h3>
-                    <p>Training grounded in NABH accreditation protocols, infection-control bundles, clinical
-                        documentation integrity, and patient-safety benchmarks.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> NABH Accredited Hospital</div>
+                    <div class="csr-icon-wrap purple"><i data-lucide="book-open"></i></div>
+                    <h3 class="csr-card-title">Journal Clubs, Audits &amp; Thesis</h3>
+                    <p>Regular case presentations, clinical audits, mortality reviews, journal clubs, and structured
+                        research thesis mentoring aligned with NBEMS guidelines.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Evidence-Based Curriculum</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FACULTY & ACADEMIC MENTORSHIP -->
-    <section class="sec-impact-stories" id="faculty">
+    <!-- SECTION 2: NURSING STUDENT TRAININGS & INTERNSHIPS -->
+    <section class="sec-acad-white" id="nursing-training">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Academic Mentorship</span>
-                <h2 class="sec-title">Academic Leadership &amp; Teaching Faculty</h2>
-                <p class="sec-desc">Guided by experienced clinicians dedicated to mentoring the next generation of
-                    medical specialists.</p>
+                <span class="kicker">Allied Health &amp; Nursing Education</span>
+                <h2 class="sec-title">Trainings &amp; Internships for Nursing Students</h2>
+                <p class="sec-desc">Comprehensive hospital-based practical trainings and supervised clinical internships
+                    designed for B.Sc. Nursing and GNM students to build bedside confidence and NABH-standard skills.</p>
+            </div>
+
+            <div class="acad-two-grid">
+                <div class="csr-card">
+                    <div class="csr-icon-wrap"><i data-lucide="heart-handshake"></i></div>
+                    <h3 class="csr-card-title">Supervised Ward &amp; Bedside Care Postings</h3>
+                    <p>Hands-on clinical postings across medical and surgical wards covering patient assessment, vital
+                        sign charting, safe medication administration, IV cannulation, and compassionate patient
+                        communication under senior nursing supervisors.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> B.Sc. Nursing &amp; GNM Clinical Practice</div>
+                </div>
+
+                <div class="csr-card">
+                    <div class="csr-icon-wrap red"><i data-lucide="activity"></i></div>
+                    <h3 class="csr-card-title">ICU, Critical Care &amp; Emergency Exposure</h3>
+                    <p>Structured rotations in Medical &amp; Surgical ICUs and our 24/7 Emergency &amp; Trauma unit,
+                        exposing interns to multipara monitoring, ventilator nursing care, triage workflows, and acute
+                        emergency response.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> High-Acuity Critical Care Training</div>
+                </div>
+
+                <div class="csr-card">
+                    <div class="csr-icon-wrap blue"><i data-lucide="shield-check"></i></div>
+                    <h3 class="csr-card-title">OT, Cath Lab &amp; Specialty Unit Orientation</h3>
+                    <p>Practical orientation inside Modular Laminar-Airflow Operation Theatres, the Flat-Panel Cath
+                        Lab, Dialysis Centre, and Chemotherapy Daycare suites to understand sterile-field discipline and
+                        procedural assistance.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Procedural &amp; Sterile Protocols</div>
+                </div>
+
+                <div class="csr-card">
+                    <div class="csr-icon-wrap teal"><i data-lucide="clipboard-check"></i></div>
+                    <h3 class="csr-card-title">NABH Patient Safety, Infection Control &amp; BLS</h3>
+                    <p>Dedicated training sessions on NABH quality standards, hospital infection prevention bundles,
+                        biomedical waste segregation, clinical documentation, and Basic Life Support (BLS) readiness.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> NABH Quality &amp; Safety Standards</div>
+                </div>
+            </div>
+
+            <div class="acad-highlight-box">
+                <div>
+                    <h4>Interested in Nursing Internship or Clinical Posting Coordination?</h4>
+                    <p>Nursing institutions and eligible nursing students can connect with our Academic &amp; Nursing
+                        Administration Desk for scheduled clinical postings and internship enquiries.</p>
+                </div>
+                <a href="contact.html" class="btn primary small"><i data-lucide="mail"></i> Contact Academic Desk</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: ACHIEVEMENTS – DNB CANDIDATES -->
+    <section class="sec-acad-soft" id="dnb-achievements">
+        <div class="wrap">
+            <div class="sec-header">
+                <span class="kicker">Academic Excellence &amp; Outcomes</span>
+                <h2 class="sec-title">Achievements – DNB Candidates</h2>
+                <p class="sec-desc">Recognizing clinical rigour, academic presentations, research discipline, and
+                    consistent postgraduate progression of our DNB: General Medicine residents.</p>
             </div>
 
             <div class="impact-grid">
                 <div class="impact-card">
+                    <div class="impact-card-header"><i data-lucide="trophy"></i> Clinical Case Presentations</div>
+                    <h4>Grand Rounds &amp; Complex Case Management</h4>
+                    <p>DNB candidates actively lead weekly grand rounds, presenting complex diagnostic puzzles across
+                        Internal Medicine, Critical Care, Cardiology, Gastroenterology, and Oncology.</p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-card-header"><i data-lucide="file-text"></i> Research &amp; Audits</div>
+                    <h4>NBEMS Thesis &amp; Quality Audit Contributions</h4>
+                    <p>Residents complete structured clinical research dissertations and participate in hospital quality
+                        audits, antimicrobial stewardship reviews, and mortality/morbidity analyses.</p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-card-header"><i data-lucide="award"></i> Academic Progression</div>
+                    <h4>Conferences, ACLS Readiness &amp; Exam Mentorship</h4>
+                    <p>Continuous formative assessments, OSCE-style clinical evaluations, and direct mentorship from
+                        AIIMS-trained faculty prepare candidates for NBEMS examinations and independent specialist
+                        practice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: CONTINUING MEDICAL EDUCATION (CME) -->
+    <section class="sec-acad-white" id="cme">
+        <div class="wrap">
+            <div class="sec-header">
+                <span class="kicker">Lifelong Clinical Learning</span>
+                <h2 class="sec-title">Continuing Medical Education (CME)</h2>
+                <p class="sec-desc">Regular academic symposia, expert speaker sessions, and interdisciplinary workshops
+                    designed to keep clinicians, residents, and nursing teams aligned with current medical advances.</p>
+            </div>
+
+            <div class="csr-pillars-grid" style="margin-top:36px;">
+                <div class="csr-card">
+                    <div class="csr-icon-wrap blue"><i data-lucide="presentation"></i></div>
+                    <h3 class="csr-card-title">Multidisciplinary CME Symposia</h3>
+                    <p>Interactive clinical updates bringing together internal medicine specialists, cardiologists,
+                        oncologists, surgeons, and radiologists to discuss evolving evidence-based treatment guidelines.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Cross-Department Knowledge Exchange</div>
+                </div>
+
+                <div class="csr-card">
+                    <div class="csr-icon-wrap"><i data-lucide="mic"></i></div>
+                    <h3 class="csr-card-title">Faculty Lectures &amp; Clinical Webinars</h3>
+                    <p>Educational talks and webinars led by senior Sukhda faculty covering diabetes mellitus,
+                        hypertension, CAD, heart failure, newer antimicrobials, women's imaging, and thoracic
+                        emergencies.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Senior Specialist Faculty</div>
+                </div>
+
+                <div class="csr-card">
+                    <div class="csr-icon-wrap purple"><i data-lucide="heart-pulse"></i></div>
+                    <h3 class="csr-card-title">Hands-On Resuscitation &amp; Skill Workshops</h3>
+                    <p>Practical training sessions on BLS/CPR, airway &amp; emergency management, tumour board case
+                        discussions, and radiation/imaging interpretation for medical and allied teams.</p>
+                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Practical Simulation &amp; Audits</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: FACULTY & ACADEMIC MENTORSHIP -->
+    <section class="sec-acad-soft" id="faculty">
+        <div class="wrap">
+            <div class="sec-header">
+                <span class="kicker">Academic Mentorship</span>
+                <h2 class="sec-title">Academic Leadership &amp; Teaching Faculty</h2>
+                <p class="sec-desc">Guided by experienced clinicians dedicated to mentoring DNB residents and nursing
+                    trainees.</p>
+            </div>
+
+            <div class="impact-grid">
+                <div class="impact-card" style="background:#ffffff;">
                     <div class="impact-card-header"><i data-lucide="award"></i> NBEMS DNB Programme Director</div>
                     <h4>Dr. Amit Mehta</h4>
                     <p>Director &amp; Head — Internal Medicine &amp; Critical Care (MD Medicine, AIIMS New Delhi;
-                        Ex-PGIMER Chandigarh). Leads the DNB General Medicine academic curriculum and clinical
+                        Ex-PGIMER Chandigarh). Leads the DNB: General Medicine academic curriculum and clinical
                         mentorship.</p>
                     <a href="dr-amit-mehta.html" style="color:var(--green);font-weight:700;font-size:14px;margin-top:auto">View Profile &rarr;</a>
                 </div>
 
-                <div class="impact-card">
+                <div class="impact-card" style="background:#ffffff;">
                     <div class="impact-card-header"><i data-lucide="stethoscope"></i> Medicine &amp; Critical Care</div>
                     <h4>Dr. Manaswi Gupta</h4>
                     <p>Consultant Physician in Internal Medicine &amp; Critical Care (MD General Medicine, FICE),
@@ -2192,11 +2401,11 @@
                     <a href="dr-manaswi-gupta.html" style="color:var(--green);font-weight:700;font-size:14px;margin-top:auto">View Profile &rarr;</a>
                 </div>
 
-                <div class="impact-card">
+                <div class="impact-card" style="background:#ffffff;">
                     <div class="impact-card-header"><i data-lucide="scan-line"></i> Diagnostic &amp; Imaging Teaching</div>
                     <h4>Dr. Priyanka Chhabra</h4>
-                    <p>Director &amp; Senior Consultant Radiologist (DMRD, EDiR, DICRI), mentoring DNB residents in
-                        diagnostic imaging interpretation, CT, 1.5T MRI, and Tumour Board reviews.</p>
+                    <p>Director &amp; Senior Consultant Radiologist (DMRD, EDiR, DICRI), mentoring residents in
+                        diagnostic imaging interpretation, CT, 1.5T MRI, CME lectures, and Tumour Board reviews.</p>
                     <a href="dr-priyanka-chhabra.html" style="color:var(--green);font-weight:700;font-size:14px;margin-top:auto">View Profile &rarr;</a>
                 </div>
             </div>
