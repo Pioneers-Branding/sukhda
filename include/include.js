@@ -1,5 +1,5 @@
 /**
- * Sukhda Healthcare - Dynamic Include Engine
+ * Sukhda Hospitals - Dynamic Include Engine
  * Dynamically loads and synchronizes shared Header & Footer across all pages.
  * Handles active navigation state, mobile drawer, dropdowns, and Lucide icon rendering.
  */

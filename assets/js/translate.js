@@ -1,5 +1,5 @@
 /**
- * Sukhda Healthcare - English / Hindi Translation Engine
+ * Sukhda Hospitals - English / Hindi Translation Engine
  * Seamlessly integrates Google Translate Element for Hindi translation.
  * Preserves user language preference across all 46 website pages via localStorage and cookies.
  */

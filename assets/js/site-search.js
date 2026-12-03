@@ -1,5 +1,5 @@
 /**
- * Sukhda Healthcare - Site Search
+ * Sukhda Hospitals - Site Search
  * Adds a search icon to the main header and a search panel with:
  *  - free-text search across specialities, doctors and key pages
  *  - "Search by Hospital" filter (All / Multispeciality / MedPark)
@@ -76,7 +76,7 @@
         { n: 'About Sukhda', s: 'Our story, leadership & vision', u: 'about.html', h: BOTH, k: 'about history founder' },
         { n: 'Health Packages', s: 'Preventive health checkup packages', u: 'health-packages.html', h: BOTH, k: 'health package checkup full body cardiac diabetes screening' },
         { n: 'Infrastructure & Facilities', s: 'Modular OTs, ICUs, Labs & Diagnostics', u: 'infrastructure.html', h: BOTH, k: 'infrastructure facilities modular ot icu equipment technology cath lab ct scan beds' },
-        { n: 'Careers', s: 'Jobs at Sukhda Healthcare', u: 'careers.html', h: BOTH, k: 'job jobs career vacancy' },
+        { n: 'Careers', s: 'Jobs at Sukhda Hospitals', u: 'careers.html', h: BOTH, k: 'job jobs career vacancy' },
         { n: 'Media Coverage', s: 'News & press', u: 'media-coverage.html', h: BOTH, k: 'media news press' },
         { n: 'CSR', s: 'Community initiatives', u: 'csr.html', h: BOTH, k: 'csr camp community' }
     ];
@@ -236,7 +236,7 @@
         overlay.className = 'ss-overlay';
         overlay.setAttribute('role', 'dialog');
         overlay.setAttribute('aria-modal', 'true');
-        overlay.setAttribute('aria-label', 'Search Sukhda Healthcare');
+        overlay.setAttribute('aria-label', 'Search Sukhda Hospitals');
         overlay.innerHTML =
             '<div class="ss-panel">' +
             '<div class="ss-head">' +
