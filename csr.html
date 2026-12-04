@@ -1859,6 +1859,88 @@
             overflow: hidden;
         }
 
+        .reel-fallback-link {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: 100%;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .reel-fallback-link img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+
+        .reel-card:hover .reel-fallback-link img {
+            transform: scale(1.03);
+        }
+
+        .reel-fallback-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(5, 33, 89, 0.12) 0%, rgba(5, 33, 89, 0.18) 45%, rgba(5, 33, 89, 0.72) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .reel-play-circle {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: rgba(15, 23, 42, 0.62);
+            border: 2.5px solid #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .reel-card:hover .reel-play-circle {
+            transform: scale(1.08);
+            background: #278132;
+        }
+
+        .reel-play-circle svg {
+            width: 26px;
+            height: 26px;
+            margin-left: 3px;
+            fill: #ffffff;
+        }
+
+        .reel-fallback-caption {
+            position: absolute;
+            left: 14px;
+            right: 14px;
+            bottom: 46px;
+            background: rgba(5, 33, 89, 0.88);
+            backdrop-filter: blur(4px);
+            color: #ffffff;
+            padding: 10px 12px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 1.4;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .reel-fallback-caption small {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            color: #86efac;
+            margin-top: 2px;
+        }
+
         .reel-card-footer {
             padding: 12px 16px;
             display: flex;
@@ -2222,10 +2304,24 @@
 
                 <article class="reel-card">
                     <div class="reel-frame-wrap">
-                        <iframe
-                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1046706807865177%2F&amp;show_text=false&amp;width=360"
-                            title="Sukhda Hospitals CSR Reel 2" scrolling="no" allowfullscreen="true" loading="lazy"
-                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                        <a href="https://www.facebook.com/share/r/18qbdVW1uc/" target="_blank" rel="noopener"
+                            class="reel-fallback-link"
+                            aria-label="Watch Sukhda Hospitals Free Medical Camp at Matloda Village Reel on Facebook">
+                            <img src="assets/images/csr-reel-matloda.jpg"
+                                alt="Bringing Quality Healthcare to Matloda Village - Free Medical Camp Reel"
+                                loading="lazy">
+                            <div class="reel-fallback-overlay">
+                                <span class="reel-play-circle" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </span>
+                                <div class="reel-fallback-caption">
+                                    Bringing Quality Healthcare to Matloda Village
+                                    <small>Tap to watch Reel on Facebook &rarr;</small>
+                                </div>
+                            </div>
+                        </a>
                     </div>
                     <div class="reel-card-footer">
                         <span>Outreach Highlight #2</span>
