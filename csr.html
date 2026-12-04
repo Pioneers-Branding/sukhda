@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="assets/images/sukhda-favicon.png">
     <title>Corporate Social Responsibility (CSR) &amp; Community Health | Sukhda Hospitals Hisar</title>
     <meta name="description"
-        content="Discover Sukhda Hospitals' CSR initiatives, USAID SAMRIDH &amp; PAHAL partnership, rural health screening camps, subsidised dialysis support, free cancer screening, and public health programmes across Haryana.">
+        content="Discover Sukhda Hospitals' CSR initiatives, rural health outreach, community screening camps, health awareness drives, and public health programmes across Haryana.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -1810,6 +1810,101 @@
                 padding: 24px 18px
             }
         }
+
+        /* COMMUNITY OUTREACH FACEBOOK REELS */
+        .sec-csr-reels {
+            padding: 74px 0;
+            background: #fafcff;
+            border-top: 1px solid #e6eff7;
+        }
+
+        .reels-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 38px;
+        }
+
+        .reel-card {
+            background: #ffffff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(5, 33, 89, 0.06);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reel-card:hover {
+            transform: translateY(-4px);
+            border-color: #9ec0df;
+            box-shadow: 0 14px 34px rgba(5, 33, 89, 0.12);
+        }
+
+        .reel-frame-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            background: #0b1f3a;
+            overflow: hidden;
+        }
+
+        .reel-frame-wrap iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            overflow: hidden;
+        }
+
+        .reel-card-footer {
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: #ffffff;
+            border-top: 1px solid #edf3f8;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--blue);
+        }
+
+        .reel-card-footer a {
+            color: var(--green);
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .reel-card-footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 1180px) {
+            .reels-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 860px) {
+            .reels-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 540px) {
+            .reels-grid {
+                grid-template-columns: 1fr;
+                max-width: 360px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
     </style>
     <link rel="stylesheet" href="assets/css/translate.css">
     <link rel="stylesheet" href="include/header-footer.css?v=20261125">
@@ -2065,16 +2160,16 @@
     </header>
 
 
-    <!-- USAID SAMRIDH & PAHEL SPOTLIGHT -->
+    <!-- COMMUNITY OUTREACH SPOTLIGHT -->
     <section class="sec-usaid-spotlight">
         <div class="wrap usaid-grid">
             <div>
-                <div class="usaid-badge"><i data-lucide="globe"></i> Strategic CSR Alliance</div>
-                <h2>Partnering with USAID SAMRIDH &amp; PAHAL for Rural Health Resilience</h2>
-                <p>Sukhda Hospitals partnered with the <b>USAID SAMRIDH Healthcare Blended Finance Facility</b> and
-                    <b>PAHAL</b> to strengthen primary and secondary healthcare infrastructure across eight underserved
-                    rural blocks in western Haryana. Through mobile diagnostic units, village-level telemedicine
-                    screening hubs, and maternal and child health follow-ups.
+                <div class="usaid-badge"><i data-lucide="heart-handshake"></i> Community Outreach &amp; CSR</div>
+                <h2>Strengthening Rural Health Resilience Across Haryana</h2>
+                <p>Through Sukhda Hospitals' dedicated community outreach programmes, our medical teams extend primary
+                    and secondary healthcare services across underserved rural blocks in western Haryana — delivering
+                    mobile diagnostic support, village-level screening camps, telemedicine linkages, and maternal and
+                    child health follow-ups.
                 </p>
             </div>
             <div>
@@ -2100,121 +2195,114 @@
         </div>
     </section>
 
-    <!-- CSR PILLARS SECTION -->
-    <section class="sec-csr-pillars" id="initiatives">
+    <!-- COMMUNITY OUTREACH REELS -->
+    <section class="sec-csr-reels" id="csr-reels">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Core Pillars of Action</span>
-                <h2 class="sec-title">Our Community Initiatives</h2>
-                <p class="sec-desc">Targeted healthcare programmes designed to bridge the urban–rural healthcare divide,
-                    promote early detection, and provide safety nets for underprivileged families.</p>
+                <span class="kicker">Community Moments</span>
+                <h2 class="sec-title">CSR &amp; Outreach Reels</h2>
+                <p class="sec-desc">Highlights from Sukhda Hospitals' rural health camps, awareness drives, and
+                    community initiatives across Haryana.</p>
             </div>
 
-            <div class="csr-pillars-grid">
-                <!-- PILLAR 1: RURAL CAMPS -->
-                <div class="csr-card">
-                    <div class="csr-icon-wrap"><i data-lucide="map-pin"></i></div>
-                    <h3 class="csr-card-title">Free Rural Multispeciality Camps</h3>
-                    <p>Regular on-ground medical camps in remote villages across Hisar, Hansi, Narnaund, and Barwala.
-                        Senior physicians, gynaecologists, and paediatricians provide community health check-ups, ECGs,
-                        blood
-                        glucose tests, and free prescription medicines.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 120+ Village Camps Completed Annually
+            <div class="reels-grid">
+                <article class="reel-card">
+                    <div class="reel-frame-wrap">
+                        <iframe
+                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1279753754234546%2F&amp;show_text=false&amp;width=360"
+                            title="Sukhda Hospitals CSR Reel 1" scrolling="no" allowfullscreen="true" loading="lazy"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
                     </div>
-                </div>
-
-                <!-- PILLAR 2: CANCER SCREENING -->
-                <div class="csr-card">
-                    <div class="csr-icon-wrap red"><i data-lucide="ribbon"></i></div>
-                    <h3 class="csr-card-title">Community Cancer Screening Clinics</h3>
-                    <p>In association with Sukhda MedPark oncology specialists, we conduct free oral, breast, and
-                        cervical cancer awareness and screening clinics to help detect cancers at an early stage, when
-                        treatment is generally most effective.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 12,000+ Screenings Conducted</div>
-                </div>
-
-                <!-- PILLAR 3: SUBSIDIZED DIALYSIS -->
-                <div class="csr-card">
-                    <div class="csr-icon-wrap teal"><i data-lucide="droplets"></i></div>
-                    <h3 class="csr-card-title">Subsidised &amp; BPL Dialysis Support</h3>
-                    <p>Ensuring that no chronic kidney disease (CKD) patient goes without life-saving haemodialysis due
-                        to
-                        poverty. We provide highly subsidised and trust-funded dialysis slots using world-class
-                        Fresenius dialysis machines and RO water treatment.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 5,000+ Subsidised Sessions Delivered
+                    <div class="reel-card-footer">
+                        <span>Outreach Highlight #1</span>
+                        <a href="https://www.facebook.com/share/r/1QfvvgvFkV/" target="_blank" rel="noopener">Watch on
+                            Facebook <i data-lucide="external-link" style="width:14px;height:14px"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <!-- PILLAR 4: AYUSHMAN HELP DESK -->
-                <div class="csr-card">
-                    <div class="csr-icon-wrap blue"><i data-lucide="shield-check"></i></div>
-                    <h3 class="csr-card-title">Ayushman PM-JAY &amp; Chirayu Facilitation</h3>
-                    <p>Dedicated on-campus helpdesks and village facilitation camps to assist eligible BPL families in
-                        creating Ayushman Cards and receiving 100% cashless treatment across medical and surgical
-                        super-specialities.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 100% Cashless Patient Navigation</div>
-                </div>
-
-                <!-- PILLAR 5: BLOOD DONATION -->
-                <div class="csr-card">
-                    <div class="csr-icon-wrap red"><i data-lucide="heart"></i></div>
-                    <h3 class="csr-card-title">Voluntary Blood Donation Drives</h3>
-                    <p>Large-scale quarterly voluntary blood donation camps organised in partnership with the Red Cross
-                        Society, the Rotary Club, and educational institutions, maintaining an active emergency
-                        rare-blood donor
-                        registry.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 2,500+ Units Donated Annually</div>
-                </div>
-
-                <!-- PILLAR 6: SCHOOL HEALTH & CPR -->
-                <div class="csr-card">
-                    <div class="csr-icon-wrap purple"><i data-lucide="graduation-cap"></i></div>
-                    <h3 class="csr-card-title">School Health, Nutrition &amp; CPR Training</h3>
-                    <p>Adolescent anaemia screening drives for schoolgirls, nutritional counselling in rural schools,
-                        and hands-on CPR / Basic Life Support (BLS) training for college students, police personnel, and
-                        auto-rickshaw drivers.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 15,000+ Students &amp; Youths Trained
+                <article class="reel-card">
+                    <div class="reel-frame-wrap">
+                        <iframe
+                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1046706807865177%2F&amp;show_text=false&amp;width=360"
+                            title="Sukhda Hospitals CSR Reel 2" scrolling="no" allowfullscreen="true" loading="lazy"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <div class="reel-card-footer">
+                        <span>Outreach Highlight #2</span>
+                        <a href="https://www.facebook.com/share/r/18qbdVW1uc/" target="_blank" rel="noopener">Watch on
+                            Facebook <i data-lucide="external-link" style="width:14px;height:14px"></i></a>
+                    </div>
+                </article>
 
-    <!-- IMPACT STORIES -->
-    <section class="sec-impact-stories">
-        <div class="wrap">
-            <div class="sec-header">
-                <span class="kicker">Real-World Impact</span>
-                <h2 class="sec-title">Stories from the Field</h2>
-                <p class="sec-desc">How our community healthcare drives are making a tangible difference in rural
-                    Haryana.</p>
-            </div>
+                <article class="reel-card">
+                    <div class="reel-frame-wrap">
+                        <iframe
+                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1557381542713295%2F&amp;show_text=false&amp;width=360"
+                            title="Sukhda Hospitals CSR Reel 3" scrolling="no" allowfullscreen="true" loading="lazy"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                    </div>
+                    <div class="reel-card-footer">
+                        <span>Outreach Highlight #3</span>
+                        <a href="https://www.facebook.com/share/r/1ExhgSVRmy/" target="_blank" rel="noopener">Watch on
+                            Facebook <i data-lucide="external-link" style="width:14px;height:14px"></i></a>
+                    </div>
+                </article>
 
-            <div class="impact-grid">
-                <div class="impact-card">
-                    <div class="impact-card-header"><i data-lucide="map-pin"></i> Village Rawalwas Khurd, Hisar</div>
-                    <h4>Early Detection of Cervical Pre-Cancer in a 45-Year-Old Homemaker</h4>
-                    <p>During a Sukhda MedPark rural screening camp, Smt. Kamlesh was diagnosed with early-stage
-                        cervical dysplasia. She was promptly treated at MedPark with full financial assistance and is
-                        now healthy.</p>
-                </div>
+                <article class="reel-card">
+                    <div class="reel-frame-wrap">
+                        <iframe
+                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4650395368527238%2F&amp;show_text=false&amp;width=360"
+                            title="Sukhda Hospitals CSR Reel 4" scrolling="no" allowfullscreen="true" loading="lazy"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                    </div>
+                    <div class="reel-card-footer">
+                        <span>Outreach Highlight #4</span>
+                        <a href="https://www.facebook.com/share/r/18q8T39CLH/" target="_blank" rel="noopener">Watch on
+                            Facebook <i data-lucide="external-link" style="width:14px;height:14px"></i></a>
+                    </div>
+                </article>
 
-                <div class="impact-card">
-                    <div class="impact-card-header"><i data-lucide="map-pin"></i> Village Sisai, Hansi Block</div>
-                    <h4>180+ Farmers Screened for Silent Hypertension &amp; Diabetes</h4>
-                    <p>Our mobile medical van conducted blood pressure, point-of-care HbA1c and ECG checks, identifying
-                        42 previously
-                        undiagnosed hypertensive patients who were provided free essential medications and dietary
-                        counselling.</p>
-                </div>
+                <article class="reel-card">
+                    <div class="reel-frame-wrap">
+                        <iframe
+                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1495571201828383%2F&amp;show_text=false&amp;width=360"
+                            title="Sukhda Hospitals CSR Reel 5" scrolling="no" allowfullscreen="true" loading="lazy"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                    </div>
+                    <div class="reel-card-footer">
+                        <span>Outreach Highlight #5</span>
+                        <a href="https://www.facebook.com/share/r/1F75567j1G/" target="_blank" rel="noopener">Watch on
+                            Facebook <i data-lucide="external-link" style="width:14px;height:14px"></i></a>
+                    </div>
+                </article>
 
-                <div class="impact-card">
-                    <div class="impact-card-header"><i data-lucide="map-pin"></i> Government Senior Secondary School,
-                        Hisar</div>
-                    <h4>Hands-Only CPR Training for 350 College Students</h4>
-                    <p>Sukhda's emergency medicine faculty conducted practical mannequin simulation sessions, training
-                        young citizens as first responders to out-of-hospital cardiac arrests.</p>
-                </div>
+                <article class="reel-card">
+                    <div class="reel-frame-wrap">
+                        <iframe
+                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F891271993970977%2F&amp;show_text=false&amp;width=360"
+                            title="Sukhda Hospitals CSR Reel 6" scrolling="no" allowfullscreen="true" loading="lazy"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                    </div>
+                    <div class="reel-card-footer">
+                        <span>Outreach Highlight #6</span>
+                        <a href="https://www.facebook.com/share/r/1A6wZx7o9b/" target="_blank" rel="noopener">Watch on
+                            Facebook <i data-lucide="external-link" style="width:14px;height:14px"></i></a>
+                    </div>
+                </article>
+
+                <article class="reel-card">
+                    <div class="reel-frame-wrap">
+                        <iframe
+                            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1007421078570657%2F&amp;show_text=false&amp;width=360"
+                            title="Sukhda Hospitals CSR Reel 7" scrolling="no" allowfullscreen="true" loading="lazy"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                    </div>
+                    <div class="reel-card-footer">
+                        <span>Outreach Highlight #7</span>
+                        <a href="https://www.facebook.com/share/r/1FqnEZ7Lmv/" target="_blank" rel="noopener">Watch on
+                            Facebook <i data-lucide="external-link" style="width:14px;height:14px"></i></a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
