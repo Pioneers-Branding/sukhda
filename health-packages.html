@@ -1565,11 +1565,11 @@
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="pkgPatientName">Full Name *</label>
-                    <input type="text" id="pkgPatientName" class="form-input" required placeholder="e.g. Ramesh Kumar">
+                    <input type="text" id="pkgPatientName" class="form-input" data-validate="name" required placeholder="e.g. Ramesh Kumar">
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="pkgMobile">Mobile Number *</label>
-                    <input type="tel" id="pkgMobile" class="form-input" required pattern="[0-9]{10}"
+                    <input type="tel" id="pkgMobile" class="form-input" data-validate="phone" inputmode="numeric" maxlength="10" required pattern="[6-9][0-9]{9}"
                         placeholder="10-digit mobile number">
                 </div>
                 <div class="form-group">
@@ -1741,6 +1741,7 @@
     <!-- SCRIPTS -->
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
     <script src="assets/js/translate.js?v=20261123"></script>
+    <script src="assets/js/form-validate.js?v=20261205"></script>
     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <script src="include/include.js"></script>
     <script src="assets/js/directions.js"></script>
