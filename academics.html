@@ -5,9 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="icon" type="image/png" href="assets/images/sukhda-favicon.png">
-    <title>Academics &amp; NBEMS DNB Teaching Centre | Sukhda Hospitals Hisar</title>
+    <title>DNB Courses | NBE Recognized DNB Teaching Centre | Sukhda Hospitals Hisar</title>
     <meta name="description"
-        content="Explore medical academics and postgraduate residency training at Sukhda Multispeciality Hospital, Hisar — an NBEMS-accredited DNB General Medicine Teaching Centre led by AIIMS-trained faculty.">
+        content="DNB courses at Sukhda Multispeciality Hospital, Hisar — an NBE-recognized DNB teaching centre: course overview, eligibility, duration, faculty, training facilities, how to apply and track record of DNB residents.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -1894,6 +1894,426 @@
                 padding: 24px 18px
             }
         }
+
+        /* DNB COURSE DETAILS, TRACK RECORD & HOW TO APPLY */
+        .acad-intro {
+            max-width: 900px;
+            margin: 0 auto 36px;
+            text-align: center;
+            color: #355070;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .acad-info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .acad-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .acad-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14.5px;
+            color: #355070;
+            line-height: 1.55;
+        }
+
+        .acad-list li svg {
+            width: 17px;
+            height: 17px;
+            color: var(--green);
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        .acad-list.two-col {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px 28px;
+        }
+
+        .acad-duration {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+
+        .acad-duration-tile {
+            background: var(--pale);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 18px 14px;
+            text-align: center;
+        }
+
+        .acad-duration-tile b {
+            display: block;
+            font-size: 34px;
+            line-height: 1;
+            font-weight: 800;
+            color: var(--green);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .acad-duration-tile span {
+            display: block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--blue);
+            margin-top: 6px;
+        }
+
+        .acad-duration-tile small {
+            display: block;
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 2px;
+        }
+
+        .acad-note {
+            margin: 14px 0 0;
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.55;
+        }
+
+        .acad-accred-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--green-light);
+            border: 1px solid #b9dcc0;
+            color: var(--green);
+            font-size: 12.5px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            padding: 6px 12px;
+            border-radius: 999px;
+            width: fit-content;
+        }
+
+        .acad-accred-badge svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        .acad-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            margin-top: 36px;
+        }
+
+        .acad-step {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 26px 22px;
+            position: relative;
+            box-shadow: 0 6px 22px rgba(5, 33, 89, 0.04);
+        }
+
+        .acad-step-num {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: var(--blue);
+            color: #fff;
+            font-weight: 800;
+            font-size: 18px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 14px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .acad-step h4 {
+            margin: 0 0 8px;
+            font-size: 16.5px;
+            font-weight: 800;
+            color: var(--blue);
+            line-height: 1.3;
+        }
+
+        .acad-step p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.55;
+        }
+
+        .sec-acad-apply {
+            padding: 72px 0;
+            background: linear-gradient(135deg, #f2f7fb 0%, #eaf5ec 100%);
+        }
+
+        .acad-contact-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 28px;
+            margin-top: 36px;
+        }
+
+        .acad-contact-card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 6px 22px rgba(5, 33, 89, 0.04);
+        }
+
+        .acad-contact-card h4 {
+            margin: 0 0 16px;
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--blue);
+        }
+
+        .acad-contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .acad-contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 14.5px;
+            color: #355070;
+            line-height: 1.5;
+        }
+
+        .acad-contact-item svg {
+            width: 18px;
+            height: 18px;
+            color: var(--green);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .acad-contact-item b {
+            display: block;
+            font-size: 12.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--muted);
+            font-weight: 700;
+        }
+
+        .acad-contact-item a {
+            color: var(--blue);
+            font-weight: 700;
+        }
+
+        .acad-contact-item a:hover {
+            color: var(--green);
+        }
+
+        .acad-contact-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 22px;
+        }
+
+        .acad-table-card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            box-shadow: 0 6px 24px rgba(5, 33, 89, 0.06);
+            overflow: hidden;
+            margin-top: 36px;
+        }
+
+        .acad-table-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            padding: 18px 22px;
+            border-bottom: 1px solid var(--line);
+            background: #fafcff;
+        }
+
+        .acad-table-head h3 {
+            margin: 0;
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--blue);
+        }
+
+        .acad-legend {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .acad-table-wrap {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .acad-table {
+            width: 100%;
+            min-width: 960px;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .acad-table thead th {
+            background: var(--blue);
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            font-size: 12.5px;
+            font-weight: 800;
+            padding: 14px 16px;
+            letter-spacing: 0.3px;
+            line-height: 1.35;
+            vertical-align: middle;
+            border-bottom: 2px solid #02173e;
+        }
+
+        .acad-table tbody tr {
+            border-bottom: 1px solid #edf2f7;
+            transition: background 0.15s ease;
+        }
+
+        .acad-table tbody tr:hover {
+            background: #f8fbfe;
+        }
+
+        .acad-table tbody td {
+            padding: 14px 16px;
+            vertical-align: middle;
+            font-size: 14px;
+            color: #355070;
+        }
+
+        .acad-table tbody td:first-child {
+            font-weight: 700;
+            color: var(--blue);
+        }
+
+        .acad-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 11px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+
+        .acad-status::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: currentColor;
+        }
+
+        .acad-status.passed {
+            background: #eaf5ec;
+            color: #1f6b28;
+        }
+
+        .acad-status.awaited {
+            background: #fff7e6;
+            color: #b45309;
+        }
+
+        .acad-status.ongoing {
+            background: #eff6ff;
+            color: #1d4ed8;
+        }
+
+        .acad-status.left {
+            background: #fef2f2;
+            color: #b91c1c;
+        }
+
+        .acad-status.pending {
+            background: #f1f5f9;
+            color: #475569;
+        }
+
+        .acad-table-foot {
+            padding: 14px 22px;
+            font-size: 13px;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            background: #fafcff;
+            line-height: 1.55;
+        }
+
+        @media (max-width: 1080px) {
+            .acad-info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .acad-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .acad-contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .acad-info-grid,
+            .acad-steps,
+            .acad-list.two-col {
+                grid-template-columns: 1fr;
+            }
+
+            .acad-table-head {
+                padding: 16px;
+            }
+        }
+
+        .acad-duration.single {
+            grid-template-columns: 1fr;
+        }
+
+        .acad-contact-grid.single {
+            grid-template-columns: minmax(0, 720px);
+            justify-content: center;
+        }
+
+        .acad-olist {
+            margin: 0;
+            padding-left: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 14.5px;
+            color: #355070;
+            line-height: 1.55;
+        }
+
+        .acad-olist li::marker {
+            color: var(--green);
+            font-weight: 800;
+        }
     </style>
     <link rel="stylesheet" href="assets/css/translate.css">
     <link rel="stylesheet" href="include/header-footer.css?v=20261125">
@@ -2152,262 +2572,340 @@
     <section class="sec-usaid-spotlight" id="nbe-dnb">
         <div class="wrap usaid-grid">
             <div>
-                <div class="usaid-badge"><i data-lucide="graduation-cap"></i> Recognized by NBE for DNB Programs</div>
-                <h1>Medical Academics, Residency &amp; Clinical Training</h1>
-                <p>Sukhda Multispeciality Hospital is recognized by the <b>National Board of Examinations in Medical
-                        Sciences (NBEMS / NBE), New Delhi</b> for postgraduate training in <b>DNB: General Medicine</b>
-                    since 2022. Alongside postgraduate medical residency, we conduct structured clinical trainings and
-                    internships for nursing students and regular Continuing Medical Education (CME) programmes.</p>
+                <div class="usaid-badge"><i data-lucide="graduation-cap"></i> NBE Recognized DNB Programs</div>
+                <h1>DNB Courses &mdash; Postgraduate Medical Education</h1>
+                <p>Sukhda Multispeciality Hospital, Hisar is recognized by the <b>National Board of Examinations (NBE),
+                        New Delhi</b> for Diplomate of National Board (DNB) postgraduate training. Explore the course
+                    overview, eligibility, duration, faculty, training facilities, admission process and the track
+                    record of our DNB residents below.</p>
                 <div class="acad-jump-links">
-                    <a href="#dnb-programs" class="acad-jump-pill"><i data-lucide="award"></i> DNB: General Medicine</a>
-                    <a href="#nursing-training" class="acad-jump-pill"><i data-lucide="heart-handshake"></i> Nursing
-                        Trainings &amp; Internships</a>
-                    <a href="#dnb-achievements" class="acad-jump-pill"><i data-lucide="trophy"></i> DNB Candidate
-                        Achievements</a>
-                    <a href="#cme" class="acad-jump-pill"><i data-lucide="presentation"></i> CME Programmes</a>
+                    <a href="#dnb-course" class="acad-jump-pill"><i data-lucide="book-open"></i> Courses Overview</a>
+                    <a href="#eligibility" class="acad-jump-pill"><i data-lucide="clipboard-list"></i> Eligibility &amp;
+                        Duration</a>
+                    <a href="#how-to-apply" class="acad-jump-pill"><i data-lucide="file-check"></i> How to Apply</a>
+                    <a href="#dnb-track-record" class="acad-jump-pill"><i data-lucide="table"></i> Track Record</a>
                 </div>
             </div>
             <div>
                 <div class="usaid-stats-box">
                     <div>
                         <div class="usaid-stat-num">NBE / NBEMS</div>
-                        <div class="usaid-stat-label">Recognized DNB: General Medicine Centre (Since 2022)</div>
+                        <div class="usaid-stat-label">Recognized DNB Teaching Centre, New Delhi</div>
                     </div>
                     <div>
-                        <div class="usaid-stat-num">2 Seats</div>
-                        <div class="usaid-stat-label">Annual DNB Postgraduate Intake</div>
+                        <div class="usaid-stat-num">2 Specialties</div>
+                        <div class="usaid-stat-label">General Surgery &amp; General Medicine</div>
                     </div>
                     <div>
-                        <div class="usaid-stat-num">B.Sc. / GNM</div>
-                        <div class="usaid-stat-label">Nursing Student Clinical Trainings &amp; Internships</div>
+                        <div class="usaid-stat-num">3 Years</div>
+                        <div class="usaid-stat-label">Primary DNB (Post MBBS) Course Duration</div>
                     </div>
                     <div>
-                        <div class="usaid-stat-num">Regular CME</div>
-                        <div class="usaid-stat-label">Academic Symposia, Audits &amp; Skill Workshops</div>
+                        <div class="usaid-stat-num">24x7</div>
+                        <div class="usaid-stat-label">ICU &amp; Critical Care Training Exposure</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 1: RECOGNIZED BY NBE FOR DNB PROGRAMS -->
-    <section class="sec-csr-pillars" id="dnb-programs">
+    <!-- SECTION 1: COURSES OVERVIEW, SPECIALTIES, DURATION & ACCREDITATION -->
+    <section class="sec-acad-white" id="dnb-course">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Postgraduate Medical Education</span>
-                <h2 class="sec-title">Recognized by NBE for DNB Programs</h2>
-                <p class="sec-desc">Dedicated postgraduate medical education at our 125-bedded NABH-accredited hospital
-                    under experienced, AIIMS- and PGIMER-trained clinical leadership.</p>
+                <span class="kicker">DNB Courses</span>
+                <h2 class="sec-title">Courses Overview</h2>
+                <p class="sec-desc">The DNB (Diplomate of National Board) program at Sukhda Multispeciality Hospital
+                    provides comprehensive clinical training and academic excellence aligned with the National Board of
+                    Examinations (NBE) standards. Recognized for high patient volume, diverse cases, and committed
+                    faculty, we ensure a structured, enriching learning experience.</p>
             </div>
 
-            <div class="acad-highlight-box" style="margin-top:0;margin-bottom:32px;">
-                <div>
-                    <h4><i data-lucide="stethoscope"
-                            style="width:18px;height:18px;vertical-align:middle;color:var(--green);margin-right:6px"></i>
-                        DNB: General Medicine (Accredited by NBEMS, New Delhi)</h4>
-                    <p>Accredited since <b>2022</b> with <b>two postgraduate seats</b> under the programme leadership of
-                        <b>Dr. Amit Mehta</b> (MD Medicine, AIIMS New Delhi; Ex-PGIMER Chandigarh). Residents gain deep
-                        exposure to acute and chronic adult medicine, medical ICUs, and multi-speciality diagnostics.</p>
-                </div>
-                <a href="medicine-and-critical-care.html" class="btn primary small">Explore Department &rarr;</a>
-            </div>
-
-            <div class="csr-pillars-grid" style="margin-top:0;">
+            <div class="acad-info-grid">
                 <div class="csr-card">
                     <div class="csr-icon-wrap blue"><i data-lucide="stethoscope"></i></div>
-                    <h3 class="csr-card-title">Daily Bedside &amp; ICU Rounds</h3>
-                    <p>Structured inpatient ward rounds and intensive care unit postings covering multi-system adult
-                        illnesses, emergency stabilisation, and critical care decision-making.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Direct Consultant Supervision</div>
+                    <h3 class="csr-card-title">Specialties Offered</h3>
+                    <ul class="acad-list">
+                        <li><i data-lucide="check-circle"></i><span>General Surgery</span></li>
+                        <li><i data-lucide="check-circle"></i><span>General Medicine</span></li>
+                    </ul>
                 </div>
 
                 <div class="csr-card">
-                    <div class="csr-icon-wrap teal"><i data-lucide="layers"></i></div>
-                    <h3 class="csr-card-title">Multi-Speciality Rotations</h3>
-                    <p>Integrated clinical postings across Interventional Cardiology (Cath Lab), Gastroenterology
-                        (Endoscopy &amp; ERCP), Nephrology &amp; Dialysis, Neurology, Oncology, and Radiodiagnosis.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> 17 Clinical Specialities</div>
+                    <div class="csr-icon-wrap teal"><i data-lucide="calendar-clock"></i></div>
+                    <h3 class="csr-card-title">Course Duration</h3>
+                    <div class="acad-duration single">
+                        <div class="acad-duration-tile">
+                            <b>3</b>
+                            <span>Years</span>
+                            <small>(Post MBBS)</small>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="csr-card">
-                    <div class="csr-icon-wrap purple"><i data-lucide="book-open"></i></div>
-                    <h3 class="csr-card-title">Journal Clubs, Audits &amp; Thesis</h3>
-                    <p>Regular case presentations, clinical audits, mortality reviews, journal clubs, and structured
-                        research thesis mentoring aligned with NBEMS guidelines.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Evidence-Based Curriculum</div>
+                    <div class="csr-icon-wrap"><i data-lucide="badge-check"></i></div>
+                    <h3 class="csr-card-title">Affiliation &amp; Accreditation</h3>
+                    <div class="acad-accred-badge"><i data-lucide="shield-check"></i> NBE Recognized</div>
+                    <ul class="acad-list">
+                        <li><i data-lucide="check-circle"></i><span>Recognized by the National Board of Examinations
+                                (NBE), New Delhi</span></li>
+                        <li><i data-lucide="check-circle"></i><span>Accredited for DNB &ndash; General Medicine</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 2: NURSING STUDENT TRAININGS & INTERNSHIPS -->
-    <section class="sec-acad-white" id="nursing-training">
+    <!-- SECTION 2: ELIGIBILITY, FACULTY & TRAINING FACILITIES -->
+    <section class="sec-acad-soft" id="eligibility">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Allied Health &amp; Nursing Education</span>
-                <h2 class="sec-title">Trainings &amp; Internships for Nursing Students</h2>
-                <p class="sec-desc">Comprehensive hospital-based practical trainings and supervised clinical internships
-                    designed for B.Sc. Nursing and GNM students to build bedside confidence and NABH-standard skills.</p>
+                <span class="kicker">Admission Requirements</span>
+                <h2 class="sec-title">Eligibility Criteria</h2>
+            </div>
+
+            <div class="acad-two-grid" style="margin-top:0;">
+                <div class="csr-card">
+                    <div class="csr-icon-wrap purple"><i data-lucide="clipboard-list"></i></div>
+                    <h3 class="csr-card-title">Primary DNB (Post MBBS &ndash; 3 Years)</h3>
+                    <ul class="acad-list">
+                        <li><i data-lucide="check-circle"></i><span>MBBS degree or an equivalent qualification
+                                recognized by the National Medical Commission (NMC).</span></li>
+                        <li><i data-lucide="check-circle"></i><span>Qualified in NEET-PG as per NBEMS/NBE
+                                guidelines.</span></li>
+                    </ul>
+                </div>
+
+                <div class="csr-card">
+                    <div class="csr-icon-wrap purple"><i data-lucide="clipboard-list"></i></div>
+                    <h3 class="csr-card-title">Secondary DNB (Post Diploma &ndash; 2 Years)</h3>
+                    <ul class="acad-list">
+                        <li><i data-lucide="check-circle"></i><span>Possession of a recognized Post Graduate Diploma in
+                                the relevant specialty from an NMC/NBEMS-recognized institution.</span></li>
+                        <li><i data-lucide="check-circle"></i><span>Qualified in DNB-PDCET (Post Diploma Centralized
+                                Entrance Test) as per NBEMS guidelines.</span></li>
+                    </ul>
+                </div>
             </div>
 
             <div class="acad-two-grid">
                 <div class="csr-card">
-                    <div class="csr-icon-wrap"><i data-lucide="heart-handshake"></i></div>
-                    <h3 class="csr-card-title">Supervised Ward &amp; Bedside Care Postings</h3>
-                    <p>Hands-on clinical postings across medical and surgical wards covering patient assessment, vital
-                        sign charting, safe medication administration, IV cannulation, and compassionate patient
-                        communication under senior nursing supervisors.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> B.Sc. Nursing &amp; GNM Clinical Practice</div>
+                    <div class="csr-icon-wrap red"><i data-lucide="users"></i></div>
+                    <h3 class="csr-card-title">Faculty and Mentors</h3>
+                    <ol class="acad-olist">
+                        <li>Students are guided, monitored, and evaluated under the supervision of experienced faculty
+                            members and departmental HODs during their rotational postings.</li>
+                        <li>Regular training sessions and performance evaluations are conducted by experienced medical
+                            professionals.</li>
+                        <li>Upskilling opportunities are provided through external CMEs, workshops, presentations, and
+                            virtual lectures by renowned national and international faculty members.</li>
+                        <li>Access to the latest national and international medical books and journals.</li>
+                    </ol>
                 </div>
 
                 <div class="csr-card">
-                    <div class="csr-icon-wrap red"><i data-lucide="activity"></i></div>
-                    <h3 class="csr-card-title">ICU, Critical Care &amp; Emergency Exposure</h3>
-                    <p>Structured rotations in Medical &amp; Surgical ICUs and our 24/7 Emergency &amp; Trauma unit,
-                        exposing interns to multipara monitoring, ventilator nursing care, triage workflows, and acute
-                        emergency response.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> High-Acuity Critical Care Training</div>
-                </div>
-
-                <div class="csr-card">
-                    <div class="csr-icon-wrap blue"><i data-lucide="shield-check"></i></div>
-                    <h3 class="csr-card-title">OT, Cath Lab &amp; Specialty Unit Orientation</h3>
-                    <p>Practical orientation inside Modular Laminar-Airflow Operation Theatres, the Flat-Panel Cath
-                        Lab, Dialysis Centre, and Chemotherapy Daycare suites to understand sterile-field discipline and
-                        procedural assistance.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Procedural &amp; Sterile Protocols</div>
-                </div>
-
-                <div class="csr-card">
-                    <div class="csr-icon-wrap teal"><i data-lucide="clipboard-check"></i></div>
-                    <h3 class="csr-card-title">NABH Patient Safety, Infection Control &amp; BLS</h3>
-                    <p>Dedicated training sessions on NABH quality standards, hospital infection prevention bundles,
-                        biomedical waste segregation, clinical documentation, and Basic Life Support (BLS) readiness.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> NABH Quality &amp; Safety Standards</div>
-                </div>
-            </div>
-
-            <div class="acad-highlight-box">
-                <div>
-                    <h4>Interested in Nursing Internship or Clinical Posting Coordination?</h4>
-                    <p>Nursing institutions and eligible nursing students can connect with our Academic &amp; Nursing
-                        Administration Desk for scheduled clinical postings and internship enquiries.</p>
-                </div>
-                <a href="contact.html" class="btn primary small"><i data-lucide="mail"></i> Contact Academic Desk</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION 3: ACHIEVEMENTS – DNB CANDIDATES -->
-    <section class="sec-acad-soft" id="dnb-achievements">
-        <div class="wrap">
-            <div class="sec-header">
-                <span class="kicker">Academic Excellence &amp; Outcomes</span>
-                <h2 class="sec-title">Achievements – DNB Candidates</h2>
-                <p class="sec-desc">Recognizing clinical rigour, academic presentations, research discipline, and
-                    consistent postgraduate progression of our DNB: General Medicine residents.</p>
-            </div>
-
-            <div class="impact-grid">
-                <div class="impact-card">
-                    <div class="impact-card-header"><i data-lucide="trophy"></i> Clinical Case Presentations</div>
-                    <h4>Grand Rounds &amp; Complex Case Management</h4>
-                    <p>DNB candidates actively lead weekly grand rounds, presenting complex diagnostic puzzles across
-                        Internal Medicine, Critical Care, Cardiology, Gastroenterology, and Oncology.</p>
-                </div>
-
-                <div class="impact-card">
-                    <div class="impact-card-header"><i data-lucide="file-text"></i> Research &amp; Audits</div>
-                    <h4>NBEMS Thesis &amp; Quality Audit Contributions</h4>
-                    <p>Residents complete structured clinical research dissertations and participate in hospital quality
-                        audits, antimicrobial stewardship reviews, and mortality/morbidity analyses.</p>
-                </div>
-
-                <div class="impact-card">
-                    <div class="impact-card-header"><i data-lucide="award"></i> Academic Progression</div>
-                    <h4>Conferences, ACLS Readiness &amp; Exam Mentorship</h4>
-                    <p>Continuous formative assessments, OSCE-style clinical evaluations, and direct mentorship from
-                        AIIMS-trained faculty prepare candidates for NBEMS examinations and independent specialist
-                        practice.</p>
+                    <div class="csr-icon-wrap blue"><i data-lucide="hospital"></i></div>
+                    <h3 class="csr-card-title">Training Facilities</h3>
+                    <ul class="acad-list">
+                        <li><i data-lucide="check-circle"></i><span>24x7 ICU and critical care services</span></li>
+                        <li><i data-lucide="check-circle"></i><span>Modular OTs with advanced technology</span></li>
+                        <li><i data-lucide="check-circle"></i><span>Central &amp; departmental library</span></li>
+                        <li><i data-lucide="check-circle"></i><span>Case discussions &amp; CMEs</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 4: CONTINUING MEDICAL EDUCATION (CME) -->
-    <section class="sec-acad-white" id="cme">
+    <!-- SECTION 3: HOW TO APPLY & CONTACT ACADEMIC CELL -->
+    <section class="sec-acad-apply" id="how-to-apply">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Lifelong Clinical Learning</span>
-                <h2 class="sec-title">Continuing Medical Education (CME)</h2>
-                <p class="sec-desc">Regular academic symposia, expert speaker sessions, and interdisciplinary workshops
-                    designed to keep clinicians, residents, and nursing teams aligned with current medical advances.</p>
+                <span class="kicker">Admissions</span>
+                <h2 class="sec-title">How to Apply</h2>
+                <p class="sec-desc">Primary DNB and Secondary DNB</p>
             </div>
 
-            <div class="csr-pillars-grid" style="margin-top:36px;">
-                <div class="csr-card">
-                    <div class="csr-icon-wrap blue"><i data-lucide="presentation"></i></div>
-                    <h3 class="csr-card-title">Multidisciplinary CME Symposia</h3>
-                    <p>Interactive clinical updates bringing together internal medicine specialists, cardiologists,
-                        oncologists, surgeons, and radiologists to discuss evolving evidence-based treatment guidelines.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Cross-Department Knowledge Exchange</div>
+            <div class="acad-steps">
+                <div class="acad-step">
+                    <div class="acad-step-num">1</div>
+                    <h4>Qualify NEET-PG</h4>
+                    <p>Qualify NEET-PG as per NBEMS guidelines.</p>
                 </div>
-
-                <div class="csr-card">
-                    <div class="csr-icon-wrap"><i data-lucide="mic"></i></div>
-                    <h3 class="csr-card-title">Faculty Lectures &amp; Clinical Webinars</h3>
-                    <p>Educational talks and webinars led by senior Sukhda faculty covering diabetes mellitus,
-                        hypertension, CAD, heart failure, newer antimicrobials, women's imaging, and thoracic
-                        emergencies.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Senior Specialist Faculty</div>
+                <div class="acad-step">
+                    <div class="acad-step-num">2</div>
+                    <h4>Register for Counseling</h4>
+                    <p>Register for the centralized counseling process conducted by the designated counseling
+                        authority.</p>
                 </div>
+                <div class="acad-step">
+                    <div class="acad-step-num">3</div>
+                    <h4>Choice Filling &amp; Seat Allotment</h4>
+                    <p>Participate in choice filling and seat allotment based on NEET-PG rank and eligibility criteria.
+                    </p>
+                </div>
+                <div class="acad-step">
+                    <div class="acad-step-num">4</div>
+                    <h4>Report &amp; Join</h4>
+                    <p>Report to the allotted institution with the required documents and complete admission
+                        formalities.</p>
+                </div>
+            </div>
 
-                <div class="csr-card">
-                    <div class="csr-icon-wrap purple"><i data-lucide="heart-pulse"></i></div>
-                    <h3 class="csr-card-title">Hands-On Resuscitation &amp; Skill Workshops</h3>
-                    <p>Practical training sessions on BLS/CPR, airway &amp; emergency management, tumour board case
-                        discussions, and radiation/imaging interpretation for medical and allied teams.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Practical Simulation &amp; Audits</div>
+            <p class="acad-intro" style="margin:28px auto 0;">Admissions to DNB Broad Specialty (Post MBBS) courses are
+                conducted through centralized merit-based counseling using NEET-PG scores.</p>
+
+            <div class="acad-contact-grid single">
+                <div class="acad-contact-card">
+                    <h4>Contact Academic Cell</h4>
+                    <div class="acad-contact-list">
+                        <div class="acad-contact-item">
+                            <i data-lucide="user-round"></i>
+                            <div><b>Dean &amp; SPOC</b>Mr Naman Jain</div>
+                        </div>
+                        <div class="acad-contact-item">
+                            <i data-lucide="phone"></i>
+                            <div><b>Mobile</b><a href="tel:+918295938481">82959 38481</a></div>
+                        </div>
+                        <div class="acad-contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <div><b>Address</b>Sukhda Multispeciality Hospital, Opposite Green Belt, Delhi Road, Hisar
+                                &ndash; 125001, Haryana, India</div>
+                        </div>
+                    </div>
+                    <div class="acad-contact-actions">
+                        <a href="tel:+918295938481" class="btn primary small"><i data-lucide="phone-call"></i> Contact
+                            Academic Cell</a>
+                        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sukhda+Multispeciality+Hospital,+Delhi+Road,+Hisar"
+                            target="_blank" rel="noopener" class="btn outline small"><i data-lucide="navigation"></i>
+                            Get Directions</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 5: FACULTY & ACADEMIC MENTORSHIP -->
-    <section class="sec-acad-soft" id="faculty">
+    <!-- SECTION 4: TRACK RECORD OF DNB CANDIDATES -->
+    <section class="sec-acad-soft" id="dnb-track-record">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Academic Mentorship</span>
-                <h2 class="sec-title">Academic Leadership &amp; Teaching Faculty</h2>
-                <p class="sec-desc">Guided by experienced clinicians dedicated to mentoring DNB residents and nursing
-                    trainees.</p>
+                <span class="kicker">NBEMS Disclosure</span>
+                <h2 class="sec-title">Track Record of All DNB Candidates</h2>
+                <p class="sec-desc">Academic track record of DNB General Medicine residents trained at Sukhda
+                    Multispeciality Hospital since accreditation (2022 onwards), published as per NBEMS requirements.</p>
             </div>
 
-            <div class="impact-grid">
-                <div class="impact-card" style="background:#ffffff;">
-                    <div class="impact-card-header"><i data-lucide="award"></i> NBEMS DNB Programme Director</div>
-                    <h4>Dr. Amit Mehta</h4>
-                    <p>Director &amp; Head — Internal Medicine &amp; Critical Care (MD Medicine, AIIMS New Delhi;
-                        Ex-PGIMER Chandigarh). Leads the DNB: General Medicine academic curriculum and clinical
-                        mentorship.</p>
-                    <a href="dr-amit-mehta.html" style="color:var(--green);font-weight:700;font-size:14px;margin-top:auto">View Profile &rarr;</a>
+            <div class="acad-table-card">
+                <div class="acad-table-head">
+                    <h3>Track Record of Post-MBBS DNB Residents (2022 onwards)</h3>
+                    <div class="acad-legend">
+                        <span class="acad-status passed">Passed</span>
+                        <span class="acad-status ongoing">Ongoing</span>
+                    </div>
                 </div>
-
-                <div class="impact-card" style="background:#ffffff;">
-                    <div class="impact-card-header"><i data-lucide="stethoscope"></i> Medicine &amp; Critical Care</div>
-                    <h4>Dr. Manaswi Gupta</h4>
-                    <p>Consultant Physician in Internal Medicine &amp; Critical Care (MD General Medicine, FICE),
-                        actively involved in inpatient, ICU management, and bedside clinical training.</p>
-                    <a href="dr-manaswi-gupta.html" style="color:var(--green);font-weight:700;font-size:14px;margin-top:auto">View Profile &rarr;</a>
+                <div class="acad-table-wrap">
+                    <table class="acad-table">
+                        <thead>
+                                                        <tr>
+                                <th>S.No.</th>
+                                <th>Trainee Type</th>
+                                <th>Speciality Name</th>
+                                <th>Name of the Resident</th>
+                                <th>Registration No.</th>
+                                <th>Roll Number</th>
+                                <th>Joining Date</th>
+                                <th>Status of Final Examination</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                                        <tr>
+                                <td>1</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Hemant</td>
+                                <td>HN-21264</td>
+                                <td>2266117391</td>
+                                <td>22 Nov 2022</td>
+                                <td><span class="acad-status passed">Passed</span></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Shubham Jain</td>
+                                <td>RMC-85229</td>
+                                <td>2266133980</td>
+                                <td>22 Nov 2022</td>
+                                <td><span class="acad-status passed">Passed</span></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Sanchit Jain</td>
+                                <td>RMC-62489</td>
+                                <td>23661120805</td>
+                                <td>05 Oct 2023</td>
+                                <td><span class="acad-status passed">Passed</span></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Shrawan Kumar Saini</td>
+                                <td>RMC-39601</td>
+                                <td>23661036601</td>
+                                <td>04 Sep 2023</td>
+                                <td><span class="acad-status passed">Passed</span></td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Chavan Shrinath Appasaheb</td>
+                                <td>HN-34411</td>
+                                <td>24661104316</td>
+                                <td>02 Feb 2025</td>
+                                <td><span class="acad-status ongoing">Ongoing</span></td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Tejinder</td>
+                                <td>HN-31219</td>
+                                <td>24661165825</td>
+                                <td>02 Feb 2025</td>
+                                <td><span class="acad-status ongoing">Ongoing</span></td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Manisha</td>
+                                <td>HN-31040</td>
+                                <td>25661018350</td>
+                                <td>22 Dec 2025</td>
+                                <td><span class="acad-status ongoing">Ongoing</span></td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>DNB Post MBBS</td>
+                                <td>General Medicine</td>
+                                <td>Dr. Pradhuman Sharma</td>
+                                <td>HN-34202</td>
+                                <td>25661060822</td>
+                                <td>22 Dec 2025</td>
+                                <td><span class="acad-status ongoing">Ongoing</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
-
-                <div class="impact-card" style="background:#ffffff;">
-                    <div class="impact-card-header"><i data-lucide="scan-line"></i> Diagnostic &amp; Imaging Teaching</div>
-                    <h4>Dr. Priyanka Chhabra</h4>
-                    <p>Director &amp; Senior Consultant Radiologist (DMRD, EDiR, DICRI), mentoring residents in
-                        diagnostic imaging interpretation, CT, 1.5T MRI, CME lectures, and Tumour Board reviews.</p>
-                    <a href="dr-priyanka-chhabra.html" style="color:var(--green);font-weight:700;font-size:14px;margin-top:auto">View Profile &rarr;</a>
-                </div>
+                <div class="acad-table-foot">All residents are DNB Post-MBBS trainees in General Medicine. The record is
+                    updated by the Academic Cell after every DNB session; for verification of any entry, please contact
+                    the Academic Cell.</div>
             </div>
         </div>
     </section>
