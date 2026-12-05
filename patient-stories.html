@@ -2458,24 +2458,25 @@
                         reviewed privately by our patient relations team and is not published.</p>
                 </div>
 
-                <form
-                    onsubmit="event.preventDefault(); alert('Thank you for your feedback. Our patient relations team will review it and may contact you if needed.'); this.reset();">
+                <form accept-charset="UTF-8" action="https://app.formester.com/forms/wIFM8gUhw/submissions" method="POST">
+                    <input type="hidden" name="form_type" value="feedback">
+                    <input type="hidden" name="source_page" value="patient-stories.html">
                     <div class="form-grid">
                         <div class="form-group">
                             <label>Patient's Full Name *</label>
-                            <input type="text" class="form-control" data-validate="name" placeholder="Full name" required>
+                            <input name="name" type="text" class="form-control" data-validate="name" placeholder="Full name" required>
                         </div>
                         <div class="form-group">
                             <label>Phone / WhatsApp Number *</label>
-                            <input type="tel" class="form-control" data-validate="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required>
+                            <input name="phone" type="tel" class="form-control" data-validate="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required>
                         </div>
                         <div class="form-group">
                             <label>City / Town *</label>
-                            <input type="text" class="form-control" placeholder="e.g. Hisar, Hansi, Fatehabad" required>
+                            <input name="city" type="text" class="form-control" placeholder="e.g. Hisar, Hansi, Fatehabad" required>
                         </div>
                         <div class="form-group">
                             <label>Department / Treated By</label>
-                            <select class="form-control">
+                            <select name="department" class="form-control">
                                 <option value="">Select Speciality / Doctor</option>
                                 <option value="Cardiology">Interventional Cardiology (Dr. Ankur Kamra)</option>
                                 <option value="Internal Medicine">Internal Medicine (Dr. Amit Mehta)</option>
@@ -2489,14 +2490,14 @@
                         </div>
                         <div class="form-group form-full">
                             <label>Your Feedback *</label>
-                            <textarea class="form-control"
+                            <textarea name="message" class="form-control"
                                 placeholder="Please share your feedback on the care and services you received at Sukhda..."
                                 required></textarea>
                         </div>
                         <div class="form-group form-full">
                             <div class="form-consent-wrap">
                                 <label style="display:flex;align-items:flex-start;gap:8px">
-                                    <input type="checkbox" id="consent" required style="width:18px;height:18px;margin-top:2px">
+                                    <input value="yes" name="consent" type="checkbox" id="consent" required style="width:18px;height:18px;margin-top:2px">
                                     <span style="font-size:13px;font-weight:500;color:var(--muted)">I consent to Sukhda Hospitals processing my submitted details for hospital quality feedback and healthcare coordination in accordance with the <a href="privacy-policy.html" target="_blank" style="color:var(--green);text-decoration:underline;font-weight:600">Privacy Policy</a>. I understand my feedback or details will not be published or shared publicly without my separate written consent. If I am submitting on behalf of someone under 18, I am their parent or lawful guardian. I can withdraw this consent at any time.</span>
                                 </label>
                             </div>
@@ -2723,7 +2724,7 @@
     <!-- Google Translate Script Container -->
     <div id="google_translate_element"></div>
     <script src="assets/js/translate.js?v=20261123"></script>
-    <script src="assets/js/form-validate.js?v=20261205"></script>
+    <script src="assets/js/form-validate.js?v=20261205c"></script>
     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- Page Specific Script -->

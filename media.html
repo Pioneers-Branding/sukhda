@@ -2249,30 +2249,31 @@
                         official statistics, please contact our corporate communications desk.</p>
                 </div>
 
-                <form
-                    onsubmit="event.preventDefault(); alert('Thank you for reaching out! Our Media & PR coordinator will respond to your press enquiry promptly.'); this.reset();">
+                <form accept-charset="UTF-8" action="https://app.formester.com/forms/wIFM8gUhw/submissions" method="POST">
+                    <input type="hidden" name="form_type" value="media">
+                    <input type="hidden" name="source_page" value="media.html">
                     <div class="form-grid">
                         <div class="form-group">
                             <label>Journalist / Reporter Name *</label>
-                            <input type="text" class="form-control" data-validate="name" placeholder="e.g. Anjali Verma" required>
+                            <input name="name" type="text" class="form-control" data-validate="name" placeholder="e.g. Anjali Verma" required>
                         </div>
                         <div class="form-group">
                             <label>Media House / Publication / Channel *</label>
-                            <input type="text" class="form-control"
+                            <input name="publication" type="text" class="form-control"
                                 placeholder="e.g. Dainik Bhaskar / The Tribune / PTI" required>
                         </div>
                         <div class="form-group">
                             <label>Email Address *</label>
-                            <input type="email" class="form-control" placeholder="e.g. anjali.verma@newsmedia.com"
+                            <input name="email" type="email" class="form-control" placeholder="e.g. anjali.verma@newsmedia.com"
                                 required>
                         </div>
                         <div class="form-group">
                             <label>Phone / WhatsApp Number *</label>
-                            <input type="tel" class="form-control" data-validate="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required>
+                            <input name="phone" type="tel" class="form-control" data-validate="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required>
                         </div>
                         <div class="form-group">
                             <label>Enquiry Topic / Subject *</label>
-                            <select class="form-control" required>
+                            <select name="subject" class="form-control" required>
                                 <option value="">Select Topic</option>
                                 <option value="Interview with Doctor / Leadership">Doctor / Leadership Interview
                                 </option>
@@ -2286,17 +2287,17 @@
                         </div>
                         <div class="form-group">
                             <label>Deadline / Date Needed</label>
-                            <input type="text" class="form-control" placeholder="e.g. Today by 5 PM / Tomorrow">
+                            <input name="deadline" type="text" class="form-control" placeholder="e.g. Today by 5 PM / Tomorrow">
                         </div>
                         <div class="form-group form-full">
                             <label>Questions / Detailed Enquiry *</label>
-                            <textarea class="form-control"
+                            <textarea name="message" class="form-control"
                                 placeholder="Please outline your story angle, specific questions for doctors, or interview requirements..."
                                 required></textarea>
                         </div>
                     <div class="form-group form-full form-consent-wrap">
                             <label style="display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--muted)">
-                                <input type="checkbox" required style="margin-top:3px;accent-color:var(--green)">
+                                <input value="yes" name="consent" type="checkbox" required style="margin-top:3px;accent-color:var(--green)">
                                 <span>I consent to Sukhda Hospitals contacting me regarding press enquiries and media communications in accordance with the <a href="privacy-policy.html" target="_blank" style="color:var(--green);text-decoration:underline">Privacy Policy</a>. I can withdraw this consent at any time.</span>
                             </label>
                         </div>
@@ -2510,7 +2511,7 @@
     <!-- Google Translate Script Container -->
     <div id="google_translate_element"></div>
     <script src="assets/js/translate.js?v=20261123"></script>
-    <script src="assets/js/form-validate.js?v=20261205"></script>
+    <script src="assets/js/form-validate.js?v=20261205c"></script>
     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- Page Specific Script -->

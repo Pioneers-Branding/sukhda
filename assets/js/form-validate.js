@@ -91,17 +91,6 @@
     }
   }, true);
 
-  // contact.html references handleFormSubmit but never defines it; provide a safe default.
-  if (typeof window.handleFormSubmit !== 'function') {
-    window.handleFormSubmit = function (e) {
-      e.preventDefault();
-      var form = e.target;
-      if (!form.checkValidity()) { form.reportValidity(); return; }
-      alert('Thank you! Your request has been received. Our team will contact you shortly.');
-      form.reset();
-    };
-  }
-
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { init(); });
   else init();
 

@@ -1558,23 +1558,25 @@
             <p class="pk-modal-sub">Fill in your contact details and our team will confirm your preferred appointment
                 slot.</p>
 
-            <form id="pkgBookingForm" onsubmit="handlePkgFormSubmit(event)">
+            <form id="pkgBookingForm" accept-charset="UTF-8" action="https://app.formester.com/forms/wIFM8gUhw/submissions" method="POST">
+                <input type="hidden" name="form_type" value="package">
+                <input type="hidden" name="source_page" value="health-packages.html">
                 <div class="form-group">
                     <label class="form-label" for="pkgSelectedName">Selected Package</label>
-                    <input type="text" id="pkgSelectedName" class="form-input" readonly>
+                    <input name="package" type="text" id="pkgSelectedName" class="form-input" readonly>
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="pkgPatientName">Full Name *</label>
-                    <input type="text" id="pkgPatientName" class="form-input" data-validate="name" required placeholder="e.g. Ramesh Kumar">
+                    <input name="name" type="text" id="pkgPatientName" class="form-input" data-validate="name" required placeholder="e.g. Ramesh Kumar">
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="pkgMobile">Mobile Number *</label>
-                    <input type="tel" id="pkgMobile" class="form-input" data-validate="phone" inputmode="numeric" maxlength="10" required pattern="[6-9][0-9]{9}"
+                    <input name="phone" type="tel" id="pkgMobile" class="form-input" data-validate="phone" inputmode="numeric" maxlength="10" required pattern="[6-9][0-9]{9}"
                         placeholder="10-digit mobile number">
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="pkgHospital">Preferred Hospital Location *</label>
-                    <select id="pkgHospital" class="form-select" required>
+                    <select name="hospital" id="pkgHospital" class="form-select" required>
                         <option value="Sukhda Multispeciality Hospital (Delhi Road)">Sukhda Multispeciality Hospital
                             (Delhi Road, Hisar)</option>
                         <option value="Sukhda MedPark (Sector-5)">Sukhda MedPark (Sector-5, Hisar)</option>
@@ -1582,7 +1584,7 @@
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="pkgDate">Preferred Date</label>
-                    <input type="date" id="pkgDate" class="form-input">
+                    <input name="preferred_date" type="date" id="pkgDate" class="form-input">
                 </div>
                 <button type="submit" class="btn-submit-booking"><i data-lucide="check-circle"
                         style="width:16px;height:16px;vertical-align:middle"></i> Confirm Package Booking</button>
@@ -1741,7 +1743,7 @@
     <!-- SCRIPTS -->
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
     <script src="assets/js/translate.js?v=20261123"></script>
-    <script src="assets/js/form-validate.js?v=20261205"></script>
+    <script src="assets/js/form-validate.js?v=20261205c"></script>
     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <script src="include/include.js"></script>
     <script src="assets/js/directions.js"></script>
@@ -1780,19 +1782,6 @@
         function closePackageBooking() {
             document.getElementById('pkBookingModal').classList.remove('is-open');
             document.body.style.overflow = '';
-        }
-
-        function handlePkgFormSubmit(e) {
-            e.preventDefault();
-            const pkg = document.getElementById('pkgSelectedName').value;
-            const name = document.getElementById('pkgPatientName').value;
-            const phone = document.getElementById('pkgMobile').value;
-            const hosp = document.getElementById('pkgHospital').value;
-            const date = document.getElementById('pkgDate').value;
-
-            const text = `Hello Sukhda Hospital, I want to book the "${pkg}" for ${name} (${phone}) at ${hosp}${date ? ' on ' + date : ''}.`;
-            window.open('https://wa.me/919996544005?text=' + encodeURIComponent(text), '_blank');
-            closePackageBooking();
         }
 
         // Close modal on escape

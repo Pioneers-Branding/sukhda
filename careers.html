@@ -2291,24 +2291,25 @@
                         your application and contact you about suitable openings.</p>
                 </div>
 
-                <form
-                    onsubmit="event.preventDefault(); alert('Thank you for applying to Sukhda Hospitals! Our HR team will review your profile and contact you shortly.'); this.reset();">
+                <form accept-charset="UTF-8" action="https://app.formester.com/forms/wIFM8gUhw/submissions" method="POST" enctype="multipart/form-data">
+                    <input type="hidden" name="form_type" value="career">
+                    <input type="hidden" name="source_page" value="careers.html">
                     <div class="form-grid">
                         <div class="form-group">
                             <label>Full Name *</label>
-                            <input type="text" class="form-control" data-validate="name" placeholder="e.g. Dr. Rajesh Kumar" required>
+                            <input name="name" type="text" class="form-control" data-validate="name" placeholder="e.g. Dr. Rajesh Kumar" required>
                         </div>
                         <div class="form-group">
                             <label>Email Address *</label>
-                            <input type="email" class="form-control" placeholder="e.g. rajesh.kumar@email.com" required>
+                            <input name="email" type="email" class="form-control" placeholder="e.g. rajesh.kumar@email.com" required>
                         </div>
                         <div class="form-group">
                             <label>Phone / WhatsApp Number *</label>
-                            <input type="tel" class="form-control" data-validate="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required>
+                            <input name="phone" type="tel" class="form-control" data-validate="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required>
                         </div>
                         <div class="form-group">
                             <label>Position Applied For *</label>
-                            <select class="form-control" id="position-select" required>
+                            <select name="position" class="form-control" id="position-select" required>
                                 <option value="">Select Role / Department of Interest</option>
                                 <option value="Consultant Interventional Cardiologist">Consultant Interventional
                                     Cardiologist</option>
@@ -2330,34 +2331,34 @@
                         </div>
                         <div class="form-group">
                             <label>Highest Qualification *</label>
-                            <input type="text" class="form-control" placeholder="e.g. MD Medicine / B.Sc Nursing"
+                            <input name="qualification" type="text" class="form-control" placeholder="e.g. MD Medicine / B.Sc Nursing"
                                 required>
                         </div>
                         <div class="form-group">
                             <label>Total Experience (Years) *</label>
-                            <input type="text" class="form-control" placeholder="e.g. 3 Years" required>
+                            <input name="experience" type="text" class="form-control" placeholder="e.g. 3 Years" required>
                         </div>
                         <div class="form-group">
                             <label>Current Location / City</label>
-                            <input type="text" class="form-control" placeholder="e.g. Hisar, Rohtak, Delhi">
+                            <input name="location" type="text" class="form-control" placeholder="e.g. Hisar, Rohtak, Delhi">
                         </div>
                         <div class="form-group">
                             <label>Notice Period / Availability</label>
-                            <input type="text" class="form-control" placeholder="e.g. Immediate / 15 Days / 1 Month">
+                            <input name="notice_period" type="text" class="form-control" placeholder="e.g. Immediate / 15 Days / 1 Month">
                         </div>
                         <div class="form-group form-full">
                             <label>Upload Resume / CV (PDF or DOCX format, max. 5 MB) *</label>
-                            <input type="file" class="form-control" accept=".pdf,.doc,.docx" required>
+                            <input name="resume" type="file" class="form-control" accept=".pdf,.doc,.docx" required>
                         </div>
                         <div class="form-group form-full">
                             <label>Cover Note / Professional Summary (Optional)</label>
-                            <textarea class="form-control"
+                            <textarea name="cover_note" class="form-control"
                                 placeholder="Briefly highlight your clinical strengths, procedural skills, or career goals..."></textarea>
                         </div>
                         <div class="form-group form-full form-consent-wrap">
                             <label
                                 style="display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--muted)">
-                                <input type="checkbox" required style="margin-top:3px;accent-color:var(--green)">
+                                <input value="yes" name="consent" type="checkbox" required style="margin-top:3px;accent-color:var(--green)">
                                 <span>I consent to Sukhda Hospitals processing my resume and personal details strictly
                                     for recruitment evaluation and employment verification in accordance with the <a
                                         href="privacy-policy.html" target="_blank"
@@ -2574,7 +2575,7 @@
     <!-- Google Translate Script Container -->
     <div id="google_translate_element"></div>
     <script src="assets/js/translate.js?v=20261123"></script>
-    <script src="assets/js/form-validate.js?v=20261205"></script>
+    <script src="assets/js/form-validate.js?v=20261205c"></script>
     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <!-- /INCLUDE: footer -->
     <!-- Page Specific Script -->

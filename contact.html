@@ -2467,26 +2467,28 @@
                     confirm your time slot.
                 </div>
 
-                <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                <form id="contactForm" accept-charset="UTF-8" action="https://app.formester.com/forms/wIFM8gUhw/submissions" method="POST">
+                    <input type="hidden" name="form_type" value="appointment">
+                    <input type="hidden" name="source_page" value="contact.html">
                     <div class="form-grid">
                         <div class="form-group">
                             <label for="pName">Patient Full Name *</label>
-                            <input type="text" id="pName" data-validate="name" required placeholder="e.g. Rahul Sharma">
+                            <input name="name" type="text" id="pName" data-validate="name" required placeholder="e.g. Rahul Sharma">
                         </div>
 
                         <div class="form-group">
                             <label for="pPhone">Contact Number (Mobile) *</label>
-                            <input type="tel" id="pPhone" data-validate="phone" inputmode="numeric" maxlength="10" required placeholder="10-digit mobile number">
+                            <input name="phone" type="tel" id="pPhone" data-validate="phone" inputmode="numeric" maxlength="10" required placeholder="10-digit mobile number">
                         </div>
 
                         <div class="form-group">
                             <label for="pEmail">Email Address (Optional)</label>
-                            <input type="email" id="pEmail" placeholder="e.g. name@example.com">
+                            <input name="email" type="email" id="pEmail" placeholder="e.g. name@example.com">
                         </div>
 
                         <div class="form-group">
                             <label for="pHospital">Select Hospital Unit *</label>
-                            <select id="pHospital" required>
+                            <select name="hospital" id="pHospital" required>
                                 <option value="Sukhda Multispeciality Hospital (Delhi Road)">Sukhda Multispeciality
                                     Hospital (Delhi Road)</option>
                                 <option value="Sukhda MedPark (Cancer & Super-Speciality) Hospital">Sukhda MedPark
@@ -2497,7 +2499,7 @@
 
                         <div class="form-group">
                             <label for="pDept">Speciality / Department *</label>
-                            <select id="pDept" required>
+                            <select name="department" id="pDept" required>
                                 <option value="">-- Choose Department --</option>
                                 <option value="Medicine &amp; Critical Care">Medicine &amp; Critical Care</option>
                                 <option value="Oncology (Medical, Surgical &amp; Radiation)">Oncology (Medical, Surgical
@@ -2525,18 +2527,18 @@
 
                         <div class="form-group">
                             <label for="pDate">Preferred Date *</label>
-                            <input type="date" id="pDate" required>
+                            <input name="preferred_date" type="date" id="pDate" required>
                         </div>
 
                         <div class="form-group full">
                             <label for="pMessage">Brief Reason for Visit / Symptoms</label>
-                            <textarea id="pMessage"
+                            <textarea name="message" id="pMessage"
                                 placeholder="Describe your symptoms or any specific doctor preference..."></textarea>
                         </div>
 
                         <div class="form-group full form-consent-wrap">
                             <label>
-                                <input type="checkbox" id="contactConsent" required>
+                                <input value="yes" name="consent" type="checkbox" id="contactConsent" required>
                                 <span>I consent to Sukhda Hospitals collecting and processing my details to coordinate
                                     my appointment and healthcare enquiry via call, SMS, or WhatsApp in accordance with
                                     the <a href="privacy-policy.html" target="_blank"
@@ -2949,7 +2951,7 @@
     <!-- Google Translate Script Container -->
     <div id="google_translate_element"></div>
     <script src="assets/js/translate.js?v=20261123"></script>
-    <script src="assets/js/form-validate.js?v=20261205"></script>
+    <script src="assets/js/form-validate.js?v=20261205c"></script>
     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- /INCLUDE: footer -->
