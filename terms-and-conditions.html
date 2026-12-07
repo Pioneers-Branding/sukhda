@@ -1,0 +1,1540 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" type="image/png" href="assets/images/sukhda-favicon.png">
+    <title>Terms &amp; Conditions | Sukhda Hospitals Hisar</title>
+    <meta name="description"
+        content="Terms and Conditions for using the website, enquiry forms and helpline channels of Sukhda Hospitals (Sukhda Multispeciality Hospital and Sukhda MedPark), Hisar, Haryana. Covers appointment requests, intellectual property, third-party links, liability and governing law.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <style>
+        :root {
+            --blue: #052159;
+            --blue-dark: #02163d;
+            --green: #278132;
+            --green-light: #eaf5ec;
+            --pale: #f2f7fb;
+            --muted: #53677f;
+            --line: #dce7f0
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            color: var(--blue);
+            font: 16px/1.65 'Inter', sans-serif;
+            background: #fff;
+            overflow-x: hidden
+        }
+
+        h1, h2, h3, h4, h5, h6,
+        .btn, .kicker, .eyebrow,
+        .nav-group>a, .nav-drop a,
+        .mega-col-title, .badge,
+        .sec-title, .stat-card b {
+            font-family: 'Inter', sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        img {
+            display: block;
+            width: 100%
+        }
+
+        .wrap {
+            width: min(1400px, calc(100% - 100px));
+            margin: auto
+        }
+
+        /* TOP BAR */
+        .top {
+            height: 42px;
+            background: var(--blue);
+            color: #fff;
+            font-size: 14px
+        }
+
+        .top .wrap,
+        .nav .wrap {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .links {
+            display: flex;
+            gap: 20px;
+            align-items: center
+        }
+
+        .links a {
+            color: #fff;
+            transition: color 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px
+        }
+
+        .links a:hover {
+            color: #278132
+        }
+
+        .links a.top-wa,
+        .links a[href*="wa.me"] {
+            color: #25D366 !important;
+        }
+
+        .links a.top-emergency,
+        .links a[href^="tel:"] {
+            color: #ff4d4f !important;
+        }
+
+        .links span+span,
+        .links a+a {
+            border-left: 1px solid #ffffff55;
+            padding-left: 20px
+        }
+
+        /* HEADER */
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+            height: 78px
+        }
+
+        .logo {
+            width: 200px
+        }
+
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 28px
+        }
+
+        .menu a {
+            font-weight: 700;
+            color: var(--blue);
+            font-size: 15px
+        }
+
+        .menu a:hover {
+            color: var(--green)
+        }
+
+        .nav-group {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            height: 78px
+        }
+
+        .nav-group>a {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px
+        }
+
+        .nav-drop {
+            display: none;
+            position: absolute;
+            top: 78px;
+            left: 0;
+            background: #fff;
+            min-width: 240px;
+            box-shadow: 0 10px 25px rgba(5, 33, 89, .15);
+            border-radius: 0 0 8px 8px;
+            padding: 12px 0;
+            z-index: 1001;
+            border-top: 3px solid var(--green)
+        }
+
+        .nav-group:hover .nav-drop {
+            display: block
+        }
+
+        .nav-drop a {
+            display: block;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--blue);
+            transition: all .2s
+        }
+
+        .nav-drop a:hover {
+            background: var(--pale);
+            color: var(--green);
+            padding-left: 24px
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all .2s
+        }
+
+        .btn.primary {
+            background: var(--green);
+            color: #fff
+        }
+
+        .btn.primary:hover {
+            background: #1f6b28;
+            box-shadow: 0 4px 12px rgba(39, 129, 50, .3)
+        }
+
+        .hamb {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 26px;
+            color: var(--blue);
+            cursor: pointer
+        }
+
+        /* POLICY HERO */
+        .policy-hero {
+            background: linear-gradient(135deg, #052159 0%, #031436 100%);
+            color: #fff;
+            padding: 60px 0 50px;
+            position: relative;
+            overflow: hidden
+        }
+
+        .policy-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 80% 20%, rgba(39, 129, 50, 0.18) 0%, transparent 60%);
+            pointer-events: none
+        }
+
+        .hero-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13.5px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 16px
+        }
+
+        .hero-breadcrumb a {
+            color: #fff;
+            transition: color 0.2s
+        }
+
+        .hero-breadcrumb a:hover {
+            color: #25D366
+        }
+
+        .policy-hero h1 {
+            font-size: 38px;
+            font-weight: 800;
+            line-height: 1.25;
+            margin: 0 0 14px
+        }
+
+        .policy-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 13.5px;
+            color: rgba(255, 255, 255, 0.85);
+            margin-top: 18px
+        }
+
+        .policy-meta-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 6px 14px;
+            border-radius: 9999px;
+            border: 1px solid rgba(255, 255, 255, 0.15)
+        }
+
+        /* POLICY LAYOUT */
+        .policy-section {
+            padding: 60px 0 80px;
+            background: #fbfdff
+        }
+
+        .policy-grid {
+            display: grid;
+            grid-template-columns: 290px 1fr;
+            gap: 40px;
+            align-items: start
+        }
+
+        /* SIDEBAR NAV */
+        .policy-toc {
+            position: sticky;
+            top: 100px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 20px rgba(5, 33, 89, 0.05)
+        }
+
+        .policy-toc h3 {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--blue);
+            margin: 0 0 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--green);
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .policy-toc ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px
+        }
+
+        .policy-toc a {
+            display: block;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--muted);
+            padding: 6px 10px;
+            border-radius: 6px;
+            transition: all 0.2s
+        }
+
+        .policy-toc a:hover {
+            color: var(--green);
+            background: var(--pale);
+            padding-left: 14px
+        }
+
+        .policy-help-box {
+            margin-top: 24px;
+            padding: 16px;
+            background: var(--pale);
+            border-radius: 8px;
+            border-left: 3px solid var(--blue);
+            font-size: 13px;
+            color: var(--muted)
+        }
+
+        .policy-help-box b {
+            color: var(--blue);
+            display: block;
+            margin-bottom: 4px
+        }
+
+        /* POLICY CONTENT */
+        .policy-card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 25px rgba(5, 33, 89, 0.04)
+        }
+
+        .policy-block {
+            margin-bottom: 38px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #edf2f7
+        }
+
+        .policy-block:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none
+        }
+
+        .policy-block h2 {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--blue);
+            margin: 0 0 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px
+        }
+
+        .policy-block h2 .sec-badge {
+            font-size: 12px;
+            font-weight: 700;
+            background: var(--green-light);
+            color: var(--green);
+            padding: 3px 8px;
+            border-radius: 4px
+        }
+
+        .policy-block p {
+            color: #3b4e66;
+            font-size: 15.5px;
+            line-height: 1.75;
+            margin: 0 0 14px
+        }
+
+        .policy-block ul {
+            margin: 0 0 16px;
+            padding-left: 20px;
+            color: #3b4e66
+        }
+
+        .policy-block li {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 8px
+        }
+
+        .policy-block li b {
+            color: var(--blue)
+        }
+
+        .highlight-notice {
+            background: #f0f7f2;
+            border-left: 4px solid var(--green);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 18px 0;
+            font-size: 14.5px;
+            color: #1e4624
+        }
+
+        .warning-notice {
+            background: #fff9e6;
+            border-left: 4px solid #f59e0b;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 18px 0;
+            font-size: 14.5px;
+            color: #78350f
+        }
+
+        /* RIGHTS GRID */
+        .rights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin: 20px 0
+        }
+
+        .right-card {
+            background: #f8fafc;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 18px;
+            transition: all 0.2s
+        }
+
+        .right-card:hover {
+            border-color: var(--green);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(5, 33, 89, 0.06)
+        }
+
+        .right-card h4 {
+            margin: 0 0 8px;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--blue);
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .right-card h4 i {
+            color: var(--green);
+            width: 16px;
+            height: 16px
+        }
+
+        .right-card p {
+            font-size: 13.5px;
+            line-height: 1.55;
+            color: var(--muted);
+            margin: 0
+        }
+
+        /* GRIEVANCE CARD */
+        .officer-card {
+            background: #f4f8fc;
+            border: 1.5px solid #c9ddec;
+            border-radius: 10px;
+            padding: 24px;
+            margin-top: 18px
+        }
+
+        .officer-card h4 {
+            margin: 0 0 10px;
+            font-size: 16px;
+            color: var(--blue);
+            font-weight: 700
+        }
+
+        .officer-card p {
+            font-size: 14px;
+            margin: 0 0 6px;
+            color: #3b4e66
+        }
+
+        /* FOOTER */
+        /* PREMIUM FOOTER REDESIGN */
+        .footer {
+            background: linear-gradient(180deg, #052159 0%, #011338 100%);
+            color: #cbd5e1;
+            padding: 56px 0 0;
+            border-top: 4px solid var(--green);
+            position: relative;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 0.9fr 1.35fr 1.15fr;
+            gap: 36px;
+            padding-bottom: 44px;
+        }
+
+        .footer-brand-wrap {
+            background: #ffffff;
+            padding: 10px 18px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+            margin-bottom: 16px;
+            max-width: 230px;
+        }
+
+        .footer-brand-wrap .footer-logo {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            margin: 0;
+        }
+
+        .footer-tagline {
+            font-size: 13px;
+            font-weight: 800;
+            color: #278132;
+            letter-spacing: 0.3px;
+            margin: 0 0 10px;
+            text-transform: uppercase;
+        }
+
+        .footer-desc {
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: #94a3b8;
+            margin: 0 0 16px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .footer-social a {
+            width: 38px;
+            height: 38px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .footer-social a:hover {
+            background: #278132;
+            border-color: #278132;
+            transform: translateY(-2px);
+        }
+
+        .footer-nabh-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 8px 14px;
+            border-radius: 8px;
+            backdrop-filter: blur(4px);
+        }
+
+        .footer-nabh-badge .nabh-icon-img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 4px;
+            background: #fff;
+            padding: 2px;
+            flex-shrink: 0;
+        }
+
+        .footer-nabh-badge b {
+            display: block;
+            font-size: 13px;
+            color: #ffffff;
+            line-height: 1.2;
+        }
+
+        .footer-nabh-badge small {
+            display: block;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+        .footer-col h4 {
+            font-size: 15px;
+            font-weight: 800;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin: 0 0 18px;
+            position: relative;
+            padding-left: 12px;
+        }
+
+        .footer-col h4::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            bottom: 2px;
+            width: 3.5px;
+            background: var(--green);
+            border-radius: 2px;
+        }
+
+        .footer-nav {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .footer-nav a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13.5px;
+            color: #cbd5e1;
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+
+        .footer-nav a span {
+            color: var(--green);
+            font-size: 14px;
+            font-weight: 800;
+            transition: transform 0.2s ease;
+        }
+
+        .footer-nav a:hover {
+            color: #ffffff;
+            transform: translateX(4px);
+        }
+
+        .footer-nav a:hover span {
+            color: #278132;
+        }
+
+        .footer-hospital-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 12px 14px;
+            margin-bottom: 12px;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .footer-hospital-card:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border-color: rgba(104, 212, 147, 0.35);
+        }
+
+        .f-hosp-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 5px;
+        }
+
+        .f-hosp-header i,
+        .f-hosp-header svg {
+            width: 16px;
+            height: 16px;
+            color: var(--green);
+            flex-shrink: 0;
+        }
+
+        .f-hosp-header b {
+            font-size: 13.5px;
+            color: #ffffff;
+            line-height: 1.3;
+        }
+
+        .f-hosp-sub {
+            font-size: 12px;
+            color: #e2e8f0;
+            font-weight: 600;
+            margin: 0 0 4px !important;
+        }
+
+        .footer-hospital-card p {
+            font-size: 12.5px;
+            color: #94a3b8;
+            line-height: 1.45;
+            margin: 0 0 6px;
+        }
+
+        .f-hosp-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #e2e8f0;
+            transition: color 0.2s ease;
+        }
+
+        .f-hosp-phone i,
+        .f-hosp-phone svg {
+            width: 13px;
+            height: 13px;
+            color: var(--green);
+        }
+
+        .f-hosp-phone:hover {
+            color: #278132;
+        }
+
+        .footer-emergency-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, rgba(42, 130, 56, 0.22) 0%, rgba(3, 32, 90, 0.45) 100%);
+            border: 1px solid rgba(104, 212, 147, 0.35);
+            padding: 12px 14px;
+            border-radius: 10px;
+            margin-bottom: 14px;
+        }
+
+        .f-emg-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 8px;
+            background: #e53935;
+            color: #fff;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .f-emg-icon i,
+        .f-emg-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .footer-emergency-box small {
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: #278132;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+
+        .f-emg-num {
+            display: block;
+            font-size: 16px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.2;
+            transition: color 0.2s ease;
+        }
+
+        .f-emg-num:hover {
+            color: #278132;
+        }
+
+        .f-emg-num-sub {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: #cbd5e1;
+            margin-top: 2px;
+            transition: color 0.2s ease;
+        }
+
+        .f-emg-num-sub:hover {
+            color: #278132;
+        }
+
+        .footer-contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            margin-bottom: 14px;
+        }
+
+        .f-cnt-item {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 13px;
+            color: #cbd5e1;
+            padding: 7px 10px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 7px;
+            transition: all 0.2s ease;
+            word-break: break-all;
+        }
+
+        .f-cnt-item i,
+        .f-cnt-item svg {
+            width: 15px;
+            height: 15px;
+            color: var(--green);
+            flex-shrink: 0;
+        }
+
+        .f-cnt-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            color: #ffffff;
+            border-color: rgba(104, 212, 147, 0.3);
+        }
+
+        .f-cnt-item.whatsapp:hover {
+            color: #25d366;
+            border-color: rgba(37, 211, 102, 0.4);
+        }
+
+        .f-cnt-item.whatsapp:hover i,
+        .f-cnt-item.whatsapp:hover svg {
+            color: #25d366;
+        }
+
+        .footer-motto {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            color: #278132;
+            padding-top: 4px;
+        }
+
+        .footer-motto i,
+        .footer-motto svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .bottom {
+            background: #010c22;
+            padding: 18px 0;
+            font-size: 13px;
+            color: #94a3b8;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .bottom .wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .bottom-badges {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            color: #cbd5e1;
+            font-size: 12.5px;
+        }
+
+        .bottom-badges span {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .bottom-badges span i,
+        .bottom-badges span svg {
+            width: 13px;
+            height: 13px;
+            color: var(--green);
+        }
+
+    </style>
+    <link rel="stylesheet" href="assets/css/translate.css">
+    <link rel="stylesheet" href="include/header-footer.css?v=20261125">
+    <style>
+        /* mobile-left-align: dropdown & services links start from the left */
+        @media (max-width: 900px) {
+            .nav-drop a,
+            .services-mega .mega-links-grid a,
+            .services-mega .mega-footer a {
+                justify-content: flex-start !important;
+                gap: 10px !important; /* icon spacing */
+                text-align: left !important;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/typography.css?v=20261201b">
+    <link rel="stylesheet" href="assets/css/responsive.css?v=20261123j">
+    <link rel="stylesheet" href="assets/css/colors.css?v=20261201c">
+</head>
+
+<body>
+    <!-- TOP EMERGENCY & UTILITY BAR -->
+    <div class="top">
+        <div class="wrap">
+            <div class="links">
+                <a href="https://wa.me/919996544005" target="_blank" class="top-wa"><svg class="wa-icon-svg"
+                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18"
+                        style="vertical-align:middle;flex-shrink:0" aria-hidden="true">
+                        <path fill="#25D366"
+                            d="M12.004 2C6.486 2 2 6.486 2 12.004c0 1.956.564 3.784 1.543 5.334L2.2 21.8l4.634-1.306A9.948 9.948 0 0012.004 22c5.518 0 10.004-4.486 10.004-9.996C22.008 6.486 17.522 2 12.004 2z" />
+                        <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd"
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                    </svg> WhatsApp: +91 99965-44005</a>
+                <a href="tel:01662249473" class="top-emergency"><i data-lucide="phone-call"></i> 24/7 Emergency: 01662-249473</a>
+            </div>
+            <div class="links">
+                <div class="top-directions-dropdown">
+                    <button type="button" class="top-directions-trigger" aria-haspopup="true" aria-expanded="false" title="Get Directions to Sukhda Hospitals">
+                        <i data-lucide="map-pin" class="top-dir-pin"></i><span>Get Directions</span>
+                        <i data-lucide="chevron-down" class="top-dir-chevron"></i>
+                    </button>
+                    <div class="top-directions-menu" role="menu">
+                        <div class="top-dir-title">Select Hospital Location</div>
+                        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sukhda+Multispeciality+Hospital,+Delhi+Road,+Hisar"
+                            target="_blank" rel="noopener" class="top-dir-item" role="menuitem"
+                            data-directions-lat="29.1293189" data-directions-lng="75.7867020"
+                            title="Open Sukhda Multispeciality Hospital in Google Maps">
+                            <span class="top-dir-info">
+                                <b>Sukhda Multispeciality Hospital</b>
+                                <small>Opp. Green Belt, Delhi Road, Hisar</small>
+                                <span class="dir-km" hidden></span>
+                            </span>
+                        </a>
+                        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sukhda+MedPark,+Sector-5,+Hisar"
+                            target="_blank" rel="noopener" class="top-dir-item" role="menuitem"
+                            data-directions-lat="29.1627" data-directions-lng="75.7516"
+                            title="Open Sukhda MedPark in Google Maps">
+                            <span class="top-dir-info">
+                                <b>Sukhda MedPark Hospital</b>
+                                <small>Cancer &amp; Super-Speciality, Sector-5, Hisar</small>
+                                <span class="dir-km" hidden></span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <a href="empanelled-corporate.html" style="color:#278132;font-weight:700">Cashless / TPA</a>
+                <a href="opd-schedule.html">OPD Schedule</a>
+                <div class="top-lang-switch notranslate" aria-label="Language selection">
+                    <button type="button" class="lang-btn active" data-lang="en" onclick="switchLanguage('en')"><i
+                            data-lucide="globe" style="width:13px;height:13px"></i> English</button>
+                    <span class="lang-sep">|</span>
+                    <button type="button" class="lang-btn" data-lang="hi" onclick="switchLanguage('hi')">हिन्दी</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="nav">
+        <div class="wrap">
+            <a href="index.html" aria-label="Sukhda Hospitals home">
+                <img class="logo" src="assets/images/sukhda-logo.png" alt="Sukhda Multispeciality Hospital Hisar">
+            </a>
+            <nav class="menu">
+                <div class="mobile-menu-head">
+                    <img src="assets/images/sukhda-logo.png" alt="Sukhda Hospital">
+                    <button type="button" class="mobile-close-btn" aria-label="Close menu">✕</button>
+                </div>
+                <div class="mobile-lang-wrap notranslate">
+                    <span class="mobile-lang-label"><i data-lucide="languages" style="width:14px;height:14px"></i> भाषा / Language</span>
+                    <div class="mobile-lang-pills">
+                        <button type="button" class="mobile-lang-btn active" data-lang="en"
+                            onclick="switchLanguage('en')">English</button>
+                        <button type="button" class="mobile-lang-btn" data-lang="hi"
+                            onclick="switchLanguage('hi')">हिन्दी</button>
+                    </div>
+                </div>
+                <div class="mobile-nav-links">
+                <span class="nav-group">
+                    <a href="javascript:void(0)">About Us <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+                    <span class="nav-drop">
+                        <a href="about.html">About Sukhda Hospitals</a>
+                        <a href="about.html#leadership">Leadership</a>
+                        <a href="about.html#vision">Vision &amp; Mission</a>
+<a href="about.html#timeline">Our Journey / Timeline</a>
+                    </span>
+                </span>
+                <span class="nav-group mega-group">
+                    <a href="javascript:void(0)">Our Services <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+                    <div class="nav-drop services-mega">
+                        <div class="mega-body">
+                            <div class="mega-col">
+                                <div class="mega-col-header">
+                                    <div class="mega-col-icon"><i data-lucide="building-2"></i></div>
+                                    <div>
+                                        <div class="mega-col-title">Sukhda Multispeciality Hospital</div>
+                                        <div class="mega-col-sub">NABH-Accredited Multispeciality Hospital &amp; DNB Centre</div>
+                                    </div>
+                                </div>
+                                <div class="mega-links-grid">
+                                    <a href="medicine-and-critical-care.html"><i data-lucide="stethoscope"></i><span>Medicine &amp; Critical care</span></a>
+                                    <a href="medical-oncology.html"><i data-lucide="ribbon"></i><span>Medical Oncology</span></a>
+                                    <a href="surgical-oncology.html"><i data-lucide="crosshair"></i><span>Surgical Oncology</span></a>
+                                    <a href="radiation-oncology.html"><i data-lucide="radiation"></i><span>Radiation Oncology</span></a>
+                                    <a href="cardiology.html"><i data-lucide="heart-pulse"></i><span>Cardiology</span></a>
+                                    <a href="gastroenterology.html"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-stomach" aria-hidden="true"><path d="M8.5 2v4c0 1.5-.8 2.8-2 3.8C4.5 11.5 3.5 13.8 3.5 16.2 3.5 20 6.8 22 10.8 22c4.2 0 7.7-2.8 8.7-7 .7-3-.4-5.8-2.3-7.8L15.5 5.5V2"/><path d="M10.5 16.5c2 0 4-1.2 5-3"/></svg><span>Gastroenterology</span></a>
+                                    <a href="nephrology-and-dialysis.html"><i data-lucide="droplets"></i><span>Nephrology &amp; Dialysis</span></a>
+                                    <a href="neurosurgery-and-spine.html"><i data-lucide="brain"></i><span>Neurosurgery &amp; Spine</span></a>
+                                    <a href="gynaecology-and-obstetrics.html"><i data-lucide="baby"></i><span>Gynaecology &amp; Obstetrics</span></a>
+                                    <a href="orthopaedic-and-robotic-joint-replacement.html"><i data-lucide="bone"></i><span>Orthopaedic &amp; Robotic Joint Replacement</span></a>
+                                    <a href="laparoscopic-and-general-surgery.html"><i data-lucide="scissors"></i><span>Laparoscopic &amp; General Surgery</span></a>
+                                    <a href="ent.html"><i data-lucide="ear"></i><span>ENT</span></a>
+                                    <a href="radiodiagnosis-and-imaging.html"><i data-lucide="scan-line"></i><span>Radiodiagnosis &amp; Imaging</span></a>
+                                    <a href="anaesthesia-and-pain-management.html"><i data-lucide="syringe"></i><span>Anaesthesia &amp; Pain Management</span></a>
+                                    <a href="pathology.html"><i data-lucide="microscope"></i><span>Pathology</span></a>
+                                    <a href="physiotherapy.html"><i data-lucide="accessibility"></i><span>Physiotherapy</span></a>
+                                    <a href="dermatology.html"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dermatology" aria-hidden="true"><path d="M2 12c4-1.5 8-1.5 10 0s6 1.5 10 0"/><path d="M2 18c4-1.5 8-1.5 10 0s6 1.5 10 0"/><path d="M12 4v8"/><circle cx="12" cy="4" r="1.5"/><path d="M8 8c1 1.5 2 2.5 3 3"/><path d="M16 8c-1 1.5-2 2.5-3 3"/></svg><span>Dermatology</span></a>
+                                </div>
+                            </div>
+                            <div class="mega-col medpark-col">
+                                <div class="mega-col-header">
+                                    <div class="mega-col-icon medpark"><i data-lucide="activity"></i></div>
+                                    <div>
+                                        <div class="mega-col-title">Sukhda MedPark</div>
+                                        <div class="mega-col-sub">Cancer &amp; Super-Speciality Hospital</div>
+                                    </div>
+                                </div>
+                                <div class="mega-links-grid single-col">
+                                    <a href="medicine-and-critical-care.html"><i data-lucide="stethoscope"></i><span>Medicine &amp; Critical care</span></a>
+                                    <a href="medical-oncology.html"><i data-lucide="ribbon"></i><span>Medical Oncology</span></a>
+                                    <a href="surgical-oncology.html"><i data-lucide="crosshair"></i><span>Surgical Oncology</span></a>
+                                    <a href="radiation-oncology.html"><i data-lucide="radiation"></i><span>Radiation Oncology</span></a>
+                                    <a href="radiodiagnosis-and-imaging.html"><i data-lucide="scan-line"></i><span>Radiodiagnosis &amp; Imaging</span></a>
+                                    <a href="anaesthesia-and-pain-management.html"><i data-lucide="syringe"></i><span>Anaesthesia &amp; Pain Management</span></a>
+                                    <a href="pathology.html"><i data-lucide="microscope"></i><span>Pathology</span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mega-footer">
+                            <a href="index.html#specialities" class="mega-view-all"><i data-lucide="layout-grid"></i> View All 17 Clinical Specialties &amp; Services &rarr;</a>
+                            <div class="mega-emergency-tag"><i data-lucide="phone-call" style="color:#e53935 !important"></i> 24/7 ER: <b>01662-249473</b> | <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" style="vertical-align:middle;flex-shrink:0" aria-hidden="true"><path fill="#25D366" d="M12.004 2C6.486 2 2 6.486 2 12.004c0 1.956.564 3.784 1.543 5.334L2.2 21.8l4.634-1.306A9.948 9.948 0 0012.004 22c5.518 0 10.004-4.486 10.004-9.996C22.008 6.486 17.522 2 12.004 2z"/><path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg> WhatsApp: <b>+91 99965-44005</b></div>
+                        </div>
+                    </div>
+                </span>
+                <a href="doctor.html">Doctors</a>
+                <span class="nav-group">
+                    <a href="javascript:void(0)">Our Hospitals <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+                    <span class="nav-drop">
+                        <a href="sukhda-multispecialty-hospital.html">Sukhda Multispeciality Hospital</a>
+                        <a href="sukhda-medpark-hospital.html">Sukhda MedPark (Cancer &amp; Super-Speciality) Hospital</a>
+                    </span>
+                </span>
+                <a href="academics.html">Academics</a>
+                <a href="infrastructure.html">Infrastructure &amp; Facilities</a>
+                <span class="nav-group">
+                    <a href="javascript:void(0)">Resources <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+                    <span class="nav-drop">
+                        <a href="media-coverage.html">Media Coverage</a>
+                        <a href="csr.html">Community Outreach</a>
+                        <a href="careers.html">Careers</a>
+                    </span>
+                </span>
+                <a href="empanelled-corporate.html" class="mobile-only-nav">Cashless / TPA</a>
+                <a href="opd-schedule.html" class="mobile-only-nav">OPD Schedule</a>
+            </div>
+            </nav>
+            <a class="btn primary" href="contact.html"><i data-lucide="calendar-days"></i>Book Appointment</a>
+            <div class="top-directions-dropdown nav-directions-dropdown">
+                <button type="button" class="top-directions-trigger nav-directions" aria-haspopup="true" aria-expanded="false" aria-label="Get directions to Sukhda Hospitals" title="Get Directions to Sukhda Hospitals">
+                    <i data-lucide="map-pin"></i><span class="dir-km" hidden></span>
+                </button>
+                <div class="top-directions-menu" role="menu">
+                    <div class="top-dir-title">Select Hospital Location</div>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sukhda+Multispeciality+Hospital,+Delhi+Road,+Hisar"
+                        target="_blank" rel="noopener" class="top-dir-item" role="menuitem"
+                        data-directions-lat="29.1293189" data-directions-lng="75.7867020"
+                        title="Open Sukhda Multispeciality Hospital in Google Maps">
+                        <span class="top-dir-info">
+                            <b>Sukhda Multispeciality Hospital</b>
+                            <small>Opp. Green Belt, Delhi Road, Hisar</small>
+                            <span class="dir-km" hidden></span>
+                        </span>
+                    </a>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sukhda+MedPark,+Sector-5,+Hisar"
+                        target="_blank" rel="noopener" class="top-dir-item" role="menuitem"
+                        data-directions-lat="29.1627" data-directions-lng="75.7516"
+                        title="Open Sukhda MedPark in Google Maps">
+                        <span class="top-dir-info">
+                            <b>Sukhda MedPark Hospital</b>
+                            <small>Cancer &amp; Super-Speciality, Sector-5, Hisar</small>
+                            <span class="dir-km" hidden></span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <button class="hamb" aria-label="Open menu">☰</button>
+        </div>
+        <div class="nav-overlay"></div>
+    </header>
+
+    <!-- HERO -->
+    <section class="policy-hero">
+        <div class="wrap">
+            <div class="hero-breadcrumb">
+                <a href="index.html">Home</a>
+                <i data-lucide="chevron-right" style="width:14px;height:14px"></i>
+                <span>Terms &amp; Conditions</span>
+            </div>
+            <h1>Terms &amp; Conditions of Website Use</h1>
+            <p style="font-size:17px;color:#d8e5f2;max-width:850px;margin:0">
+                These Terms &amp; Conditions set out the rules for using the Sukhda Hospitals website, enquiry forms, and helpline channels. Please read them together with our Privacy Policy and Disclaimer before using the Website.
+            </p>
+            <div class="policy-meta">
+                <div class="policy-meta-item">
+                    <i data-lucide="calendar" style="width:14px;height:14px"></i>
+                    <span>Last Updated: 7 December 2026</span>
+                </div>
+                <div class="policy-meta-item">
+                    <i data-lucide="scale" style="width:14px;height:14px"></i>
+                    <span>Governed by the Laws of India</span>
+                </div>
+                <div class="policy-meta-item">
+                    <i data-lucide="building" style="width:14px;height:14px"></i>
+                    <span>Sukhda Multispeciality &amp; MedPark Hospitals</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENT SECTION -->
+    <section class="policy-section">
+        <div class="wrap policy-grid">
+            <!-- TABLE OF CONTENTS -->
+            <aside class="policy-toc">
+                <h3><i data-lucide="list" style="width:16px;height:16px"></i> Terms Navigation</h3>
+                <ul>
+                    <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+                    <li><a href="#eligibility">2. Eligibility &amp; User Responsibilities</a></li>
+                    <li><a href="#services">3. Nature of Website Services</a></li>
+                    <li><a href="#medical-info">4. No Medical Advice</a></li>
+                    <li><a href="#ip">5. Intellectual Property</a></li>
+                    <li><a href="#prohibited">6. Prohibited Uses</a></li>
+                    <li><a href="#third-party">7. Third-Party Links &amp; Services</a></li>
+                    <li><a href="#fees">8. Charges, Payments &amp; Insurance</a></li>
+                    <li><a href="#liability">9. Limitation of Liability</a></li>
+                    <li><a href="#indemnity">10. Indemnity</a></li>
+                    <li><a href="#privacy">11. Privacy &amp; Data Protection</a></li>
+                    <li><a href="#law">12. Governing Law &amp; Jurisdiction</a></li>
+                    <li><a href="#changes">13. Changes to these Terms</a></li>
+                    <li><a href="#contact">14. Contact Us</a></li>
+                </ul>
+
+                <div class="policy-help-box">
+                    <b>Need Help?</b>
+                    Questions about these Terms? Write to us at <a href="mailto:info@sukhdahospitals.com" style="color:var(--green);font-weight:700">info@sukhdahospitals.com</a>.
+                </div>
+            </aside>
+
+            <!-- POLICY CARD -->
+            <main class="policy-card">
+                <article class="policy-block" id="acceptance">
+                    <h2><span class="sec-badge">Section 1</span> Acceptance of Terms</h2>
+                    <p>
+                        These Terms &amp; Conditions ("Terms") govern your access to and use of the website of <strong>Sukhda Hospitals</strong> (comprising <em>Sukhda Multispeciality Hospital</em>, Delhi Road, Hisar, and <em>Sukhda MedPark Cancer &amp; Super-Speciality Hospital</em>, NH 1P-4P, Sector-5, Hisar, Haryana), referred to as "Sukhda", "the Hospital", "we", "us", or "our". The website, its sub-pages, enquiry and appointment forms, helpline numbers, and WhatsApp channels are together referred to as the "Website".
+                    </p>
+                    <p>
+                        By accessing or using the Website, you confirm that you have read, understood, and agree to be bound by these Terms, our <a href="privacy-policy.html" style="color:var(--green);font-weight:700">Privacy Policy</a>, and our <a href="disclaimer.html" style="color:var(--green);font-weight:700">Disclaimer</a>. If you do not agree with any part of these Terms, please do not use the Website.
+                    </p>
+                    <div class="highlight-notice">
+                        <strong>Governing Framework:</strong> These Terms are framed in accordance with the Information Technology Act, 2000, the Digital Personal Data Protection Act, 2023, the Indian Contract Act, 1872, the Consumer Protection Act, 2019, and the professional conduct regulations of the National Medical Commission (NMC).
+                    </div>
+                </article>
+
+                <article class="policy-block" id="eligibility">
+                    <h2><span class="sec-badge">Section 2</span> Eligibility &amp; User Responsibilities</h2>
+                    <p>
+                        The Website is intended for use by persons aged 18 years or above, or by minors under the supervision of a parent or legal guardian. When you submit an enquiry, appointment request, or feedback form, you agree to:
+                    </p>
+                    <ul>
+                        <li>Provide accurate, current, and complete information, including your name, contact number, and the nature of your enquiry.</li>
+                        <li>Submit information about another person (for example, a family member) only with that person's consent or lawful authority.</li>
+                        <li>Keep your contact details up to date so that our team can reach you about your request.</li>
+                        <li>Use the Website only for lawful purposes and in a manner that does not infringe the rights of, or restrict the use of the Website by, any other person.</li>
+                    </ul>
+                </article>
+
+                <article class="policy-block" id="services">
+                    <h2><span class="sec-badge">Section 3</span> Nature of Website Services</h2>
+                    <p>
+                        The Website is an information and communication platform. It provides general information about our departments, doctors, facilities, OPD timings, academic programmes, and contact channels, and allows you to request an appointment or call-back.
+                    </p>
+                    <ul>
+                        <li><b>Appointment requests are not confirmed bookings.</b> A request submitted through the Website is confirmed only when our patient care team contacts you by phone, SMS, WhatsApp, or email.</li>
+                        <li>Doctor availability, OPD timings, and services listed on the Website are indicative and may change without prior notice due to clinical commitments, emergencies, or public holidays.</li>
+                        <li>The Website does not provide online diagnosis, prescriptions, or treatment. All clinical decisions are taken only after an in-person consultation with a qualified doctor.</li>
+                        <li>In a medical emergency, do not rely on the Website. Call our 24x7 Emergency Helpline at <b>01662-249473</b> or visit the nearest emergency department immediately.</li>
+                    </ul>
+                </article>
+
+                <article class="policy-block" id="medical-info">
+                    <h2><span class="sec-badge">Section 4</span> No Medical Advice</h2>
+                    <p>
+                        Content on the Website, including descriptions of conditions, procedures, treatments, and technology, is provided for general health education only. It does not constitute medical advice, diagnosis, or treatment, and does not create a doctor&ndash;patient relationship between you and any doctor of Sukhda Hospitals.
+                    </p>
+                    <p>
+                        Treatment outcomes vary from patient to patient. Nothing on the Website should be read as a promise, guarantee, or warranty of any clinical result. Please read our <a href="disclaimer.html" style="color:var(--green);font-weight:700">Disclaimer</a> for full details.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="ip">
+                    <h2><span class="sec-badge">Section 5</span> Intellectual Property</h2>
+                    <p>
+                        All content on the Website, including text, graphics, logos, photographs, videos, icons, page layouts, and the "Sukhda" and "Sukhda MedPark" names and marks, is the property of Sukhda Hospitals or its licensors and is protected under the Copyright Act, 1957, the Trade Marks Act, 1999, and other applicable laws.
+                    </p>
+                    <ul>
+                        <li>You may view, download, or print pages from the Website for your personal, non-commercial use only.</li>
+                        <li>You may not copy, reproduce, republish, upload, post, transmit, modify, or distribute any part of the Website for commercial purposes without our prior written permission.</li>
+                        <li>Trade names, logos, and marks of third parties (such as accreditation bodies, insurers, and equipment manufacturers) belong to their respective owners and are used for identification only.</li>
+                    </ul>
+                </article>
+
+                <article class="policy-block" id="prohibited">
+                    <h2><span class="sec-badge">Section 6</span> Prohibited Uses</h2>
+                    <p>
+                        You agree not to use the Website to:
+                    </p>
+                    <ul>
+                        <li>Submit false, misleading, defamatory, obscene, or unlawful content, or impersonate any person or organisation.</li>
+                        <li>Submit spam, bulk, or automated enquiries, or use bots, scrapers, or similar tools to extract data from the Website.</li>
+                        <li>Introduce viruses, malware, or any code that may harm the Website, its servers, or other users.</li>
+                        <li>Attempt to gain unauthorised access to any part of the Website, its hosting infrastructure, or any patient or hospital data.</li>
+                        <li>Use any doctor's name, photograph, or profile from the Website for advertising, endorsement, or any purpose not permitted by law.</li>
+                    </ul>
+                    <p>
+                        We reserve the right to restrict or block access to the Website, and to report unlawful activity to the appropriate authorities, where these Terms are breached.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="third-party">
+                    <h2><span class="sec-badge">Section 7</span> Third-Party Links &amp; Services</h2>
+                    <p>
+                        The Website may contain links to third-party websites and services, including Google Maps, Google Reviews, social media platforms, WhatsApp, online form providers, and the websites of accreditation or regulatory bodies. These links are provided for convenience only.
+                    </p>
+                    <p>
+                        We do not control and are not responsible for the content, privacy practices, or availability of third-party sites. Your use of those sites is governed by their own terms and policies. Inclusion of a link does not imply our endorsement.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="fees">
+                    <h2><span class="sec-badge">Section 8</span> Charges, Payments &amp; Insurance</h2>
+                    <p>
+                        The Website does not display or guarantee treatment charges. Consultation fees, procedure costs, room tariffs, and package rates are communicated by our billing and patient care teams at the hospital and may change from time to time.
+                    </p>
+                    <ul>
+                        <li>Any estimate shared before admission is indicative; the final bill depends on the actual treatment, length of stay, consumables, and clinical course.</li>
+                        <li>Cashless treatment under health insurance, TPA, CGHS, ECHS, or any government scheme is subject to the terms, pre-authorisation, and approval of the respective insurer or scheme. Sukhda Hospitals is not responsible for any claim rejection or deduction by an insurer or scheme.</li>
+                        <li>The Website does not collect online payments. Please do not share card, bank, or UPI details through the Website or over unverified calls or messages claiming to be from Sukhda Hospitals.</li>
+                    </ul>
+                </article>
+
+                <article class="policy-block" id="liability">
+                    <h2><span class="sec-badge">Section 9</span> Limitation of Liability</h2>
+                    <p>
+                        The Website is provided on an "as is" and "as available" basis. While we take reasonable care to keep the Website accurate and accessible, we do not warrant that it will be error-free, uninterrupted, or free of viruses or other harmful components.
+                    </p>
+                    <p>
+                        To the fullest extent permitted by law, Sukhda Hospitals, its trustees, directors, doctors, employees, and agents shall not be liable for any direct, indirect, incidental, or consequential loss or damage arising from your use of, or inability to use, the Website or its content, or from any reliance placed on information provided on the Website. Nothing in these Terms limits any liability that cannot be excluded under Indian law, including liability for clinical services actually rendered at our hospitals, which is governed by the applicable laws and the consent and admission documents signed at the hospital.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="indemnity">
+                    <h2><span class="sec-badge">Section 10</span> Indemnity</h2>
+                    <p>
+                        You agree to indemnify and hold harmless Sukhda Hospitals and its officers, doctors, employees, and agents from any claim, demand, loss, or expense (including reasonable legal fees) arising out of your breach of these Terms, your misuse of the Website, or your violation of any law or the rights of any third party.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="privacy">
+                    <h2><span class="sec-badge">Section 11</span> Privacy &amp; Data Protection</h2>
+                    <p>
+                        Personal data you provide through the Website is handled in accordance with our <a href="privacy-policy.html" style="color:var(--green);font-weight:700">Privacy Policy</a> and the Digital Personal Data Protection Act, 2023. By submitting a form, you consent to being contacted by our team about your request through phone, SMS, WhatsApp, or email.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="law">
+                    <h2><span class="sec-badge">Section 12</span> Governing Law &amp; Jurisdiction</h2>
+                    <p>
+                        These Terms are governed by the laws of India. Subject to any mandatory provisions of the Consumer Protection Act, 2019, the courts at Hisar, Haryana shall have exclusive jurisdiction over any dispute arising out of or in connection with these Terms or the Website.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="changes">
+                    <h2><span class="sec-badge">Section 13</span> Changes to these Terms</h2>
+                    <p>
+                        We may revise these Terms at any time to reflect changes in law, our services, or the Website. The revised Terms take effect when published on this page, and the "Last Updated" date at the top shows when they were last changed. Continued use of the Website after a change means you accept the revised Terms.
+                    </p>
+                </article>
+
+                <article class="policy-block" id="contact">
+                    <h2><span class="sec-badge">Section 14</span> Contact Us</h2>
+                    <p>
+                        For questions about these Terms, or to report misuse of the Website, please contact:
+                    </p>
+                    <div class="officer-card">
+                        <h4>Sukhda Hospitals &ndash; Administration Office</h4>
+                        <p><strong>Sukhda Multispeciality Hospital:</strong> Opposite Green Belt, Delhi Road, Hisar - 125001, Haryana, India</p>
+                        <p><strong>Sukhda MedPark Cancer &amp; Super-Speciality Hospital:</strong> NH 1P-4P, Sector-5, Hisar, Haryana, India</p>
+                        <p><strong>Official Email:</strong> <a href="mailto:info@sukhdahospitals.com" style="color:var(--green);font-weight:700">info@sukhdahospitals.com</a></p>
+                        <p><strong>Helpline Phone:</strong> <a href="tel:01662249473" style="color:var(--blue);font-weight:700">01662-249473</a> / <a href="tel:9996544005" style="color:var(--blue);font-weight:700">+91 99965-44005</a></p>
+                    </div>
+                </article>
+            </main>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="wrap footer-grid">
+            <div>
+                <div class="footer-brand-wrap">
+                    <img class="footer-logo" src="assets/images/sukhda-logo.png"
+                        alt="Sukhda Multispeciality Hospital Hisar">
+                </div>
+                <p class="footer-tagline">Compassion &bull; Expertise &bull; Care</p>
+                <div class="footer-nabh-badge">
+                    <img src="assets/images/nabh.jpg" alt="NABH Accredited" class="nabh-icon-img">
+                    <div>
+                        <b>NABH Accredited</b>
+                        <small>Highest Healthcare Quality Standards</small>
+                    </div>
+                </div>
+                <a class="footer-google-badge"
+                    href="https://www.google.com/search?q=Sukhda+Multispeciality+Hospital+Delhi+Road+Hisar+reviews"
+                    target="_blank" rel="noopener" aria-label="Rated 4.7 out of 5 on Google. Read our Google reviews">
+                    <span class="fg-logo"><svg viewBox="0 0 48 48" width="22" height="22" aria-hidden="true">
+                            <path fill="#EA4335"
+                                d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+                            <path fill="#4285F4"
+                                d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+                            <path fill="#FBBC05"
+                                d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+                            <path fill="#34A853"
+                                d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+                        </svg></span>
+                    <span class="fg-text"><b>4.7/5 <span class="fg-stars"
+                                aria-hidden="true">★★★★★</span></b><small>Google Rating</small></span>
+                </a>
+                <div class="footer-social" aria-label="Follow Sukhda Hospitals on social media">
+                    <a href="https://www.facebook.com/sukhdahospital" target="_blank" rel="noopener"
+                        aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                        </svg></a>
+                    <a href="https://www.linkedin.com/company/sukhda-multispeciality-hospital/" target="_blank"
+                        rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="17"
+                            height="17" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452z" />
+                        </svg></a>
+                    <a href="https://www.instagram.com/sukhdahospitals/" target="_blank" rel="noopener"
+                        aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-nav">
+                    <li><a href="index.html"><span>›</span> Home</a></li>
+                    <li><a href="about.html"><span>›</span> About Sukhda</a></li>
+                    <li><a href="doctor.html"><span>›</span> Find Doctors</a></li>
+                    <li><a href="empanelled-corporate.html"><span>›</span> Cashless / Empanelled</a></li>
+                    <li><a href="careers.html"><span>›</span> Careers</a></li>
+                    <li><a href="csr.html"><span>›</span> CSR &amp; Community</a></li>
+                    <li><a href="media-coverage.html"><span>›</span> Media Coverage</a></li>
+                    <li><a href="contact.html"><span>›</span> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Our Hospitals</h4>
+                <a href="sukhda-multispecialty-hospital.html" class="footer-hospital-card">
+                    <div class="f-hosp-logo-wrap">
+                        <img src="assets/images/sukhda-multispeciality-logo.png" alt="Sukhda Multispeciality Hospital"
+                            class="f-hosp-logo">
+                    </div>
+                    <div class="f-hosp-header">
+                        <b>Sukhda Multispeciality Hospital</b>
+                    </div>
+                    <p>Opposite Green Belt, Delhi Road, Hisar - 125001</p>
+                </a>
+                <a href="sukhda-medpark-hospital.html" class="footer-hospital-card">
+                    <div class="f-hosp-logo-wrap">
+                        <img src="assets/images/sukhda-medpark-logo.png" alt="Sukhda MedPark" class="f-hosp-logo">
+                    </div>
+                    <div class="f-hosp-header">
+                        <b>Sukhda MedPark</b>
+                    </div>
+                    <p class="f-hosp-sub">Cancer &amp; Super-Speciality Hospital</p>
+                    <p>NH 1P-4P, Sector-5, Hisar - 125005</p>
+                </a>
+            </div>
+
+            <div class="footer-col">
+                <h4>24/7 Emergency</h4>
+                <div class="footer-emergency-box">
+                    <div class="f-emg-icon"><i data-lucide="phone-call"></i></div>
+                    <div>
+                        <a href="tel:01662249473" class="f-emg-num">01662-249473, 01662-248473</a>
+                        <a href="tel:9996648483" class="f-emg-num-sub">+91 99966-48483</a>
+                    </div>
+                </div>
+                <div class="footer-contact-list">
+                    <a href="mailto:info@sukhdahospitals.com" class="f-cnt-item">
+                        <i data-lucide="mail"></i>
+                        <span>info@sukhdahospitals.com</span>
+                    </a>
+                    <a href="https://wa.me/919996544005" target="_blank" class="f-cnt-item whatsapp">
+                        <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18"
+                            height="18" style="vertical-align:middle;flex-shrink:0" aria-hidden="true">
+                            <path fill="#25D366"
+                                d="M12.004 2C6.486 2 2 6.486 2 12.004c0 1.956.564 3.784 1.543 5.334L2.2 21.8l4.634-1.306A9.948 9.948 0 0012.004 22c5.518 0 10.004-4.486 10.004-9.996C22.008 6.486 17.522 2 12.004 2z" />
+                            <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd"
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                        </svg>
+                        <span>WhatsApp: +91 99965-44005</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- COMPLIANCE & LEGAL DISCLAIMERS -->
+        <div class="footer-disclaimers">
+            <div class="wrap">
+                <p><strong>AI-Generated Content Disclaimer:</strong> Certain images, illustrations, or textual content
+                    on this website may be generated or assisted by artificial intelligence (AI). Such content is
+                    intended for informational and illustrative purposes only. AI-generated content is not intended to
+                    misrepresent actual patients, medical professionals, clinical outcomes, or healthcare services.</p>
+                <p><strong>Medical &amp; Regulatory Notice:</strong> This website is published for informational and
+                    health-education purposes only, in accordance with the National Medical Commission (NMC)
+                    professional regulations and the Digital Personal Data Protection (DPDP) Act, 2023. It does not
+                    constitute medical advice or a guarantee of treatment outcomes. Always consult a qualified medical
+                    specialist for clinical diagnosis and treatment. </p>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <div class="wrap">
+                <span>© 2026 Sukhda Hospitals. All rights reserved. &bull; <a href="privacy-policy.html"
+                        style="color:inherit;text-decoration:underline">Privacy Policy</a> &bull; <a href="terms-and-conditions.html" style="color:inherit;text-decoration:underline">Terms &amp; Conditions</a> &bull; <a href="disclaimer.html" style="color:inherit;text-decoration:underline">Disclaimer</a></span>
+                <div class="bottom-badges">
+                    <span><i data-lucide="map-pin"></i> Hisar, Haryana</span>
+                    <span><i data-lucide="shield-check"></i> NABH Accredited</span>
+                    <span><i data-lucide="phone" style="color:#e53935 !important"></i> 24/7 ER: 01662-249473</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY BOTTOM FLOATING PILL CTA -->
+    <div class="sticky-bottom-bar" aria-label="Quick Actions">
+        <a href="contact.html" class="sticky-bar-item">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="4" rx="3"></rect>
+                <line x1="16" x2="16" y1="2" y2="6"></line>
+                <line x1="8" x2="8" y1="2" y2="6"></line>
+                <line x1="3" x2="21" y1="10" y2="10"></line>
+                <path d="m9 16 2 2 4-4"></path>
+            </svg>
+            <span>Book Now</span>
+        </a>
+        <div class="sticky-bar-divider"></div>
+        <a href="tel:01662249473" class="sticky-bar-item">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>Call Now</span>
+        </a>
+        <div class="sticky-bar-divider"></div>
+        <a href="https://wa.me/919996544005" target="_blank" rel="noopener" class="sticky-bar-item whatsapp">
+            <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" style="vertical-align:middle;flex-shrink:0" aria-hidden="true">
+                <path fill="#25D366" d="M12.004 2C6.486 2 2 6.486 2 12.004c0 1.956.564 3.784 1.543 5.334L2.2 21.8l4.634-1.306A9.948 9.948 0 0012.004 22c5.518 0 10.004-4.486 10.004-9.996C22.008 6.486 17.522 2 12.004 2z"/>
+                <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            </svg>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- FLOATING LANGUAGE TOGGLE (English / हिन्दी) -->
+    <div class="floating-lang-pill notranslate" aria-label="Select Language">
+        <span class="f-icon"><i data-lucide="languages" style="width:15px;height:15px"></i></span>
+        <button type="button" class="f-btn active" data-lang="en" onclick="switchLanguage('en')">English</button>
+        <span class="f-sep">|</span>
+        <button type="button" class="f-btn" data-lang="hi" onclick="switchLanguage('hi')">हिन्दी</button>
+    </div>
+
+    <!-- Google Translate Script Container -->
+    <div id="google_translate_element"></div>
+    <script src="assets/js/translate.js?v=20261123"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script src="include/include.js"></script>
+</body>
+
+</html>
