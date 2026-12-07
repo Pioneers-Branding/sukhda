@@ -2990,21 +2990,61 @@
             outline-offset: 3px;
         }
 
+        /* Mobile: image on top, text card below it (no overlay), slider grows to fit */
         @media (max-width: 768px) {
             .sk-slider {
                 width: calc(100% - 32px);
-                height: 460px;
+                height: auto;
                 border-radius: 18px;
+                background: #09243c;
+                background: radial-gradient(circle at 50% 25%, #0f395d 0%, #09243c 65%, #05192c 100%);
+            }
+
+            /* keep the blue tint on the photo only; the area below shows the dark background */
+            .sk-slide::after {
+                inset: 0 0 auto 0;
+                height: auto;
+                aspect-ratio: 16 / 9;
+            }
+
+            .sk-slides {
+                display: grid;
+            }
+
+            .sk-slide {
+                position: relative;
+                inset: auto;
+                grid-area: 1 / 1;
+                display: flex;
+                flex-direction: column;
+                padding-bottom: 82px;
+            }
+
+            .sk-slide img,
+            .sk-slide.is-active img {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 16 / 9;
+                flex: none;
+                transform: none;
             }
 
             .sk-slide-card {
-                left: 16px;
-                right: 16px;
+                position: relative;
+                left: auto;
+                right: auto;
                 top: auto;
-                bottom: 96px;
+                bottom: auto;
                 transform: none;
                 max-width: none;
-                padding: 20px 22px;
+                margin: 14px 14px 0;
+                padding: 18px 20px;
+                background: rgba(255, 255, 255, 0.92);
+            }
+
+            .sk-slide-card h2 {
+                font-size: 22px;
+                margin-bottom: 8px;
             }
 
             .sk-slide-card p {
@@ -3012,7 +3052,7 @@
             }
 
             .sk-dots {
-                bottom: 28px;
+                bottom: 22px;
                 padding: 12px 22px;
             }
         }
