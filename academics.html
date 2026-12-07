@@ -5,9 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="icon" type="image/png" href="assets/images/sukhda-favicon.png">
-    <title>DNB Courses | NBE Recognized DNB Teaching Centre | Sukhda Hospitals Hisar</title>
+    <title>DNB Course | NBE Recognized DNB Teaching Centre | Sukhda Hospitals Hisar</title>
     <meta name="description"
-        content="DNB courses at Sukhda Multispeciality Hospital, Hisar — an NBE-recognized DNB teaching centre: course overview, eligibility, duration, faculty, training facilities, how to apply and track record of DNB residents.">
+        content="DNB course at Sukhda Multispeciality Hospital, Hisar — an NBE-recognized DNB teaching centre: course overview, eligibility, duration, faculty, training facilities, how to apply and track record of DNB residents.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -2316,6 +2316,72 @@
             color: var(--green);
             font-weight: 800;
         }
+
+        .acad-spec-highlight {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            background: linear-gradient(135deg, #eaf5ec 0%, #f2f7fb 100%);
+            border: 1.5px solid #9fd1a9;
+            border-left: 5px solid var(--green);
+            border-radius: 12px;
+            padding: 16px 18px;
+            box-shadow: 0 4px 14px rgba(39, 129, 50, 0.12);
+        }
+
+        .acad-spec-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: var(--green);
+            color: #fff;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .acad-spec-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .acad-spec-highlight b {
+            display: block;
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--blue);
+            line-height: 1.2;
+        }
+
+        .acad-spec-highlight small {
+            display: block;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: var(--muted);
+            margin-top: 3px;
+        }
+
+        .acad-spec-tag {
+            margin-left: auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--green);
+            color: #fff;
+            font-size: 11.5px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            padding: 5px 10px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        .acad-spec-tag svg {
+            width: 13px;
+            height: 13px;
+        }
     </style>
     <link rel="stylesheet" href="assets/css/translate.css">
     <link rel="stylesheet" href="include/header-footer.css?v=20261125">
@@ -2607,13 +2673,13 @@
         <div class="wrap usaid-grid">
             <div>
                 <div class="usaid-badge"><i data-lucide="graduation-cap"></i> NBE Recognized DNB Programs</div>
-                <h1>DNB Courses &mdash; Postgraduate Medical Education</h1>
+                <h1>DNB Course &mdash; Postgraduate Medical Education</h1>
                 <p>Sukhda Multispeciality Hospital, Hisar is recognized by the <b>National Board of Examinations (NBE),
                         New Delhi</b> for Diplomate of National Board (DNB) postgraduate training. Explore the course
                     overview, eligibility, duration, faculty, training facilities, admission process and the track
                     record of our DNB residents below.</p>
                 <div class="acad-jump-links">
-                    <a href="#dnb-course" class="acad-jump-pill"><i data-lucide="book-open"></i> Courses Overview</a>
+                    <a href="#dnb-course" class="acad-jump-pill"><i data-lucide="book-open"></i> Course Overview</a>
                     <a href="#eligibility" class="acad-jump-pill"><i data-lucide="clipboard-list"></i> Eligibility &amp;
                         Duration</a>
                     <a href="#how-to-apply" class="acad-jump-pill"><i data-lucide="file-check"></i> How to Apply</a>
@@ -2643,14 +2709,14 @@
         </div>
     </section>
 
-    <!-- SECTION 1: COURSES OVERVIEW, SPECIALTIES, DURATION & ACCREDITATION -->
+    <!-- SECTION 1: Course OVERVIEW, SPECIALTIES, DURATION & ACCREDITATION -->
     <section class="sec-acad-white" id="dnb-course">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">DNB Courses</span>
-                <h2 class="sec-title">Courses Overview</h2>
+                <span class="kicker">DNB Course</span>
+                <h2 class="sec-title">Course Overview</h2>
                 <p class="sec-desc">The DNB (Diplomate of National Board) program at Sukhda Multispeciality Hospital
-                    provides comprehensive clinical training and academic excellence aligned with the National Board of
+                    provides comprehensive clinical trainings and academic excellence aligned with the National Board of
                     Examinations (NBE) standards. Recognized for high patient volume, diverse cases, and committed
                     faculty, we ensure a structured, enriching learning experience.</p>
             </div>
@@ -2659,9 +2725,14 @@
                 <div class="csr-card">
                     <div class="csr-icon-wrap blue"><i data-lucide="stethoscope"></i></div>
                     <h3 class="csr-card-title">Specialties Offered</h3>
-                    <ul class="acad-list">
-                        <li><i data-lucide="check-circle"></i><span>General Medicine</span></li>
-                    </ul>
+                    <div class="acad-spec-highlight">
+                        <div class="acad-spec-icon"><i data-lucide="heart-pulse"></i></div>
+                        <div>
+                            <b>General Medicine</b>
+                            <small>DNB Broad Specialty (Post MBBS)</small>
+                        </div>
+                        <span class="acad-spec-tag"><i data-lucide="badge-check"></i> NBE Accredited</span>
+                    </div>
                 </div>
 
                 <div class="csr-card">
@@ -2787,7 +2858,7 @@
                 </div>
             </div>
 
-            <p class="acad-intro" style="margin:28px auto 0;">Admissions to DNB Broad Specialty (Post MBBS) courses are
+            <p class="acad-intro" style="margin:28px auto 0;">Admissions to DNB Broad Specialty (Post MBBS) course are
                 conducted through centralized merit-based counseling using NEET-PG scores.</p>
 
             <div class="acad-contact-grid single">
@@ -2801,6 +2872,10 @@
                         <div class="acad-contact-item">
                             <i data-lucide="phone"></i>
                             <div><b>Mobile</b><a href="tel:+918295938481">82959 38481</a></div>
+                        </div>
+                        <div class="acad-contact-item">
+                            <i data-lucide="mail"></i>
+                            <div><b>Email</b><a href="mailto:info@sukhdahospitals.com">info@sukhdahospitals.com</a></div>
                         </div>
                         <div class="acad-contact-item">
                             <i data-lucide="map-pin"></i>
