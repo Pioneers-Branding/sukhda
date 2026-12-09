@@ -1774,41 +1774,121 @@
         }
 
         /* PRINT MEDIA GALLERY */
-        /* row-wise grid so clippings read left-to-right in date order */
+        /* Media coverage cards: clipping on top, headline, date and Read more below */
         .print-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 18px
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px
+        }
+
+        .print-card {
+            display: flex;
+            flex-direction: column;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(5, 33, 89, 0.06);
+            transition: transform 0.2s ease, box-shadow 0.2s ease
+        }
+
+        .print-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 26px rgba(5, 33, 89, 0.12)
         }
 
         .print-item {
             display: block;
             width: 100%;
             margin: 0;
-            background: #f8fafc;
-            padding: 0;
-            border: 5px solid var(--line);
-            border-radius: 12px;
-            overflow: hidden;
-            background: #fff;
-            cursor: zoom-in;
-            break-inside: avoid;
-            box-shadow: 0 4px 14px rgba(5, 33, 89, 0.06);
-            transition: transform 0.2s ease, box-shadow 0.2s ease
-        }
-
-        .print-item:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 26px rgba(5, 33, 89, 0.12)
+            padding: 12px 12px 0;
+            border: 0;
+            background: transparent;
+            cursor: zoom-in
         }
 
         .print-item img {
             display: block;
             width: 100%;
-            height: 100%;
-            aspect-ratio: 1 / 1;
-            object-fit: contain;
-            object-position: center
+            height: auto;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            object-position: top center;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: #f8fafc
+        }
+
+        .print-card-body {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            padding: 14px 16px 16px
+        }
+
+        .print-card-kicker {
+            font-size: 11.5px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--green);
+            margin-bottom: 6px
+        }
+
+        .print-card-title {
+            margin: 0 0 14px;
+            font-size: 16px;
+            line-height: 1.4;
+            font-weight: 700;
+            color: var(--blue)
+        }
+
+        .print-card-meta {
+            margin-top: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px
+        }
+
+        .print-date {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--blue)
+        }
+
+        .print-date svg {
+            width: 14px;
+            height: 14px;
+            color: var(--green)
+        }
+
+        .print-readmore {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 0;
+            border: 0;
+            background: none;
+            font: inherit;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--green);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            cursor: pointer
+        }
+
+        .print-readmore svg {
+            width: 14px;
+            height: 14px
+        }
+
+        .print-readmore:hover {
+            color: var(--blue)
         }
 
         .print-lightbox {
@@ -1885,14 +1965,14 @@
 
         @media (max-width: 1024px) {
             .print-grid {
-                grid-template-columns: repeat(3, 1fr)
+                grid-template-columns: repeat(2, 1fr)
             }
         }
 
         @media (max-width: 768px) {
             .print-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 12px
+                grid-template-columns: 1fr;
+                gap: 16px
             }
 
             .media-tab {
@@ -2128,6 +2208,8 @@
                                                 Oncology</span></a>
                                         <a href="radiation-oncology.html"><i data-lucide="radiation"></i><span>Radiation
                                                 Oncology</span></a>
+                                        <a href="neurosurgery-and-spine.html"><i data-lucide="brain"></i><span>Neurosurgery &amp;
+                                                Spine</span></a>
                                         <a href="radiodiagnosis-and-imaging.html"><i
                                                 data-lucide="scan-line"></i><span>Radiodiagnosis &amp;
                                                 Imaging</span></a>
@@ -2260,78 +2342,240 @@
             <!-- PRINT MEDIA -->
             <div class="media-panel" id="panel-print">
                 <div class="print-grid">
-                    <button type="button" class="print-item" data-date="2026-08-09" data-index="1" aria-label="View print media clipping 1">
-                        <img src="assets/images/media/print-media/print-media-8.webp" width="720" height="411"
-                            alt="Sukhda Hospital in print media – newspaper clipping 8" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-07-19" data-index="2" aria-label="View print media clipping 2">
-                        <img src="assets/images/media/print-media/print-media-17.webp" width="720" height="902"
-                            alt="Sukhda Hospital in print media – newspaper clipping 17" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-07-17" data-index="3" aria-label="View print media clipping 3">
-                        <img src="assets/images/media/print-media/print-media-16.webp" width="720" height="566"
-                            alt="Sukhda Hospital in print media – newspaper clipping 16" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-07-03" data-index="4" aria-label="View print media clipping 4">
-                        <img src="assets/images/media/print-media/print-media-15.webp" width="1294" height="847"
-                            alt="Sukhda Hospital in print media – newspaper clipping 15" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-07-02" data-index="5" aria-label="View print media clipping 5">
-                        <img src="assets/images/media/print-media/print-media-14.webp" width="1506" height="1600"
-                            alt="Sukhda Hospital in print media – newspaper clipping 14" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-06-18" data-index="6" aria-label="View print media clipping 6">
-                        <img src="assets/images/media/print-media/print-media-13.webp" width="1200" height="1599"
-                            alt="Sukhda Hospital in print media – newspaper clipping 13" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-06-17" data-index="7" aria-label="View print media clipping 7">
-                        <img src="assets/images/media/print-media/print-media-12.webp" width="1253" height="1600"
-                            alt="Sukhda Hospital in print media – newspaper clipping 12" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-06-17" data-index="8" aria-label="View print media clipping 8">
-                        <img src="assets/images/media/print-media/print-media-11.webp" width="476" height="596"
-                            alt="Sukhda Hospital in print media – newspaper clipping 11" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-06-07" data-index="9" aria-label="View print media clipping 9">
-                        <img src="assets/images/media/print-media/print-media-9.webp" width="1088" height="438"
-                            alt="Sukhda Hospital in print media – newspaper clipping 9" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-06-03" data-index="10" aria-label="View print media clipping 10">
-                        <img src="assets/images/media/print-media/print-media-7.webp" width="1600" height="1180"
-                            alt="Sukhda Hospital in print media – newspaper clipping 7" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-05-17" data-index="11" aria-label="View print media clipping 11">
-                        <img src="assets/images/media/print-media/print-media-6.webp" width="641" height="612"
-                            alt="Sukhda Hospital in print media – newspaper clipping 6" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-index="12" aria-label="View print media clipping 12">
-                        <img src="assets/images/media/print-media/print-media-5.webp" width="655" height="904"
-                            alt="Sukhda Hospital in print media – newspaper clipping 5" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-index="13" aria-label="View print media clipping 13">
-                        <img src="assets/images/media/print-media/print-media-4.webp" width="725" height="623"
-                            alt="Sukhda Hospital in print media – newspaper clipping 4" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-index="14" aria-label="View print media clipping 14">
-                        <img src="assets/images/media/print-media/print-media-3.webp" width="490" height="502"
-                            alt="Sukhda Hospital in print media – newspaper clipping 3" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-04-21" data-index="15" aria-label="View print media clipping 15">
-                        <img src="assets/images/media/print-media/print-media-10.webp" width="474" height="585"
-                            alt="Sukhda Hospital in print media – newspaper clipping 10" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-04-19" data-index="16" aria-label="View print media clipping 16">
-                        <img src="assets/images/media/print-media/print-media-19.webp" width="964" height="990"
-                            alt="Sukhda Hospital in print media – newspaper clipping 19" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-date="2026-04-19" data-index="17" aria-label="View print media clipping 17">
-                        <img src="assets/images/media/print-media/print-media-18.webp" width="748" height="466"
-                            alt="Sukhda Hospital in print media – newspaper clipping 18" loading="lazy">
-                    </button>
-                    <button type="button" class="print-item" data-index="18" aria-label="View print media clipping 18">
-                        <img src="assets/images/media/print-media/print-media-2.webp" width="1600" height="912"
-                            alt="Sukhda Hospital in print media – newspaper clipping 2" loading="lazy">
-                    </button>
+                    <article class="print-card" data-date="2026-08-09">
+                        <button type="button" class="print-item" data-index="1" aria-label="View clipping: Lifestyle Changes and Early Detection: Key to Reducing Cancer Risk">
+                            <img src="assets/images/media/print-media/print-media-8.webp" width="720" height="411" alt="Lifestyle Changes and Early Detection: Key to Reducing Cancer Risk – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Cancer Awareness</div>
+                            <h3 class="print-card-title">Lifestyle Changes and Early Detection: Key to Reducing Cancer Risk</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 09-08-2026</span>
+                                <button type="button" class="print-readmore" data-index="1">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-07-19">
+                        <button type="button" class="print-item" data-index="2" aria-label="View clipping: Health Awareness: The Key to Better Sports Performance">
+                            <img src="assets/images/media/print-media/print-media-17.webp" width="720" height="902" alt="Health Awareness: The Key to Better Sports Performance – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Sports &amp; Health Awareness</div>
+                            <h3 class="print-card-title">Health Awareness: The Key to Better Sports Performance</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 19-07-2026</span>
+                                <button type="button" class="print-readmore" data-index="2">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-07-17">
+                        <button type="button" class="print-item" data-index="3" aria-label="View clipping: Fitness and Good Health: The Foundation of Sporting Success">
+                            <img src="assets/images/media/print-media/print-media-16.webp" width="720" height="566" alt="Fitness and Good Health: The Foundation of Sporting Success – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Fitness &amp; Sports</div>
+                            <h3 class="print-card-title">Fitness and Good Health: The Foundation of Sporting Success</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 17-07-2026</span>
+                                <button type="button" class="print-readmore" data-index="3">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-07-03">
+                        <button type="button" class="print-item" data-index="4" aria-label="View clipping: Renowned Neurosurgeon Dr. Anil Khyalia Joins Sukhda Multispeciality Hospital">
+                            <img src="assets/images/media/print-media/print-media-15.webp" width="1294" height="847" alt="Renowned Neurosurgeon Dr. Anil Khyalia Joins Sukhda Multispeciality Hospital – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Doctor Joining &ndash; Dr. Anil Khyalia</div>
+                            <h3 class="print-card-title">Renowned Neurosurgeon Dr. Anil Khyalia Joins Sukhda Multispeciality Hospital</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 03-07-2026</span>
+                                <button type="button" class="print-readmore" data-index="4">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-07-02">
+                        <button type="button" class="print-item" data-index="5" aria-label="View clipping: Sukhda Multispeciality Hospital Strengthens Neurosurgical Care with Dr. Anil Khyalia">
+                            <img src="assets/images/media/print-media/print-media-14.webp" width="1506" height="1600" alt="Sukhda Multispeciality Hospital Strengthens Neurosurgical Care with Dr. Anil Khyalia – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Advanced Neurosurgical Services</div>
+                            <h3 class="print-card-title">Sukhda Multispeciality Hospital Strengthens Neurosurgical Care with Dr. Anil Khyalia</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 02-07-2026</span>
+                                <button type="button" class="print-readmore" data-index="5">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-06-18">
+                        <button type="button" class="print-item" data-index="6" aria-label="View clipping: Promoting Health Awareness and Healthy Lifestyle Practices">
+                            <img src="assets/images/media/print-media/print-media-13.webp" width="1200" height="1599" alt="Promoting Health Awareness and Healthy Lifestyle Practices – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Health &amp; Lifestyle Awareness</div>
+                            <h3 class="print-card-title">Promoting Health Awareness and Healthy Lifestyle Practices</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 18-06-2026</span>
+                                <button type="button" class="print-readmore" data-index="6">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-06-17">
+                        <button type="button" class="print-item" data-index="7" aria-label="View clipping: Sukhda Hospital Organises Free Health Check-up Camp for Journalists">
+                            <img src="assets/images/media/print-media/print-media-12.webp" width="1253" height="1600" alt="Sukhda Hospital Organises Free Health Check-up Camp for Journalists – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Health Check-up Camp for Journalists</div>
+                            <h3 class="print-card-title">Sukhda Hospital Organises Free Health Check-up Camp for Journalists</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 17-06-2026</span>
+                                <button type="button" class="print-readmore" data-index="7">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-06-17">
+                        <button type="button" class="print-item" data-index="8" aria-label="View clipping: Emphasis on Balanced Diet and Active Lifestyle for Better Health">
+                            <img src="assets/images/media/print-media/print-media-11.webp" width="476" height="596" alt="Emphasis on Balanced Diet and Active Lifestyle for Better Health – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Healthy Lifestyle Awareness</div>
+                            <h3 class="print-card-title">Emphasis on Balanced Diet and Active Lifestyle for Better Health</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 17-06-2026</span>
+                                <button type="button" class="print-readmore" data-index="8">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-06-07">
+                        <button type="button" class="print-item" data-index="9" aria-label="View clipping: Safe Food and Clean Water: Essential for a Healthy Life">
+                            <img src="assets/images/media/print-media/print-media-9.webp" width="1088" height="438" alt="Safe Food and Clean Water: Essential for a Healthy Life – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">World Food Safety Day</div>
+                            <h3 class="print-card-title">Safe Food and Clean Water: Essential for a Healthy Life</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 07-06-2026</span>
+                                <button type="button" class="print-readmore" data-index="9">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-06-03">
+                        <button type="button" class="print-item" data-index="10" aria-label="View clipping: Lifestyle Changes and Timely Screening: Key to Cancer Prevention">
+                            <img src="assets/images/media/print-media/print-media-7.webp" width="1600" height="1180" alt="Lifestyle Changes and Timely Screening: Key to Cancer Prevention – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Cancer Awareness</div>
+                            <h3 class="print-card-title">Lifestyle Changes and Timely Screening: Key to Cancer Prevention</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 03-06-2026</span>
+                                <button type="button" class="print-readmore" data-index="10">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-05-17">
+                        <button type="button" class="print-item" data-index="11" aria-label="View clipping: Sukhda Hospital Organises Free Health Check-up Camp at Kharak Punia">
+                            <img src="assets/images/media/print-media/print-media-6.webp" width="641" height="612" alt="Sukhda Hospital Organises Free Health Check-up Camp at Kharak Punia – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Free Health Check-up Camp &ndash; Kharak Punia</div>
+                            <h3 class="print-card-title">Sukhda Hospital Organises Free Health Check-up Camp at Kharak Punia</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 17-05-2026</span>
+                                <button type="button" class="print-readmore" data-index="11">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-05-17">
+                        <button type="button" class="print-item" data-index="12" aria-label="View clipping: Bringing Essential Healthcare Services Closer to Rural Communities">
+                            <img src="assets/images/media/print-media/print-media-5.webp" width="655" height="904" alt="Bringing Essential Healthcare Services Closer to Rural Communities – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Community Health Camp &ndash; Kharak Punia</div>
+                            <h3 class="print-card-title">Bringing Essential Healthcare Services Closer to Rural Communities</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 17-05-2026</span>
+                                <button type="button" class="print-readmore" data-index="12">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-05-10">
+                        <button type="button" class="print-item" data-index="13" aria-label="View clipping: Sukhda Hospital Organises Health Check-up Camp for Rural Residents at Badhawar">
+                            <img src="assets/images/media/print-media/print-media-4.webp" width="725" height="623" alt="Sukhda Hospital Organises Health Check-up Camp for Rural Residents at Badhawar – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Free Health Check-up Camp &ndash; Badhawar</div>
+                            <h3 class="print-card-title">Sukhda Hospital Organises Health Check-up Camp for Rural Residents at Badhawar</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 10-05-2026</span><!-- DATE TO CONFIRM: clipping carries no date -->
+                                <button type="button" class="print-readmore" data-index="13">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-05-03">
+                        <button type="button" class="print-item" data-index="14" aria-label="View clipping: Sukhda Hospital Conducts Free Health Check-up Camp in Dhamana Village">
+                            <img src="assets/images/media/print-media/print-media-3.webp" width="490" height="502" alt="Sukhda Hospital Conducts Free Health Check-up Camp in Dhamana Village – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Free Health Check-up Camp &ndash; Dhamana</div>
+                            <h3 class="print-card-title">Sukhda Hospital Conducts Free Health Check-up Camp in Dhamana Village</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 03-05-2026</span><!-- DATE TO CONFIRM: clipping carries no date -->
+                                <button type="button" class="print-readmore" data-index="14">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-04-21">
+                        <button type="button" class="print-item" data-index="15" aria-label="View clipping: Promoting Early Detection and Awareness for Better Cancer Care">
+                            <img src="assets/images/media/print-media/print-media-10.webp" width="474" height="585" alt="Promoting Early Detection and Awareness for Better Cancer Care – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Cancer Awareness &amp; Screening</div>
+                            <h3 class="print-card-title">Promoting Early Detection and Awareness for Better Cancer Care</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 21-04-2026</span>
+                                <button type="button" class="print-readmore" data-index="15">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-04-19">
+                        <button type="button" class="print-item" data-index="16" aria-label="View clipping: World Hepatitis Day: Timely Testing and Awareness Can Help Prevent Hepatitis">
+                            <img src="assets/images/media/print-media/print-media-19.webp" width="964" height="990" alt="World Hepatitis Day: Timely Testing and Awareness Can Help Prevent Hepatitis – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">World Hepatitis Day</div>
+                            <h3 class="print-card-title">World Hepatitis Day: Timely Testing and Awareness Can Help Prevent Hepatitis</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 19-04-2026</span>
+                                <button type="button" class="print-readmore" data-index="16">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-04-19">
+                        <button type="button" class="print-item" data-index="17" aria-label="View clipping: World Hepatitis Day: Know the Risks, Choose Healthy Habits and Get Tested on Time">
+                            <img src="assets/images/media/print-media/print-media-18.webp" width="748" height="466" alt="World Hepatitis Day: Know the Risks, Choose Healthy Habits and Get Tested on Time – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">World Hepatitis Day &ndash; Awareness &amp; Prevention</div>
+                            <h3 class="print-card-title">World Hepatitis Day: Know the Risks, Choose Healthy Habits and Get Tested on Time</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 19-04-2026</span>
+                                <button type="button" class="print-readmore" data-index="17">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="print-card" data-date="2026-04-17">
+                        <button type="button" class="print-item" data-index="18" aria-label="View clipping: Abnormal Blood Test Reports Should Not Be Ignored &ndash; Timely Medical Consultation Is Important">
+                            <img src="assets/images/media/print-media/print-media-2.webp" width="1600" height="912" alt="Abnormal Blood Test Reports Should Not Be Ignored &ndash; Timely Medical Consultation Is Important – Sukhda Hospitals in print media" loading="lazy">
+                        </button>
+                        <div class="print-card-body">
+                            <div class="print-card-kicker">Health Awareness &ndash; Abnormal Blood Test Reports</div>
+                            <h3 class="print-card-title">Abnormal Blood Test Reports Should Not Be Ignored &ndash; Timely Medical Consultation Is Important</h3>
+                            <div class="print-card-meta">
+                                <span class="print-date"><i data-lucide="calendar-days"></i> 17-04-2026</span>
+                                <button type="button" class="print-readmore" data-index="18">Read more <i data-lucide="arrow-up-right"></i></button>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
 
@@ -2726,7 +2970,10 @@
                 const img = items[current].querySelector('img');
                 boxImg.src = img.src;
                 boxImg.alt = img.alt;
-                caption.textContent = (current + 1) + ' / ' + items.length;
+                const card = items[current].closest('.print-card');
+                const t = card ? card.querySelector('.print-card-title') : null;
+                const d = card ? card.querySelector('.print-date') : null;
+                caption.textContent = (current + 1) + ' / ' + items.length + (t ? '  \u2022  ' + t.textContent.trim() : '') + (d ? '  \u2022  ' + d.textContent.trim() : '');
             }
 
             function open(i) {
@@ -2743,6 +2990,7 @@
             }
 
             items.forEach((item, i) => item.addEventListener('click', () => open(i)));
+            document.querySelectorAll('.print-readmore').forEach(btn => btn.addEventListener('click', () => open(parseInt(btn.dataset.index, 10) - 1)));
             box.querySelector('.plb-close').addEventListener('click', close);
             box.querySelector('.plb-prev').addEventListener('click', () => show(current - 1));
             box.querySelector('.plb-next').addEventListener('click', () => show(current + 1));
