@@ -33,7 +33,7 @@
         { n: 'ENT', u: 'ent.html', h: MULTI, k: 'ear nose throat sinus hearing tonsil' },
         { n: 'Radiodiagnosis & Imaging', u: 'radiodiagnosis-and-imaging.html', h: BOTH, k: 'ct scan mri x-ray xray ultrasound mammography imaging diagnostics 1.5t mri' },
         { n: 'Anaesthesia & Pain Management', u: 'anaesthesia-and-pain-management.html', h: BOTH, k: 'anaesthesia anesthesia pain palliative intensive' },
-        { n: 'Pathology & Laboratory Medicine', u: 'pathology.html', h: BOTH, k: 'pathology lab blood test biopsy histopathology diagnostics cbc lft kft biochemistry' },
+        { n: 'Pathology & Microbiology', u: 'pathology.html', h: BOTH, k: 'pathology microbiology culture lab blood test biopsy histopathology diagnostics cbc lft kft biochemistry' },
         { n: 'Physiotherapy', u: 'physiotherapy.html', h: MULTI, k: 'physio rehab neuro physiotherapy physical therapy' },
         { n: 'Dermatology', u: 'dermatology.html', h: MULTI, k: 'skin hair cosmetic dermatology cosmetology aesthetic' }
     ];
@@ -62,8 +62,8 @@
         { n: 'Dr. Sanjeet Sahu', s: 'Consultant Neuro-Physiotherapist', u: 'dr-sanjeet-sahu.html', h: MULTI },
         { n: 'Dr. Megha Gupta', s: 'Consultant Dermatologist & Cosmetologist', u: 'dr-megha-gupta.html', h: MULTI },
         { n: 'Dr. Shubham Mehta', s: 'Consultant Psychiatrist & De-addiction Specialist', u: 'dr-shubham-mehta.html', h: MULTI },
-        { n: 'Dr. Nikita Grover', s: 'Consultant - Pathology', u: 'pathology.html', h: MULTI },
-        { n: 'Dr. Navtej Nalwa', s: 'Consultant - Pathology', u: 'pathology.html', h: MULTI },
+        { n: 'Dr. Nikita Grover', s: 'Consultant - Pathology & Microbiology', u: 'pathology.html', h: MULTI },
+        { n: 'Dr. Navtej Nalwa', s: 'Consultant - Pathology & Microbiology', u: 'pathology.html', h: MULTI },
     ];
 
     var PAGES = [
