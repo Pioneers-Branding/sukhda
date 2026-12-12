@@ -759,6 +759,47 @@
             object-fit: cover;
         }
 
+        .hero-media-sound {
+            position: absolute;
+            right: 14px;
+            bottom: 14px;
+            width: 44px;
+            height: 44px;
+            border: 0;
+            border-radius: 50%;
+            background: rgba(2, 22, 61, 0.82);
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .hero-media-sound:hover {
+            background: rgba(2, 22, 61, 1);
+            transform: scale(1.06);
+        }
+
+        .hero-media-sound:focus-visible {
+            outline: 2px solid #fff;
+            outline-offset: 2px;
+        }
+
+        .hero-media-sound svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .hero-media-sound .icon-on,
+        .hero-media-sound.is-on .icon-off {
+            display: none;
+        }
+
+        .hero-media-sound.is-on .icon-on {
+            display: block;
+        }
+
         .hero-media-tag {
             position: absolute;
             left: 14px;
@@ -3272,7 +3313,7 @@
                             title="Open Sukhda MedPark in Google Maps">
                             <span class="top-dir-info">
                                 <b>Sukhda MedPark Hospital</b>
-                                <small>Cancer &amp; Super-Speciality, Sector-5, Hisar</small>
+                                <small>NH 1P-4P, Sector-5, Hisar - 125005</small>
                                 <span class="dir-km" hidden></span>
                             </span>
                         </a>
@@ -3378,8 +3419,8 @@
                                         <a href="anaesthesia-and-pain-management.html"><i
                                                 data-lucide="syringe"></i><span>Anaesthesia
                                                 &amp; Pain Management</span></a>
-                                        <a href="pathology.html"><i
-                                                data-lucide="microscope"></i><span>Pathology &amp; Microbiology</span></a>
+                                        <a href="pathology.html"><i data-lucide="microscope"></i><span>Pathology &amp;
+                                                Microbiology</span></a>
                                         <a href="physiotherapy.html"><i
                                                 data-lucide="accessibility"></i><span>Physiotherapy</span></a>
                                         <a href="dermatology.html"><svg xmlns="http://www.w3.org/2000/svg" width="18"
@@ -3422,8 +3463,8 @@
                                         <a href="anaesthesia-and-pain-management.html"><i
                                                 data-lucide="syringe"></i><span>Anaesthesia
                                                 &amp; Pain Management</span></a>
-                                        <a href="pathology.html"><i
-                                                data-lucide="microscope"></i><span>Pathology &amp; Microbiology</span></a>
+                                        <a href="pathology.html"><i data-lucide="microscope"></i><span>Pathology &amp;
+                                                Microbiology</span></a>
                                     </div>
                                 </div>
                             </div>
@@ -3510,7 +3551,7 @@
                         title="Open Sukhda MedPark in Google Maps">
                         <span class="top-dir-info">
                             <b>Sukhda MedPark Hospital</b>
-                            <small>Cancer &amp; Super-Speciality, Sector-5, Hisar</small>
+                            <small>NH 1P-4P, Sector-5, Hisar - 125005</small>
                             <span class="dir-km" hidden></span>
                         </span>
                     </a>
@@ -3551,8 +3592,21 @@
             <div class="hero-media">
                 <video autoplay loop muted playsinline preload="auto" poster="assets/images/about-video-poster.jpg"
                     width="700" height="600" aria-label="Sukhda Hospital video tour">
-                    <source src="assets/video/about-latest-video.mp4" type="video/mp4">
+                    <source src="assets/video/about.mp4" type="video/mp4">
                 </video>
+                <button type="button" class="hero-media-sound" aria-label="Unmute video" aria-pressed="false"
+                    onclick="var v=this.parentNode.querySelector('video');v.muted=!v.muted;if(!v.muted){v.play();}this.classList.toggle('is-on',!v.muted);this.setAttribute('aria-pressed',String(!v.muted));this.setAttribute('aria-label',v.muted?'Unmute video':'Mute video');">
+                    <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M11 5 6 9H2v6h4l5 4V5z" />
+                        <path d="m23 9-6 6M17 9l6 6" />
+                    </svg>
+                    <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M11 5 6 9H2v6h4l5 4V5z" />
+                        <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" />
+                    </svg>
+                </button>
             </div>
         </div>
     </section>
