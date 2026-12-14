@@ -1812,6 +1812,222 @@
         }
 
         /* COMMUNITY OUTREACH FACEBOOK REELS */
+        /* CSR EVENT GALLERY */
+        .sec-csr-event {
+            padding: 74px 0;
+            background: #ffffff;
+            border-top: 1px solid #e6eff7;
+        }
+
+        /* Events that follow one another sit close together, without a divider */
+        .sec-csr-event.has-follow-on {
+            padding-bottom: 20px;
+        }
+
+        .sec-csr-event.is-follow-on {
+            padding-top: 20px;
+            border-top: 0;
+        }
+
+        .sec-csr-event.is-follow-on .csr-event-head {
+            margin-top: 0;
+        }
+
+        .csr-event-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 38px;
+        }
+
+        .csr-event-head {
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .csr-event-head h3 {
+            margin: 0 0 8px;
+            font-size: 24px;
+            line-height: 1.3;
+            font-weight: 800;
+            color: var(--navy, #052159);
+        }
+
+        .csr-event-head p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #5b6b80;
+        }
+
+        .csr-event-head+.csr-event-grid {
+            margin-top: 22px;
+        }
+
+        .csr-event-photo {
+            margin: 0;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: 0 8px 24px rgba(5, 33, 89, 0.06);
+            aspect-ratio: 16 / 9;
+            background: #eaf1f8;
+        }
+
+        .csr-event-photo.is-tall {
+            grid-column: 3;
+            grid-row: 1 / span 2;
+            aspect-ratio: auto;
+            position: relative;
+        }
+
+        .csr-event-photo img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        /* Taken out of flow so the tall photo fills the two rows instead of stretching them */
+        .csr-event-photo.is-tall img {
+            position: absolute;
+            inset: 0;
+            object-position: center 35%;
+        }
+
+        .csr-event-photo:hover img {
+            transform: scale(1.03);
+        }
+
+        @media (max-width: 760px) {
+            .sec-csr-event {
+                padding: 48px 0;
+            }
+
+            .csr-event-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+                margin-top: 26px;
+            }
+
+            .csr-event-photo.is-tall {
+                grid-column: auto;
+                grid-row: auto;
+                aspect-ratio: 4 / 5;
+            }
+
+            .csr-event-head h3 {
+                font-size: 20px;
+            }
+
+        }
+
+        .csr-event-photo {
+            cursor: zoom-in;
+        }
+
+        .csr-event-photo:focus-visible {
+            outline: 3px solid #1f8a3b;
+            outline-offset: 2px;
+        }
+
+        /* CSR GALLERY POPUP */
+        .csr-lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 100000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 56px 70px;
+            background: rgba(2, 16, 40, 0.9);
+        }
+
+        .csr-lightbox.is-open {
+            display: flex;
+        }
+
+        .csr-lightbox-img {
+            display: block;
+            /* Source photos are low-detail; capping the size keeps them looking sharp */
+            flex: 0 0 auto;
+            width: auto;
+            height: auto;
+            max-width: min(100%, 820px);
+            max-height: min(100%, 600px);
+            object-fit: contain;
+            border-radius: 10px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .csr-lightbox button {
+            position: absolute;
+            width: 46px;
+            height: 46px;
+            border: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.16);
+            color: #fff;
+            font-size: 28px;
+            line-height: 1;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s ease;
+        }
+
+        .csr-lightbox button:hover {
+            background: rgba(255, 255, 255, 0.32);
+        }
+
+        .csr-lightbox button:focus-visible {
+            outline: 2px solid #fff;
+            outline-offset: 2px;
+        }
+
+        .csr-lightbox-close {
+            top: 16px;
+            right: 16px;
+        }
+
+        .csr-lightbox-prev {
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .csr-lightbox-next {
+            right: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .csr-lightbox-count {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 16px;
+            text-align: center;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 760px) {
+            .csr-lightbox {
+                padding: 64px 12px;
+            }
+
+            .csr-lightbox-prev,
+            .csr-lightbox-next {
+                top: auto;
+                bottom: 10px;
+                transform: none;
+            }
+        }
+
         .sec-csr-reels {
             padding: 74px 0;
             background: #fafcff;
@@ -2123,23 +2339,22 @@
                                                 Oncology</span></a>
                                         <a href="cardiology"><i
                                                 data-lucide="heart-pulse"></i><span>Cardiology</span></a>
-                                        <a href="gastroenterology"><svg xmlns="http://www.w3.org/2000/svg"
-                                                width="18" height="18" viewBox="0 0 24 24" fill="none"
-                                                stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                                stroke-linejoin="round" class="lucide lucide-stomach"
-                                                aria-hidden="true">
+                                        <a href="gastroenterology"><svg xmlns="http://www.w3.org/2000/svg" width="18"
+                                                height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-stomach" aria-hidden="true">
                                                 <path
                                                     d="M8.5 2v4c0 1.5-.8 2.8-2 3.8C4.5 11.5 3.5 13.8 3.5 16.2 3.5 20 6.8 22 10.8 22c4.2 0 7.7-2.8 8.7-7 .7-3-.4-5.8-2.3-7.8L15.5 5.5V2" />
                                                 <path d="M10.5 16.5c2 0 4-1.2 5-3" />
                                             </svg><span>Gastroenterology</span></a>
-                                        <a href="nephrology-and-dialysis"><i
-                                                data-lucide="droplets"></i><span>Nephrology &amp;
+                                        <a href="nephrology-and-dialysis"><i data-lucide="droplets"></i><span>Nephrology
+                                                &amp;
                                                 Dialysis</span></a>
-                                        <a href="neurosurgery-and-spine"><i
-                                                data-lucide="brain"></i><span>Neurosurgery &amp;
+                                        <a href="neurosurgery-and-spine"><i data-lucide="brain"></i><span>Neurosurgery
+                                                &amp;
                                                 Spine</span></a>
-                                        <a href="gynaecology-and-obstetrics"><i
-                                                data-lucide="baby"></i><span>Gynaecology &amp;
+                                        <a href="gynaecology-and-obstetrics"><i data-lucide="baby"></i><span>Gynaecology
+                                                &amp;
                                                 Obstetrics</span></a>
                                         <a href="orthopaedic-and-robotic-joint-replacement"><i
                                                 data-lucide="bone"></i><span>Orthopaedic &amp;
@@ -2154,8 +2369,8 @@
                                         <a href="anaesthesia-and-pain-management"><i
                                                 data-lucide="syringe"></i><span>Anaesthesia
                                                 &amp; Pain Management</span></a>
-                                        <a href="pathology"><i
-                                                data-lucide="microscope"></i><span>Pathology &amp; Microbiology</span></a>
+                                        <a href="pathology"><i data-lucide="microscope"></i><span>Pathology &amp;
+                                                Microbiology</span></a>
                                         <a href="physiotherapy"><i
                                                 data-lucide="accessibility"></i><span>Physiotherapy</span></a>
                                         <a href="dermatology"><svg xmlns="http://www.w3.org/2000/svg" width="18"
@@ -2189,7 +2404,8 @@
                                                 Oncology</span></a>
                                         <a href="radiation-oncology"><i data-lucide="radiation"></i><span>Radiation
                                                 Oncology</span></a>
-                                        <a href="neurosurgery-and-spine"><i data-lucide="brain"></i><span>Neurosurgery &amp;
+                                        <a href="neurosurgery-and-spine"><i data-lucide="brain"></i><span>Neurosurgery
+                                                &amp;
                                                 Spine</span></a>
                                         <a href="radiodiagnosis-and-imaging"><i
                                                 data-lucide="scan-line"></i><span>Radiodiagnosis &amp;
@@ -2197,14 +2413,14 @@
                                         <a href="anaesthesia-and-pain-management"><i
                                                 data-lucide="syringe"></i><span>Anaesthesia
                                                 &amp; Pain Management</span></a>
-                                        <a href="pathology"><i
-                                                data-lucide="microscope"></i><span>Pathology &amp; Microbiology</span></a>
+                                        <a href="pathology"><i data-lucide="microscope"></i><span>Pathology &amp;
+                                                Microbiology</span></a>
                                     </div>
                                 </div>
                             </div>
                             <div class="mega-footer">
-                                <a href="./#specialities" class="mega-view-all"><i
-                                        data-lucide="layout-grid"></i> View All 17 Clinical Specialties &amp; Services
+                                <a href="./#specialities" class="mega-view-all"><i data-lucide="layout-grid"></i> View
+                                    All 17 Clinical Specialties &amp; Services
                                     &rarr;</a>
                                 <div class="mega-emergency-tag"><i data-lucide="phone-call"
                                         style="color:#e53935 !important"></i> 24/7 ER: <b>01662-249473</b> | <svg
@@ -2230,7 +2446,8 @@
                         </span>
                     </span>
                     <span class="nav-group">
-                        <a href="javascript:void(0)">Academics <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+                        <a href="javascript:void(0)">Academics <i data-lucide="chevron-down"
+                                class="nav-chevron"></i></a>
                         <span class="nav-drop">
                             <a href="academics">DNB Courses</a>
                             <a href="trainings-and-internship">Trainings &amp; Internship</a>
@@ -2435,6 +2652,144 @@
             </div>
         </div>
     </section>
+
+    <!-- CSR EVENT: HEALTH TALK IN JIND -->
+    <section class="sec-csr-event has-follow-on" id="health-talk-jind">
+        <div class="wrap">
+            <div class="sec-header">
+                <h2 class="sec-title">Health Talk</h2>
+            </div>
+
+            <div class="csr-event-head">
+                <h3>Health Talk in Jind with the Ex Army (13 Jun 2026)</h3>
+                <p>Sukhda Hospitals' team met ex-servicemen in Jind for a health talk and interaction on 13 June
+                    2026.</p>
+            </div>
+
+            <div class="csr-event-grid">
+                <figure class="csr-event-photo">
+                    <img src="assets/images/csr/health-talk-in-jind-1-upright.webp" width="1599" height="899"
+                        loading="lazy" alt="Ex-servicemen seated at the Sukhda Hospitals health talk in Jind">
+                </figure>
+                <figure class="csr-event-photo">
+                    <img src="assets/images/csr/health-talk-in-jind-2-upright.webp" width="1599" height="899"
+                        loading="lazy" alt="Sukhda Hospitals team with ex-army veterans at the Jind health talk">
+                </figure>
+                <figure class="csr-event-photo is-tall">
+                    <img src="assets/images/csr/health-talk-in-jind-3.webp" width="899" height="1599" loading="lazy"
+                        alt="Ex-servicemen listening to the speakers at the health talk in Jind">
+                </figure>
+                <figure class="csr-event-photo">
+                    <img src="assets/images/csr/health-talk-in-jind-4-upright.webp" width="1599" height="899"
+                        loading="lazy" alt="Audience of ex-army veterans during the health talk in Jind">
+                </figure>
+                <figure class="csr-event-photo">
+                    <img src="assets/images/csr/health-talk-in-jind-5-upright.webp" width="1599" height="899"
+                        loading="lazy" alt="Sukhda Hospitals representative addressing ex-servicemen in Jind">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSR EVENT: MEDICAL CAMP IN MATLODHA VILLAGE -->
+    <section class="sec-csr-event is-follow-on" id="medical-camp-matlodha">
+        <div class="wrap">
+            <div class="csr-event-head">
+                <h3>Medical Camp in Matlodha Village (23 May 2026)</h3>
+                <p>Moments from Sukhda Hospitals' medical camp in Matlodha village.</p>
+            </div>
+
+            <div class="csr-event-grid">
+                <figure class="csr-event-photo">
+                    <img src="assets/images/csr/medical-camp-in-matlodha-village-1-upright.webp" width="1599"
+                        height="899" loading="lazy"
+                        alt="Sukhda Hospitals team receiving mementos at the medical camp in Matlodha village">
+                </figure>
+                <figure class="csr-event-photo">
+                    <img src="assets/images/csr/medical-camp-in-matlodha-village-2-upright.webp" width="1599"
+                        height="899" loading="lazy"
+                        alt="Memento being presented at the Sukhda Hospitals medical camp in Matlodha village">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSR GALLERY POPUP -->
+    <div class="csr-lightbox" id="csrLightbox" role="dialog" aria-modal="true" aria-label="Photo gallery">
+        <button type="button" class="csr-lightbox-close" aria-label="Close gallery">&times;</button>
+        <button type="button" class="csr-lightbox-prev" aria-label="Previous photo">&#8249;</button>
+        <img class="csr-lightbox-img" src="" alt="">
+        <button type="button" class="csr-lightbox-next" aria-label="Next photo">&#8250;</button>
+        <div class="csr-lightbox-count" aria-live="polite"></div>
+    </div>
+    <script>
+        (function () {
+            var box = document.getElementById('csrLightbox');
+            var allPhotos = Array.prototype.slice.call(document.querySelectorAll('.csr-event-photo'));
+            if (!box || !allPhotos.length) return;
+            // The popup cycles only through the photos of the event that was clicked
+            var photos = allPhotos;
+            var img = box.querySelector('.csr-lightbox-img');
+            var count = box.querySelector('.csr-lightbox-count');
+            var current = 0;
+            var lastFocus = null;
+            var touchX = null;
+
+            function show(i) {
+                current = (i + photos.length) % photos.length;
+                var src = photos[current].querySelector('img');
+                img.src = src.getAttribute('src');
+                img.alt = src.getAttribute('alt') || '';
+                count.textContent = (current + 1) + ' / ' + photos.length;
+            }
+
+            function open(fig) {
+                lastFocus = document.activeElement;
+                var grid = fig.closest('.csr-event-grid');
+                photos = grid ? Array.prototype.slice.call(grid.querySelectorAll('.csr-event-photo')) : allPhotos;
+                show(photos.indexOf(fig));
+                box.classList.add('is-open');
+                document.body.style.overflow = 'hidden';
+                box.querySelector('.csr-lightbox-close').focus();
+            }
+
+            function close() {
+                box.classList.remove('is-open');
+                document.body.style.overflow = '';
+                if (lastFocus && lastFocus.focus) lastFocus.focus();
+            }
+
+            allPhotos.forEach(function (fig) {
+                fig.setAttribute('tabindex', '0');
+                fig.setAttribute('role', 'button');
+                fig.setAttribute('aria-label', 'Open photo: ' + (fig.querySelector('img').getAttribute('alt') || ''));
+                fig.addEventListener('click', function () { open(fig); });
+                fig.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(fig); }
+                });
+            });
+
+            box.querySelector('.csr-lightbox-close').addEventListener('click', close);
+            box.querySelector('.csr-lightbox-prev').addEventListener('click', function () { show(current - 1); });
+            box.querySelector('.csr-lightbox-next').addEventListener('click', function () { show(current + 1); });
+            box.addEventListener('click', function (e) { if (e.target === box) close(); });
+
+            document.addEventListener('keydown', function (e) {
+                if (!box.classList.contains('is-open')) return;
+                if (e.key === 'Escape') close();
+                else if (e.key === 'ArrowLeft') show(current - 1);
+                else if (e.key === 'ArrowRight') show(current + 1);
+            });
+
+            box.addEventListener('touchstart', function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+            box.addEventListener('touchend', function (e) {
+                if (touchX === null) return;
+                var dx = e.changedTouches[0].clientX - touchX;
+                touchX = null;
+                if (Math.abs(dx) > 45) show(current + (dx < 0 ? 1 : -1));
+            });
+        })();
+    </script>
 
 
     <footer class="footer">
