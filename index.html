@@ -5773,6 +5773,139 @@
             }
         })();
     </script>
+    <!-- HOMEPAGE ANNOUNCEMENT POPUP -->
+    <style>
+        .home-popup {
+            position: fixed;
+            inset: 0;
+            z-index: 100000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: rgba(2, 16, 40, 0.72);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .home-popup.is-open {
+            display: flex;
+        }
+
+        .home-popup.is-visible {
+            opacity: 1;
+        }
+
+        .home-popup-box {
+            position: relative;
+            max-width: min(720px, 100%);
+            transform: scale(0.94);
+            transition: transform 0.3s ease;
+        }
+
+        .home-popup.is-visible .home-popup-box {
+            transform: scale(1);
+        }
+
+        .home-popup-box img {
+            display: block;
+            width: auto;
+            max-width: 100%;
+            height: auto;
+            max-height: calc(100vh - 80px);
+            border-radius: 12px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
+
+        .home-popup-close {
+            position: absolute;
+            top: -14px;
+            right: -14px;
+            width: 40px;
+            height: 40px;
+            border: 2px solid #fff;
+            border-radius: 50%;
+            background: #0b2a6b;
+            color: #fff;
+            font-size: 24px;
+            line-height: 1;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+        }
+
+        .home-popup-close:hover {
+            background: #1f8a3b;
+        }
+
+        @media (max-width: 600px) {
+            .home-popup-close {
+                top: -12px;
+                right: -6px;
+                width: 36px;
+                height: 36px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .home-popup,
+            .home-popup-box {
+                transition: none;
+            }
+        }
+    </style>
+    <div class="home-popup" id="homePopup" role="dialog" aria-modal="true"
+        aria-label="Sukhda MedPark Cancer &amp; Super Speciality Hospital - Opening Soon">
+        <div class="home-popup-box">
+            <button type="button" class="home-popup-close" id="homePopupClose" aria-label="Close popup">&times;</button>
+            <img src="assets/images/popup-image.jpeg" width="1098" height="900"
+                alt="Sukhda MedPark Cancer &amp; Super Speciality Hospital - Opening Soon at NH 1P-4P, Sector-5, Hisar">
+        </div>
+    </div>
+    <script>
+        (function () {
+            var popup = document.getElementById('homePopup');
+            var closeBtn = document.getElementById('homePopupClose');
+            if (!popup || !closeBtn) return;
+            var KEY = 'sukhdaHomePopupSeen';
+
+            try { if (sessionStorage.getItem(KEY)) return; } catch (e) { }
+
+            function closePopup() {
+                popup.classList.remove('is-visible');
+                document.body.style.overflow = '';
+                setTimeout(function () { popup.classList.remove('is-open'); }, 300);
+                document.removeEventListener('keydown', onKey);
+                try { sessionStorage.setItem(KEY, '1'); } catch (e) { }
+            }
+
+            function onKey(e) {
+                if (e.key === 'Escape') closePopup();
+            }
+
+            function openPopup() {
+                popup.classList.add('is-open');
+                document.body.style.overflow = 'hidden';
+                requestAnimationFrame(function () {
+                    requestAnimationFrame(function () { popup.classList.add('is-visible'); });
+                });
+                document.addEventListener('keydown', onKey);
+                closeBtn.focus();
+            }
+
+            closeBtn.addEventListener('click', closePopup);
+            popup.addEventListener('click', function (e) {
+                if (e.target === popup) closePopup();
+            });
+
+            window.addEventListener('load', function () {
+                setTimeout(openPopup, 800);
+            });
+        })();
+    </script>
 </body>
 
 </html>
