@@ -195,7 +195,7 @@
             if (!html) {
                 html = '<div class="ss-empty">No results for "<b>' + esc(input.value.trim()) + '</b>"' +
                     (filter !== 'all' ? ' at ' + esc(HOSPITAL_LABEL[filter]) + '. <a href="#" data-ss-all>Search both hospitals</a>' : '.') +
-                    '<br><br>Need help? Call <a href="tel:01662249473">01662-249473</a> or <a href="contact.html">contact us</a>.</div>';
+                    '<br><br>Need help? Call <a href="tel:01662249473">01662-249473</a> or <a href="contact">contact us</a>.</div>';
             }
         }
         body.innerHTML = html;
