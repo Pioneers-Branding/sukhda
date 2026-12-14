@@ -9,7 +9,9 @@
     function getCurrentPage() {
         var path = window.location.pathname;
         var page = path.split('/').pop().split('#')[0].split('?')[0];
-        return page || 'index.html';
+        if (!page) return 'index.html';
+        // Clean URLs (e.g. /about) map back to the page file name
+        return page.indexOf('.') === -1 ? page + '.html' : page;
     }
 
     // Render Lucide icons safely
