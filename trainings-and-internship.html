@@ -5,9 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="icon" type="image/png" href="assets/images/sukhda-favicon.png">
-    <title>Trainings &amp; Internship | Nursing &amp; Allied Health Clinical Postings | Sukhda Hospitals Hisar</title>
+    <title>Trainings and Internship | Inservice Training &amp; Certificate Courses | Sukhda Hospitals Hisar</title>
     <meta name="description"
-        content="Hospital-based trainings and supervised clinical internships for B.Sc. Nursing, GNM and allied health students at Sukhda Multispeciality Hospital, Hisar: ward, ICU, emergency, OT and specialty postings aligned with NABH standards.">
+        content="Inservice training, summer and long-term internships for nursing, technician, physiotherapy, management and IT students, and certificate courses including ACLS/BLS and NALS/PALS at Sukhda Hospitals, Hisar.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -2382,6 +2382,328 @@
             width: 13px;
             height: 13px;
         }
+
+        .tr-ico {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: var(--green-light);
+            color: var(--green);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .tr-ico svg {
+            width: 23px;
+            height: 23px;
+        }
+
+        #inservice-training,
+        #internship-programs,
+        #certificate-courses,
+        #contact {
+            scroll-margin-top: 90px;
+        }
+
+        .tr-topics,
+        .tr-certs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 36px;
+        }
+
+        .tr-certs {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .tr-topic,
+        .tr-cert {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 26px 24px;
+            box-shadow: 0 6px 22px rgba(5, 33, 89, 0.04);
+        }
+
+        .tr-topic h3,
+        .tr-cert h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 800;
+            line-height: 1.35;
+            color: var(--blue);
+        }
+
+        .tr-topic h3 {
+            margin-top: 18px;
+        }
+
+        .tr-cert {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .tr-obs {
+            grid-column: 1 / -1;
+            align-items: flex-start;
+            background: var(--pale);
+        }
+
+        .tr-obs ul {
+            list-style: none;
+            margin: 12px 0 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tr-obs li {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            padding: 8px 16px;
+            font-size: 14.5px;
+            font-weight: 600;
+            color: var(--blue);
+        }
+
+        .tr-intern {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .tr-intern-panel {
+            background: var(--blue);
+            color: #fff;
+            border-radius: 20px;
+            padding: 32px 28px;
+            position: sticky;
+            top: 110px;
+        }
+
+        .tr-intern-panel h2 {
+            margin: 20px 0 10px;
+            font-size: 26px;
+            font-weight: 800;
+            color: #fff;
+        }
+
+        .tr-intern-panel p {
+            margin: 0;
+            font-size: 15.5px;
+            line-height: 1.65;
+            color: #d5e1ef;
+        }
+
+        .tr-intern-panel h3 {
+            margin: 24px 0 10px;
+            font-size: 15px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .tr-durations {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .tr-durations div {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 14px;
+        }
+
+        .tr-durations b,
+        .tr-durations span {
+            display: block;
+        }
+
+        .tr-durations b {
+            font-size: 17px;
+        }
+
+        .tr-durations span {
+            font-size: 14px;
+            color: #d5e1ef;
+        }
+
+        .tr-streams-wrap h2 {
+            margin: 0 0 20px;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--blue);
+        }
+
+        .tr-streams {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .tr-streams li {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 12px 16px;
+        }
+
+        .tr-streams li:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+        }
+
+        .tr-streams .tr-ico {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+        }
+
+        .tr-streams .tr-ico svg {
+            width: 19px;
+            height: 19px;
+        }
+
+        .tr-streams b,
+        .tr-streams small {
+            display: block;
+            line-height: 1.4;
+        }
+
+        .tr-streams b {
+            font-size: 15.5px;
+            color: var(--blue);
+        }
+
+        .tr-streams small {
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+
+        .tr-contact-sec {
+            padding: 0 0 72px;
+            background: #fff;
+        }
+
+        .tr-contact {
+            background: linear-gradient(135deg, #f2f7fb 0%, #eaf5ec 100%);
+            border: 1px solid #cfe3d8;
+            border-radius: 20px;
+            padding: 34px 36px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px 40px;
+        }
+
+        .tr-contact h2 {
+            margin: 0 0 6px;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--blue);
+        }
+
+        .tr-contact p {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 600;
+            color: #355070;
+        }
+
+        .tr-contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .tr-contact-links a {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 14px 20px 14px 14px;
+            color: var(--blue);
+            transition: border-color 0.2s ease;
+        }
+
+        .tr-contact-links a:hover,
+        .tr-contact-links a:focus-visible {
+            border-color: var(--green);
+        }
+
+        .tr-contact-links small,
+        .tr-contact-links b {
+            display: block;
+            line-height: 1.4;
+        }
+
+        .tr-contact-links small {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .tr-contact-links b {
+            font-size: 15.5px;
+        }
+
+        @media (max-width: 1000px) {
+            .tr-topics {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .tr-intern {
+                grid-template-columns: 1fr;
+            }
+
+            .tr-intern-panel {
+                position: static;
+            }
+        }
+
+        @media (max-width: 640px) {
+
+            .tr-topics,
+            .tr-certs,
+            .tr-streams {
+                grid-template-columns: 1fr;
+            }
+
+            .tr-topic {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+                padding: 18px;
+            }
+
+            .tr-topic h3 {
+                margin: 0;
+                font-size: 16.5px;
+            }
+
+            .tr-contact {
+                padding: 26px 20px;
+            }
+
+            .tr-contact-links,
+            .tr-contact-links a {
+                width: 100%;
+            }
+        }
     </style>
     <link rel="stylesheet" href="assets/css/translate.css">
     <link rel="stylesheet" href="include/header-footer.css?v=20261125">
@@ -2678,123 +3000,152 @@
         <div class="nav-overlay"></div>
     </header>
 
-    <!-- ACADEMICS & NBE SPOTLIGHT -->
+    <!-- TRAININGS & INTERNSHIP SPOTLIGHT -->
     <section class="sec-usaid-spotlight" id="top">
         <div class="wrap usaid-grid">
             <div>
-                <div class="usaid-badge"><i data-lucide="graduation-cap"></i> Allied Health &amp; Nursing Education</div>
-                <h1>Trainings &amp; Internship</h1>
-                <p>Sukhda Multispeciality Hospital, Hisar offers hospital-based practical trainings and supervised clinical internships for <b>B.Sc. Nursing, GNM and allied health students</b>. Postings are structured around NABH quality standards and span wards, ICUs, emergency, operation theatres and specialty units.</p>
+                <div class="usaid-badge"><i data-lucide="graduation-cap"></i> Training &amp; Academic Cell</div>
+                <h1>Trainings and Internship</h1>
+                <p>Inservice training for hospital staff, structured internships for students and certificate courses at Sukhda Hospitals, Hisar.</p>
                 <div class="acad-jump-links">
-                    <a href="#training-areas" class="acad-jump-pill"><i data-lucide="layout-grid"></i> Training Areas</a>
-                    <a href="#who-can-apply" class="acad-jump-pill"><i data-lucide="users"></i> Who Can Apply</a>
-                    <a href="#apply" class="acad-jump-pill"><i data-lucide="mail"></i> How to Enquire</a>
+                    <a href="#inservice-training" class="acad-jump-pill"><i data-lucide="presentation"></i> Inservice Training</a>
+                    <a href="#internship-programs" class="acad-jump-pill"><i data-lucide="graduation-cap"></i> Internship Programs</a>
+                    <a href="#certificate-courses" class="acad-jump-pill"><i data-lucide="award"></i> Certificate Courses</a>
+                    <a href="#contact" class="acad-jump-pill"><i data-lucide="phone"></i> Contact</a>
                 </div>
             </div>
             <div>
                 <div class="usaid-stats-box">
                     <div>
-                        <div class="usaid-stat-num">B.Sc. &amp; GNM</div>
-                        <div class="usaid-stat-label">Nursing Students &amp; Allied Health Interns</div>
+                        <div class="usaid-stat-num">1&ndash;2 Months</div>
+                        <div class="usaid-stat-label">Summer Internship</div>
+                    </div>
+                    <div>
+                        <div class="usaid-stat-num">3&ndash;6 Months</div>
+                        <div class="usaid-stat-label">Regular Internship</div>
+                    </div>
+                    <div>
+                        <div class="usaid-stat-num">13</div>
+                        <div class="usaid-stat-label">Eligible Streams</div>
                     </div>
                     <div>
                         <div class="usaid-stat-num">NABH</div>
-                        <div class="usaid-stat-label">Accredited Hospital Training Environment</div>
-                    </div>
-                    <div>
-                        <div class="usaid-stat-num">24x7</div>
-                        <div class="usaid-stat-label">ICU, Emergency &amp; Trauma Exposure</div>
-                    </div>
-                    <div>
-                        <div class="usaid-stat-num">125 Beds</div>
-                        <div class="usaid-stat-label">Multispeciality Clinical Case Mix</div>
+                        <div class="usaid-stat-label">Standards-Based Inservice Training</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 1: TRAINING AREAS -->
-    <section class="sec-acad-white" id="training-areas">
+    <!-- SECTION 1: INSERVICE TRAINING -->
+    <section class="sec-acad-white" id="inservice-training">
         <div class="wrap">
             <div class="sec-header">
-                <span class="kicker">Hands-On Clinical Learning</span>
-                <h2 class="sec-title">Trainings &amp; Internships for Nursing Students</h2>
-                <p class="sec-desc">Comprehensive hospital-based practical trainings and supervised clinical internships
-                    designed for B.Sc. Nursing and GNM students to build bedside confidence and NABH-standard skills.</p>
+                <span class="kicker">Monthly &amp; Quarterly Sessions</span>
+                <h2 class="sec-title">Inservice Training</h2>
+                <p class="sec-desc">Regular in-house training for clinical and non-clinical staff ensures compliance with NABH standards. Monthly and quarterly sessions cover:</p>
             </div>
-
-            <div class="acad-two-grid">
-                <div class="csr-card">
-                    <div class="csr-icon-wrap"><i data-lucide="heart-handshake"></i></div>
-                    <h3 class="csr-card-title">Supervised Ward &amp; Bedside Care Postings</h3>
-                    <p>Hands-on clinical postings across medical and surgical wards covering patient assessment, vital sign charting, safe medication administration, IV cannulation, and compassionate patient communication under senior nursing supervisors.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> B.Sc. Nursing &amp; GNM Clinical Practice</div>
+            <div class="tr-topics">
+                <div class="tr-topic">
+                    <span class="tr-ico"><i data-lucide="heart-pulse"></i></span>
+                    <h3>Clinical &amp; Emergency Care</h3>
                 </div>
-                <div class="csr-card">
-                    <div class="csr-icon-wrap red"><i data-lucide="activity"></i></div>
-                    <h3 class="csr-card-title">ICU, Critical Care &amp; Emergency Exposure</h3>
-                    <p>Structured rotations in Medical &amp; Surgical ICUs and our 24/7 Emergency &amp; Trauma unit, exposing interns to multipara monitoring, ventilator nursing care, triage workflows, and acute emergency response.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> High-Acuity Critical Care Training</div>
+                <div class="tr-topic">
+                    <span class="tr-ico"><i data-lucide="stethoscope"></i></span>
+                    <h3>Nursing &amp; Patient Care</h3>
                 </div>
-                <div class="csr-card">
-                    <div class="csr-icon-wrap blue"><i data-lucide="shield-check"></i></div>
-                    <h3 class="csr-card-title">OT, Cath Lab &amp; Specialty Unit Orientation</h3>
-                    <p>Practical orientation inside Modular Laminar-Airflow Operation Theatres, the Flat-Panel Cath Lab, Dialysis Centre, and Chemotherapy Daycare suites to understand sterile-field discipline and procedural assistance.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> Procedural &amp; Sterile Protocols</div>
+                <div class="tr-topic">
+                    <span class="tr-ico"><i data-lucide="shield-check"></i></span>
+                    <h3>Infection Control &amp; Safety</h3>
                 </div>
-                <div class="csr-card">
-                    <div class="csr-icon-wrap teal"><i data-lucide="clipboard-check"></i></div>
-                    <h3 class="csr-card-title">NABH Patient Safety, Infection Control &amp; BLS</h3>
-                    <p>Dedicated training sessions on NABH quality standards, hospital infection prevention bundles, biomedical waste segregation, clinical documentation, and Basic Life Support (BLS) readiness.</p>
-                    <div class="csr-stat-tag"><i data-lucide="check-circle"></i> NABH Quality &amp; Safety Standards</div>
+                <div class="tr-topic">
+                    <span class="tr-ico"><i data-lucide="monitor"></i></span>
+                    <h3>Hospital Operations &amp; Digital Systems</h3>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 2: WHO CAN APPLY & HOW IT WORKS -->
-    <section class="sec-acad-soft" id="who-can-apply">
+    <!-- SECTION 2: INTERNSHIP PROGRAMS & ELIGIBLE STREAMS -->
+    <section class="sec-acad-soft" id="internship-programs">
         <div class="wrap">
-            <div class="sec-header">
-                <span class="kicker">Eligibility &amp; Process</span>
-                <h2 class="sec-title">Who Can Apply</h2>
-            </div>
-
-            <div class="acad-two-grid" style="margin-top:0;">
-                <div class="csr-card">
-                    <div class="csr-icon-wrap purple"><i data-lucide="users"></i></div>
-                    <h3 class="csr-card-title">Eligible Students &amp; Institutions</h3>
-                    <ul class="acad-list">
-                        <li><i data-lucide="check-circle"></i><span>B.Sc. Nursing and GNM students from recognised nursing institutions, for clinical postings and internships as per their curriculum.</span></li>
-                        <li><i data-lucide="check-circle"></i><span>Allied health students (OT technology, dialysis technology, laboratory and radiology technology) for supervised departmental training.</span></li>
-                        <li><i data-lucide="check-circle"></i><span>Nursing institutions seeking a hospital partner for scheduled clinical postings of their student batches.</span></li>
+            <div class="tr-intern">
+                <div class="tr-intern-panel">
+                    <span class="tr-ico"><i data-lucide="graduation-cap"></i></span>
+                    <h2>Internship Programs</h2>
+                    <p>Structured Summer and Long-Term Internships provide students with real-time exposure under expert supervision.</p>
+                    <h3>Duration</h3>
+                    <div class="tr-durations">
+                        <div><b>1&ndash;2 Months</b><span>Summer</span></div>
+                        <div><b>3&ndash;6 Months</b><span>Regular</span></div>
+                    </div>
+                    <a href="#contact" class="btn primary"><i data-lucide="mail"></i> Enquire Now</a>
+                </div>
+                <div class="tr-streams-wrap">
+                    <h2>Eligible Streams</h2>
+                    <ul class="tr-streams">
+                        <li><span class="tr-ico"><i data-lucide="heart-handshake"></i></span><span><b>Nursing Staff</b><small>BSc/GNM</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="scissors"></i></span><span><b>OT Technician</b><small>Diploma/Degree</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="scan"></i></span><span><b>Radiology Technologist</b><small>Diploma/Degree</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="droplets"></i></span><span><b>Dialysis Technician</b><small>Diploma/Degree</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="heart-pulse"></i></span><span><b>Cath Lab Technician</b><small>Diploma/Degree</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="radiation"></i></span><span><b>Radiotherapy Technician</b><small>Diploma/Degree</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="accessibility"></i></span><span><b>Physiotherapy</b><small>BPT/MPT</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="brain"></i></span><span><b>Psychology</b><small>PG Graduation/MA</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="building-2"></i></span><span><b>Administration</b><small>MBA/MHA</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="users"></i></span><span><b>HR</b><small>MBA in HR</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="laptop"></i></span><span><b>IT</b><small>B.Tech / Polytechnic Diploma</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="apple"></i></span><span><b>Dietitian</b><small>MSc/ Food and Nutrition</small></span></li>
+                        <li><span class="tr-ico"><i data-lucide="wrench"></i></span><span><b>BME (Biomedical Engineering)</b><small>Diploma/Degree</small></span></li>
                     </ul>
                 </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="csr-card">
-                    <div class="csr-icon-wrap"><i data-lucide="list-checks"></i></div>
-                    <h3 class="csr-card-title">How Postings Work</h3>
-                    <ol class="acad-olist">
-                        <li>The institution or student shares a request with the Academic &amp; Nursing Administration Desk along with the course, year and proposed posting dates.</li>
-                        <li>A rotation plan across wards, ICUs, emergency and specialty units is drawn up according to the curriculum requirement.</li>
-                        <li>Students attend an orientation on hospital policies, NABH patient-safety practices, infection control and dress code before the first posting.</li>
-                        <li>Attendance and competency logs are maintained by nursing supervisors, and a completion certificate is issued at the end of the posting.</li>
-                    </ol>
+    <!-- SECTION 3: CERTIFICATE COURSES -->
+    <section class="sec-acad-white" id="certificate-courses">
+        <div class="wrap">
+            <div class="sec-header">
+                <span class="kicker">Certification &amp; Observerships</span>
+                <h2 class="sec-title">Certificate Courses</h2>
+            </div>
+            <div class="tr-certs">
+                <div class="tr-cert">
+                    <span class="tr-ico"><i data-lucide="activity"></i></span>
+                    <h3>ACLS/BLS</h3>
+                </div>
+                <div class="tr-cert">
+                    <span class="tr-ico"><i data-lucide="baby"></i></span>
+                    <h3>NALS/PALS</h3>
+                </div>
+                <div class="tr-cert">
+                    <span class="tr-ico"><i data-lucide="award"></i></span>
+                    <h3>IMMAST</h3>
+                </div>
+                <div class="tr-cert tr-obs">
+                    <span class="tr-ico"><i data-lucide="eye"></i></span>
+                    <div>
+                        <h3>Observerships</h3>
+                        <ul><li>Robotic Surgery</li><li>Robotic Orthopaedic</li><li>Gynae Oncology</li><li>Gynae Laparoscopy</li></ul>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 3: ENQUIRE -->
-    <section class="sec-acad-apply" id="apply">
+    <!-- SECTION 4: CONTACT -->
+    <section class="tr-contact-sec" id="contact">
         <div class="wrap">
-            <div class="acad-highlight-box">
+            <div class="tr-contact">
                 <div>
-                    <h4>Interested in Nursing Internship or Clinical Posting Coordination?</h4>
-                    <p>Nursing institutions and eligible nursing students can connect with our Academic &amp; Nursing Administration Desk for scheduled clinical postings and internship enquiries.</p>
+                    <h2>Contact</h2>
+                    <p>Training &amp; Academic Cell &ndash; Sukhda Hospitals</p>
                 </div>
-                <a href="contact" class="btn primary small"><i data-lucide="mail"></i> Contact Academic Desk</a>
+                <div class="tr-contact-links">
+                    <a href="mailto:info@sukhdahospitals.com"><span class="tr-ico"><i data-lucide="mail"></i></span><span><small>Email</small><b>info@sukhdahospitals.com</b></span></a>
+                    <a href="https://wa.me/919996544005" target="_blank" rel="noopener"><span class="tr-ico"><svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" style="vertical-align:middle;flex-shrink:0" aria-hidden="true"> <path fill="#25D366" d="M12.004 2C6.486 2 2 6.486 2 12.004c0 1.956.564 3.784 1.543 5.334L2.2 21.8l4.634-1.306A9.948 9.948 0 0012.004 22c5.518 0 10.004-4.486 10.004-9.996C22.008 6.486 17.522 2 12.004 2z" /> <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" /> </svg></span><span><small>WhatsApp</small><b>+91 99965-44005</b></span></a>
+                </div>
             </div>
         </div>
     </section>
