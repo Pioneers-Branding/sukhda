@@ -2,6 +2,10 @@
 Options -MultiViews
 RewriteEngine On
 
+# Build scripts and test copies are not part of the website
+RewriteRule ^(scratch|__pycache__)(/|$) - [R=404,L]
+RewriteRule ^(zz-cardiology|include/test_(ping|snip))(\.html|\.txt)?$ - [R=404,L]
+
 # /index.html (or /index) -> /
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index(\.html)?[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L]
